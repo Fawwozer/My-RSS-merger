@@ -5,7 +5,7 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Sat, 05 Dec 2026 19:55:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:00:53 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
     <item>
@@ -46,6 +46,94 @@
 <h2 id="%F0%9F%A7%A0-what-we%E2%80%99re-thinking-about">&#129504; What We&rsquo;re Thinking About</h2><p>Android developers are facing a different kind of "identity crisis". Any developer making money from their apps will be considered a trader and in that case, <a href="https://itsfoss.com/news/google-play-developer-address-public/">their address and phone number will be listed in public</a>. For companies, it's okay. For individual developers, it violates their privacy, and no, you cannot use a PO Box number.</p><h2 id="upgrade-your-linux-skill-for-less">Upgrade your Linux skill for less</h2><p>Here's the roadmap for upgrading your Linux skills in 2027.</p><p>If you want to make a career in Linux or DevOps or IT, <a href="https://www.awin1.com/cread.php?awinmid=85919&amp;awinaffid=429005&amp;ued=https%3A%2F%2Ftraining.linuxfoundation.org%2Fcyber-week-2026%2F&amp;platform=pl&amp;ref=itsfoss.com">take advantage of the Linux Foundation Cyber Monday deal</a>. Get a certification exam like LFCS, CKA, CKAD etc, the ones that are widely sought after in the industry. You get them at 50% off.</p><p>No, you don't have to attempt the exam immediately. You can take the exam twice within a span of one year. Give yourself a couple of months, attempt the exam. If it did not go well, prepare for it again and attempt it again. </p><p>You can also get certification for fun. Like I have got LFCS and <a href="https://www.awin1.com/cread.php?awinmid=85919&amp;awinaffid=429005&amp;ued=https%3A%2F%2Ftraining.linuxfoundation.org%2Fcyber-week-2026%2F&amp;platform=pl&amp;ref=itsfoss.com">MCPA</a>, even though I am not looking for a job. Still a good way to motivate myself to keep on learning.</p><p>Then if you need some reference material to learn, you can <a href="https://humblebundleinc.sjv.io/level-up-your-linux-skills" rel="noreferrer">check out this video course deal on Humble Bundle</a>. It has some distro focused courses for regular Linux users and it also has courses for advanced topics like Kubernetes. This deal basically gives you a coupon code to use at Packt. That's where you will be accessing these courses. I don't think downloads are allowed.</p><p>If videos are not your thing, there is a <a href="https://humblebundleinc.sjv.io/WOMxNG">Linux networking, security and DevOps ebook bundle as well</a>. That is worth checking out as well.</p><h2 id="%F0%9F%A7%AE-linux-tips-tutorials-and-learnings">&#129518; Linux Tips, Tutorials, and Learnings</h2><p>On Arch Linux, <a href="https://itsfoss.com/arch-linux-repos/#testing-repositories" rel="noreferrer">testing repos</a> hold packages not ready for production, like Core-testing for the newest kernel on recent hardware. Those repos aren't worth the hassle, and Extra-testing can break your system unless Core-testing is enabled too.</p><p>Traditional partitions lock each chunk of disk to one purpose, so a full root can't use free space sitting in a nearly empty home. <a href="https://itsfoss.com/btrfs-subvolumes/">Btrfs subvolumes fix that</a> by sharing one storage pool without requiring resizing.</p><p>Retro-style games are having a comeback, and plenty run on Linux, either natively or through Proton. <a href="https://itsfoss.com/retro-games-linux/">Our roundup of 20 picks</a> ranges from Megabonk to Half-Life and also includes some open source titles.</p><p>Not many people know that you can <a href="https://itsfoss.com/mint-dock-tool/">use dock in Mint</a>. Yes, Mint is pretty customizable, too.</p><h2 id="%F0%9F%91%B7-homelab-and-hardware-corner">&#128119; Homelab and Hardware Corner</h2><p>This <a href="https://itsfoss.com/news/slashvibe-crowdfuinding/">small desk display works as an AI companion</a>. You can also take meeting and personal notes with it.</p><h2 id="%E2%9C%A8-apps-and-projects-highlights">&#10024; Apps and Projects Highlights</h2><p>Puter's <a href="https://itsfoss.com/puter-builder/">AI Builder</a> is a low-effort way to make simple websites and apps from a prompt.</p><p><a href="https://itsfoss.com/virola-review/">Virola</a> is a self-hosted team messenger with calls, and the server uses under 50MB of RAM. The catch is admin work, since user and permission management only works in the desktop app.</p><p>And we also tested a <a href="https://itsfoss.com/snippai-review/">screenshot tool with a built-in AI-based OCR tool</a> that specializes in capturing complex mathematical formulas (and probably doctor's handwritings too).</p><h2 id="%F0%9F%93%BD%EF%B8%8F-videos-for-you">&#128253;&#65039; Videos for You</h2><p>You have read about the <a href="https://itsfoss.com/news/linux-mint-27-features/">new features in Linux Mint 27</a>. See them in <a href="https://youtu.be/1GpeHAhIdxw">action in our latest video</a>.</p><figure class="kg-card kg-embed-card"></figure><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.youtube.com/@itsfoss">Subscribe to It's FOSS YouTube Channel</a></div><h2 id="%F0%9F%92%A1-quick-handy-tip">&#128161; Quick Handy Tip</h2><figure class="kg-card kg-image-card"><img alt="kde plasma panel tip" class="kg-image" height="451" src="https://itsfoss.com/content/images/2026/12/add-shortcuts-panel.png" width="759" /></figure><p>In KDE Plasma's Panel, you can give shortcuts to items. For example, right-click on the up-arrow near system tray and then select "Configure system tray."</p><p>Now, go into the "Keyboard Shorcuts" section and give it a keybinding. When you press that keybind, the system tray will open. You can add such keybinding to many panel areas as well.</p><h2 id="%F0%9F%8E%8B-fun-in-the-fossverse">&#127883; Fun in the FOSSverse</h2><p>GTA VI memes are everywhere, so I made one for Linux users &#128516;</p><figure class="kg-card kg-image-card"><img alt="gta 6 arch linux meme" class="kg-image" height="1799" src="https://itsfoss.com/content/images/2026/12/meme81112.jpg" width="1440" /></figure><h2 id="%F0%9F%93%86-trivia-bit">&#128198; <strong>Trivia Bit</strong></h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="norc installation at a facility" class="kg-image" height="1483" src="https://itsfoss.com/content/images/2026/12/norc-1955.jpeg" width="1902" /><figcaption><i><em class="italic" style="white-space: pre-wrap;">Source: </em></i><a href="https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Dahlgren/Who-We-Are/History/Blogs/NORC/"><i><em class="italic" style="white-space: pre-wrap;">Naval Sea Systems Command</em></i></a></figcaption></figure><p>On December 2, 1954, IBM presented the <a href="https://en.wikipedia.org/wiki/IBM_Naval_Ordnance_Research_Calculator">NORC</a> to the US Navy. One of the world's most powerful computers at the time, it could calculate pi to over 3,000 decimal places.</p><p><strong><em>Keep on Linux-ing, DIY-ing, and Tinker-ing!</em></strong> &#128640;&#128516;</p>
 <img height="1" src="https://feed.itsfoss.com/link/24361/17555303.gif" width="1" />]]></description>
       <category>Newsletter ✉️</category>
+    </item>
+    <item>
+      <title>Где устроить новогоднюю фотосессию без брони и оплаты? Собрали лучшие места в Минске</title>
+      <link>https://people.onliner.by/go/1349416</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/06/novogodnie-lokacii-minska</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:58 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/06/novogodnie-lokacii-minska"><img alt="" src="https://content.onliner.by/news/thumbnail/4570d9ac96b5672487b9cc5933edaaec.jpg" /></a></p><p>Знакомая история: до Нового года пара дней, а в телефоне ни одной приличной фотографии на фоне елки? Извините, а итоги года как подводить будем? Как подписчики в Instagram узнают, что год был непростым, но многому вас научил? Так что собираем волю в кулак (туда же можно добавить стакан какао) и идем делать те самые снимки. Тем более в этом году Минск в своей новогодней прайм-эре. Составили для вас маршрут по самым эффектным праздничным локациям.
+</p><p><a href="https://people.onliner.by/2026/12/06/novogodnie-lokacii-minska">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Небоскреб-катастрофа. Как скандальная высотка за сотни миллионов довела инженеров до паники</title>
+      <link>https://realt.onliner.by/go/1146389</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/06/hancock</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:30 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/06/hancock"><img alt="" src="https://content.onliner.by/news/thumbnail/07e1deeeb730c90630797eb4ece9077a.jpg" /></a></p><p>Вечером 20 января 1973 года на недостроенный 60-этажный небоскреб в центре американского Бостона обрушился шторм с порывами ветра до 120 километров в час. С 240-метровой высоты на площадь Копли посыпались зеркальные стеклопакеты весом в 230 килограммов каждый, по пути разбивая нижние окна. За ночь башня потеряла как минимум 65 панелей, улицы вокруг нее наспех оцепили, и лишь по чистой случайности никто не погиб. Строительство здания к тому моменту шло пятый год, сдачу заказчику планировали на февраль, но в итоге сроки сдвинутся еще на три года, бюджет вырастет почти вдвое, и задуманная невидимкой высотка получит обидное прозвище «Фанерный дворец». Впрочем, падающие стекла окажутся не самой страшной проблемой проекта. Творение звездного архитектора поставило инженеров в тупик, причины аварии засекретили на долгие годы, но самая скандальная башня Бостона все же стала его важным символом.</p><p><a href="https://realt.onliner.by/2026/12/06/hancock">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Отличите «Гарри Поттера» от «Властелина колец»? Тест на знание кино с фэнтези и фантастикой</title>
+      <link>https://tech.onliner.by/go/804581</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/06/test-filmy-fentezi-i-fantastika</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:22 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/06/test-filmy-fentezi-i-fantastika"><img alt="" src="https://content.onliner.by/news/thumbnail/2344885741c12aa0c4f4bf41a7018de3.jpg" /></a></p><p>Узнать «Гарри Поттера» или «Властелина колец» с первого взгляда, пожалуй, несложно. А если убрать из кадра главных героев или предложить несколько похожих вариантов? Мы собрали 15 вопросов по известным фильмам в жанре фантастики и фэнтези. Проверим, насколько хорошо вы ориентируетесь в популярных киновселенных и помните картины, которые с интересом смотрят на протяжении многих лет.
+</p><p><a href="https://tech.onliner.by/2026/12/06/test-filmy-fentezi-i-fantastika">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Один рабочий день обернулся долгом почти в 8 тысяч. Суд пересмотрел дело</title>
+      <link>https://money.onliner.by/go/358589</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/06/odin-rabochij-den-obernulsya-dolgom-pochti-v-8-tysyach-sud-peresmotrel-delo</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:01 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/06/odin-rabochij-den-obernulsya-dolgom-pochti-v-8-tysyach-sud-peresmotrel-delo"><img alt="" src="https://content.onliner.by/news/thumbnail/71bafcedc282cce0ccd85c680fa52580.jpg" /></a></p><p>На работе Илья повез краску на производство — и эта поездка обернулась для него длительными разбирательствами и крупным долгом. В дороге груз сдвинулся, несколько ведер упали, краска залила около двух километров дороги. Предпринимателю пришлось возместить ущерб, а потом он потребовал с Ильи почти 8 тысяч рублей. История растянулась больше чем на два года, но в итоге дело пересмотрели. Рассказываем, чем все закончилось.
+</p><p><a href="https://money.onliner.by/2026/12/06/odin-rabochij-den-obernulsya-dolgom-pochti-v-8-tysyach-sud-peresmotrel-delo">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Новый резиноподобный материал может стать основой гибкой электроники</title>
+      <link>https://4pda.to/2026/12/06/463877/novyj_rezinopodobnyj_material_mozhet_stat_osnovoj_gibkoj_elektroniki/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463877/novyj_rezinopodobnyj_material_mozhet_stat_osnovoj_gibkoj_elektroniki/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:45:00 +0000</pubDate>
+      <description><![CDATA[Учёные из Южной Кореи, Австралии и Китая разработали полупроводник, который можно растянуть вдвое без трещин и потери формы. Материал выдержал тысячу циклов растяжения и сохранил способность проводить [...]]]></description>
+    </item>
+    <item>
+      <title>Игрок воссоздал классическую Counter-Strike в AutoCAD — программе для чертежей</title>
+      <link>https://4pda.to/2026/12/06/464050/igrok_vossozdal_klassicheskuyu_counter_strike_v_autocad_programme_dlya_chertezhej/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/464050/igrok_vossozdal_klassicheskuyu_counter_strike_v_autocad_programme_dlya_chertezhej/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:15:00 +0000</pubDate>
+      <description><![CDATA[У инженеров и архитекторов появился новый способ скоротать обеденный перерыв. Разработчик под ником mihonder умудрился воссоздать классическую Counter-Strike прямо в AutoCAD — программе, предназначенной [...]]]></description>
+    </item>
+    <item>
+      <title>Топ электромобилей из эпохи, когда о «китайцах» еще не думали</title>
+      <link>https://auto.onliner.by/go/1077836</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/06/elektromobili-nemeckix-marok</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:38 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/06/elektromobili-nemeckix-marok"><img alt="" src="https://content.onliner.by/news/thumbnail/8b468019deffb782a5f73e18415d265a.jpg" /></a></p><p>Это сейчас словосочетание «китайский электромобиль» можно считать устойчивым, но каких-то лет 5—7 назад мы знакомились с «зелеными» моделями совсем на других примерах. Именно эти автомобили активно везли в Беларусь из США и Европы. Некоторые из них актуальны для импорта и сейчас, хотя уже достаточно предложений и на нашем вторичном рынке. Какие же модели заслуживают внимания в первую очередь? Рассмотрим варианты из разных ценовых сегментов, а заодно поищем их на <a href="https://ab.onliner.by/" target="_blank">«Автобарахолке»</a>.
+</p><p><a href="https://auto.onliner.by/2026/12/06/elektromobili-nemeckix-marok">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Термос, кружка или термостакан: подробная инструкция по выбору посуды, которая сохранит тепло</title>
+      <link>https://people.onliner.by/go/435087</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/06/termokruzhki</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:05 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/06/termokruzhki"><img alt="" src="https://content.onliner.by/news/thumbnail/319c421ed6b86f07aa543b000d2be381.jpeg" /></a></p><p>Историю термоса можно описать одной фразой: «Физик придумал, бизнесмен заработал». Когда шотландский ученый Джеймс Дьюар в 1892 году разработал вакуумный сосуд для криогенных опытов, он даже не думал оформлять на него права. Идеей воспользовался немецкий мастер Рейнгольд Бургер: заковал стеклянную колбу в металл, добавил крышку-чашку и оформил патент на конструкцию. Первые термосы поступили в продажу больше ста лет назад, и с тех пор многое изменилось. Принцип работы остался прежним, однако самих наследников сосуда Дьюара в Каталоге Onlíner теперь сотни: от умных кружек с дисплеем до двухлитровых походных «броневиков». Рассказываем, чем они отличаются и на что смотреть, чтобы не ошибиться с выбором.</p><p><a href="https://people.onliner.by/2026/12/06/termokruzhki">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Hyundai показала компактный электрокроссовер IONIQ M</title>
+      <link>https://4pda.to/2026/12/06/463884/hyundai_pokazala_kompaktnyj_elektrokrossover_ioniq_m/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463884/hyundai_pokazala_kompaktnyj_elektrokrossover_ioniq_m/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
+      <description><![CDATA[На автосалоне в Гуанчжоу Hyundai представила концепт Mercury — предвестника нового доступного электрокроссовера для китайского рынка. Серийная модель появится в 2027 году под названием IONIQ M и станет [...]]]></description>
+    </item>
+    <item>
+      <title>Исследование: всё больше людей используют ChatGPT в качестве психолога</title>
+      <link>https://4pda.to/2026/12/05/463966/issledovanie_vsyo_bolshe_lyudej_ispolzuyut_chatgpt_v_kachestve_psikhologa/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/05/463966/issledovanie_vsyo_bolshe_lyudej_ispolzuyut_chatgpt_v_kachestve_psikhologa/</guid>
+      <pubDate>Sat, 05 Dec 2026 19:45:00 +0000</pubDate>
+      <description><![CDATA[Всё больше молодых людей обращаются к чат-ботам за психологической поддержкой. Согласно новому исследованию, такой опыт связан с более выраженными симптомами тревоги и депрессии.
+Учёные опросили 1500 [...]]]></description>
+    </item>
+    <item>
+      <title>Новый материал ускоряет обмен сигналами между электроникой и живыми тканями</title>
+      <link>https://4pda.to/2026/12/05/463932/novyj_material_uskoryaet_obmen_signalami_mezhdu_elektronikoj_i_zhivymi_tkanyami/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/05/463932/novyj_material_uskoryaet_obmen_signalami_mezhdu_elektronikoj_i_zhivymi_tkanyami/</guid>
+      <pubDate>Sat, 05 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[Исследователи Пенсильванского университета создали материал, который помогает электронным устройствам быстрее считывать сигналы живых тканей. Он также защищает их от воды, которая со временем может повредить [...]]]></description>
     </item>
     <item>
       <title>Furion разрабатывает полноприводный электробайк мощностью 326 л. с.</title>
@@ -329,14 +417,6 @@
       <category>Кошелек</category>
     </item>
     <item>
-      <title>«Абсолютный шедевр». Вот почему белорусы в восторге от новой GTA (видео)</title>
-      <link>https://tech.onliner.by/go/804615</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/05/belorusy-o-gta-vi</guid>
-      <pubDate>Sat, 05 Dec 2026 05:00:12 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/05/belorusy-o-gta-vi"><img alt="" src="https://content.onliner.by/news/thumbnail/28290dd8cd8298acf2709c21b262e9b4.jpg" /></a></p><p>GTA VI — однозначный хит 2026 года, и об этом говорят плюс-минус все — от геймеров и критиков до тех, кто следит за продажами игры. Так, свежий релиз Rockstar Games <a href="https://www.forbes.com/sites/conormurray/2026/12/02/gta-vi-approaches-staggering-5-billion-in-estimated-revenue-has-cratered-rest-of-gaming-ecosystem/" target="_blank">заработал</a> практически $5 млрд менее чем за две недели после выхода. Мы уже <a href="https://tech.onliner.by/2026/11/25/gta-vi-review/" target="_blank">успели</a> оценить этот проект, а сейчас обратились за отзывами к белорусским геймерам — вот их реакция на то, какой получилась GTA VI.</p><p><a href="https://tech.onliner.by/2026/12/05/belorusy-o-gta-vi">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
       <title>Виртуальная реальность помогает пожарным готовиться к работе</title>
       <link>https://4pda.to/2026/12/05/463982/virtualnaya_realnost_pomogaet_pozharnym_gotovitsya_k_rabote/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/05/463982/virtualnaya_realnost_pomogaet_pozharnym_gotovitsya_k_rabote/</guid>
@@ -357,15 +437,6 @@
       <guid isPermaLink="false">https://4pda.to/2026/12/05/463981/elektrokrossover_lucid_gravity_ustanovil_mirovoj_rekord_po_zapasu_khoda/</guid>
       <pubDate>Sat, 05 Dec 2026 04:15:00 +0000</pubDate>
       <description><![CDATA[Электрический кроссовер Lucid Gravity Grand Touring установил мировой рекорд дальности хода&nbsp;для внедорожников на одной зарядке. Он проехал более тысячи километров по дорогам Франции, не останавливаясь [...]]]></description>
-    </item>
-    <item>
-      <title>Лондон накрыло туманом, который убивал. Так погибли 12 тысяч человек</title>
-      <link>https://realt.onliner.by/go/869021</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/05/velikij-smog-london</guid>
-      <pubDate>Sat, 05 Dec 2026 04:00:21 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/05/velikij-smog-london"><img alt="" src="https://content.onliner.by/news/thumbnail/bb152676a7b11113456ad5e0a9cab0d0.jpg" /></a></p><p>Сначала все подумали, что на город просто спустился туман, столь для него привычный. Спустя сутки стало очевидно, что несчастный Лондон вновь оказался в «гороховом супе», как британцы прозвали грязно-желтый смог, периодически окутывавший британскую столицу. То, что в этот раз явление носило беспрецедентный характер, стало ясно куда позже, и первыми это поняли врачи в больницах, патологоанатомы в моргах, флористы, торговавшие цветами и венками, и гробовщики в погребальных конторах. В декабре 1952 года целых пять дней один из крупнейших мегаполисов мира был погружен в смертоносную мглу, жертвами которой прямо или косвенно стали 12 тысяч человек. Сегодня вспоминаем, какое сочетание природных и человеческих факторов привело к этой трагедии, омрачившей первые месяцы царствования королевы Елизаветы II, но изменившей отношение обычных британцев к экологии.
-</p><p><a href="https://realt.onliner.by/2026/12/05/velikij-smog-london">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
     </item>
     <item>
       <title>LG показала двуногого домашнего робота CLOiD</title>
@@ -397,44 +468,6 @@ ASUS [...]]]></description>
       <pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
       <description><![CDATA[Telegram становится всё больше похож на социальную сеть. В мессенджере появилась отдельная лента публикаций из каналов — в том числе с функцией рекомендованных постов.
 Выясняем, как пользоваться новостной [...]]]></description>
-    </item>
-    <item>
-      <title>«Водители в скорых». В Минске серьезное ДТП: бус отбросило аж за тротуар (видео, обновлено)</title>
-      <link>https://auto.onliner.by/go/1278037</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/04/voditeli-v-skoryx-v-minske-sereznoe-dtp-bus-otbrosilo-azh-za-troutar</guid>
-      <pubDate>Fri, 04 Dec 2026 16:43:17 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/04/voditeli-v-skoryx-v-minske-sereznoe-dtp-bus-otbrosilo-azh-za-troutar"><img alt="" src="https://content.onliner.by/news/thumbnail/fd1b0c7c30b35ab07547bbfe06126161.jpg" /></a></p><p>Читатель сообщает о серьезной аварии в Минске на улице Гинтовта (ориентир — здание №28). Судя по всему, там на перекрестке столкнулись легковушка и бус. Легковое авто сильно повреждено спереди, а вот бус, помятый с левой стороны, оказался далеко за пределами проезжей части. От удара его выбросило за тротуар на зеленую зону.</p><p><a href="https://auto.onliner.by/2026/12/04/voditeli-v-skoryx-v-minske-sereznoe-dtp-bus-otbrosilo-azh-za-troutar">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Аналитики дали неутешительный прогноз для рынка смартфонов на 2027 год</title>
-      <link>https://4pda.to/2026/12/04/464069/analitiki_dali_neuteshitelnyj_prognoz_dlya_rynka_smartfonov_na_2027_god/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/04/464069/analitiki_dali_neuteshitelnyj_prognoz_dlya_rynka_smartfonov_na_2027_god/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:30:00 +0000</pubDate>
-      <description><![CDATA[Покупка нового смартфона в ближайшие годы рискует стать ещё менее доступной. Аналитики IDC ожидают, что кризис на рынке памяти продолжит давить на производителей, вынуждая их повышать цены и сокращать [...]]]></description>
-    </item>
-    <item>
-      <title>Обзор TCL 25P2A Pro: геймерский экран на все случаи жизни</title>
-      <link>https://4pda.to/2026/12/04/464082/obzor_tcl_25p2a_pro_gejmerskij_ekran_na_vse_sluchai_zhizni/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/04/464082/obzor_tcl_25p2a_pro_gejmerskij_ekran_na_vse_sluchai_zhizni/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:30:00 +0000</pubDate>
-      <description><![CDATA[Компактный QHD-экран, частота обновления 360 Гц и подсветка Mini LED — проверяем, насколько удачно игровой TCL 25P2A Pro сочетает качества киберспортивного монитора и дисплея для зрелищных игр.
-TCL многим [...]]]></description>
-    </item>
-    <item>
-      <title>Автор PUBG обещал создать игру размером с Землю. Теперь он банкрот</title>
-      <link>https://4pda.to/2026/12/04/464075/avtor_pubg_obeschal_sozdat_igru_razmerom_s_zemlyu_teper_on_bankrot/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/04/464075/avtor_pubg_obeschal_sozdat_igru_razmerom_s_zemlyu_teper_on_bankrot/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:15:00 +0000</pubDate>
-      <description><![CDATA[После того&nbsp;как создатель PUBG Брендан Грин оставил своё детище корейскому гиганту Krafton, он начал разработку нового амбициозного проекта. Похоже, с этим покончено.
-Студия PlayerUnknown Productions [...]]]></description>
-    </item>
-    <item>
-      <title>Google выпустила семь новых фишек для Android: что изменилось и кому ждать?</title>
-      <link>https://4pda.to/2026/12/04/464070/google_vypustila_sem_novykh_fishek_dlya_android_chto_izmenilos_i_komu_zhdat/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/04/464070/google_vypustila_sem_novykh_fishek_dlya_android_chto_izmenilos_i_komu_zhdat/</guid>
-      <pubDate>Fri, 04 Dec 2026 14:00:00 +0000</pubDate>
-      <description><![CDATA[Декабрьское обновление Android Drop содержит интересные функции, среди которых — передача файлов касанием двух телефонов, автомонтаж роликов под музыку в Google Photos, перевод языка жестов и 3D-эмодзи. [...]]]></description>
     </item>
     <item>
       <title>Collabora Office for Web 26.04.6.3 Ships With Signed SBOM and Self-Hostable Machine Translation</title>
