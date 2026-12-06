@@ -5,7 +5,7 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Sun, 06 Dec 2026 06:00:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:54:46 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
     <item>
@@ -17,38 +17,229 @@
       <category>First Look</category>
     </item>
     <item>
-      <title>FOSS Weekly #26.49: Mint KDE, Mint Dock, Mint 27 Features and Other Non-Mint Linux Stuff</title>
-      <link>https://feed.itsfoss.com/link/24361/17555303/foss-weekly-26-49</link>
-      <guid isPermaLink="false">6b0ff01ca56cc40001cd5a0f</guid>
-      <pubDate>Thu, 03 Dec 2026 14:26:06 +0000</pubDate>
-      <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/foss-weekly.webp" /></figure>
-<p>Before you see all the "Mint" stuff, let's start with minty fresh news.</p><p>Heribert Gasparoli, a developer based in Switzerland, built <a href="https://itsfoss.com/klacks-overview/">Klacks</a> after watching his wife's home care provider struggle with staff scheduling. Yes, he used AI but this is one of the many examples where people are solving actual, real problems with AI instead of making slop videos.</p><p>There is also good news for small business owners, as <a href="https://itsfoss.com/news/proton-pass-basic-launch/">Proton password manager with shared vault for teams is available for free</a>. Team limit is 30 members.</p><p><a href="https://itsfoss.com/news/raspberry-pi-os-browser-removal/">Raspberry Pi OS is dropping web browsers</a> and moving to daily builds for the ISO. Reason is security in the age of AI finding vulnerabilities and causing security issues. The <a href="https://itsfoss.com/news/linux-vme-user-driver-removal/">vme_user driver and VME bus support</a> were dropped from the Linux kernel's staging for the same reasons.</p><p>Yes, AI is a double-edged sword. It can be used for both good and bad. Privacy messaging app Signal <a href="https://itsfoss.com/news/signal-blocks-gemini-siri-ai/">is blocking AI assistants</a> like Gemini and Siri from reading its chats on phones. The protection turns on by default on iPhone and switches on automatically on Android the first time an assistant tries to read the screen. </p><p>By the way, Linux Mint <a href="https://itsfoss.com/news/linux-mint-kde-gnome-prototypes/">has already tested KDE and GNOME editions</a>, but they're still only a distant possibility. If it comes to pass, the stable versions would use stock Plasma or GNOME. Fun fact. Linux Mint already had a KDE edition until 2017-18.</p><p>I am rooting for this <a href="https://www.kickstarter.com/projects/loda/slashvibe?ref=cvood5">new open source gadget that I recently came across</a>. I take voice notes when I am trying a new tool. A dedicated local AI companion would be excellent.</p>
-<!--kg-gated-block:begin nonMember:true memberSegment:"status:free" --><div class="kg-card kg-cta-card kg-cta-bg-grey kg-cta-minimal    ">
-            
-            <div class="kg-cta-content">
-                
-                
-                    <div class="kg-cta-content-inner">
-                    
-                        <div class="kg-cta-text">
-                            <p dir="ltr"><span style="white-space: pre-wrap;">We have existed for the past 14 years with the support of readers like you. We keep our articles and tutorials accessible to everyone for free. No paywall. </span><br /><br /><span style="white-space: pre-wrap;">Our readers like you make this possible. If It's FOSS has helped you, please help us by opting for a Plus membership. </span><a class="cta-link-color" href="https://itsfoss.com/holiday26" rel="noreferrer"><span style="white-space: pre-wrap;">Yearly is discounted to $44</span></a><span style="white-space: pre-wrap;"> per year and </span><a class="cta-link-color" href="https://itsfoss.com/lifetime-membership/"><span style="white-space: pre-wrap;">lifetime membership</span></a><span style="white-space: pre-wrap;"> is discounted to $129 instead of $149 for the festivities. One-off </span><a class="cta-link-color" href="https://ko-fi.com/itsfoss" rel="noreferrer"><span style="white-space: pre-wrap;">donation is also appreciated</span></a><span style="white-space: pre-wrap;">.</span></p>
-                        </div>
-                    
-                    
-                        <a class="kg-cta-button " href="https://itsfoss.com/lifetime-membership/" style="background-color: #000000; color: #ffffff;">
-                            Get Lifetime membership ($20 off)
-                        </a>
-                        
-                    </div>
-                
-            </div>
-        </div><!--kg-gated-block:end-->
-<h2 id="%F0%9F%A7%A0-what-we%E2%80%99re-thinking-about">&#129504; What We&rsquo;re Thinking About</h2><p>Android developers are facing a different kind of "identity crisis". Any developer making money from their apps will be considered a trader and in that case, <a href="https://itsfoss.com/news/google-play-developer-address-public/">their address and phone number will be listed in public</a>. For companies, it's okay. For individual developers, it violates their privacy, and no, you cannot use a PO Box number.</p><h2 id="upgrade-your-linux-skill-for-less">Upgrade your Linux skill for less</h2><p>Here's the roadmap for upgrading your Linux skills in 2027.</p><p>If you want to make a career in Linux or DevOps or IT, <a href="https://www.awin1.com/cread.php?awinmid=85919&amp;awinaffid=429005&amp;ued=https%3A%2F%2Ftraining.linuxfoundation.org%2Fcyber-week-2026%2F&amp;platform=pl&amp;ref=itsfoss.com">take advantage of the Linux Foundation Cyber Monday deal</a>. Get a certification exam like LFCS, CKA, CKAD etc, the ones that are widely sought after in the industry. You get them at 50% off.</p><p>No, you don't have to attempt the exam immediately. You can take the exam twice within a span of one year. Give yourself a couple of months, attempt the exam. If it did not go well, prepare for it again and attempt it again. </p><p>You can also get certification for fun. Like I have got LFCS and <a href="https://www.awin1.com/cread.php?awinmid=85919&amp;awinaffid=429005&amp;ued=https%3A%2F%2Ftraining.linuxfoundation.org%2Fcyber-week-2026%2F&amp;platform=pl&amp;ref=itsfoss.com">MCPA</a>, even though I am not looking for a job. Still a good way to motivate myself to keep on learning.</p><p>Then if you need some reference material to learn, you can <a href="https://humblebundleinc.sjv.io/level-up-your-linux-skills" rel="noreferrer">check out this video course deal on Humble Bundle</a>. It has some distro focused courses for regular Linux users and it also has courses for advanced topics like Kubernetes. This deal basically gives you a coupon code to use at Packt. That's where you will be accessing these courses. I don't think downloads are allowed.</p><p>If videos are not your thing, there is a <a href="https://humblebundleinc.sjv.io/WOMxNG">Linux networking, security and DevOps ebook bundle as well</a>. That is worth checking out as well.</p><h2 id="%F0%9F%A7%AE-linux-tips-tutorials-and-learnings">&#129518; Linux Tips, Tutorials, and Learnings</h2><p>On Arch Linux, <a href="https://itsfoss.com/arch-linux-repos/#testing-repositories" rel="noreferrer">testing repos</a> hold packages not ready for production, like Core-testing for the newest kernel on recent hardware. Those repos aren't worth the hassle, and Extra-testing can break your system unless Core-testing is enabled too.</p><p>Traditional partitions lock each chunk of disk to one purpose, so a full root can't use free space sitting in a nearly empty home. <a href="https://itsfoss.com/btrfs-subvolumes/">Btrfs subvolumes fix that</a> by sharing one storage pool without requiring resizing.</p><p>Retro-style games are having a comeback, and plenty run on Linux, either natively or through Proton. <a href="https://itsfoss.com/retro-games-linux/">Our roundup of 20 picks</a> ranges from Megabonk to Half-Life and also includes some open source titles.</p><p>Not many people know that you can <a href="https://itsfoss.com/mint-dock-tool/">use dock in Mint</a>. Yes, Mint is pretty customizable, too.</p><h2 id="%F0%9F%91%B7-homelab-and-hardware-corner">&#128119; Homelab and Hardware Corner</h2><p>This <a href="https://itsfoss.com/news/slashvibe-crowdfuinding/">small desk display works as an AI companion</a>. You can also take meeting and personal notes with it.</p><h2 id="%E2%9C%A8-apps-and-projects-highlights">&#10024; Apps and Projects Highlights</h2><p>Puter's <a href="https://itsfoss.com/puter-builder/">AI Builder</a> is a low-effort way to make simple websites and apps from a prompt.</p><p><a href="https://itsfoss.com/virola-review/">Virola</a> is a self-hosted team messenger with calls, and the server uses under 50MB of RAM. The catch is admin work, since user and permission management only works in the desktop app.</p><p>And we also tested a <a href="https://itsfoss.com/snippai-review/">screenshot tool with a built-in AI-based OCR tool</a> that specializes in capturing complex mathematical formulas (and probably doctor's handwritings too).</p><h2 id="%F0%9F%93%BD%EF%B8%8F-videos-for-you">&#128253;&#65039; Videos for You</h2><p>You have read about the <a href="https://itsfoss.com/news/linux-mint-27-features/">new features in Linux Mint 27</a>. See them in <a href="https://youtu.be/1GpeHAhIdxw">action in our latest video</a>.</p><figure class="kg-card kg-embed-card"></figure><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.youtube.com/@itsfoss">Subscribe to It's FOSS YouTube Channel</a></div><h2 id="%F0%9F%92%A1-quick-handy-tip">&#128161; Quick Handy Tip</h2><figure class="kg-card kg-image-card"><img alt="kde plasma panel tip" class="kg-image" height="451" src="https://itsfoss.com/content/images/2026/12/add-shortcuts-panel.png" width="759" /></figure><p>In KDE Plasma's Panel, you can give shortcuts to items. For example, right-click on the up-arrow near system tray and then select "Configure system tray."</p><p>Now, go into the "Keyboard Shorcuts" section and give it a keybinding. When you press that keybind, the system tray will open. You can add such keybinding to many panel areas as well.</p><h2 id="%F0%9F%8E%8B-fun-in-the-fossverse">&#127883; Fun in the FOSSverse</h2><p>GTA VI memes are everywhere, so I made one for Linux users &#128516;</p><figure class="kg-card kg-image-card"><img alt="gta 6 arch linux meme" class="kg-image" height="1799" src="https://itsfoss.com/content/images/2026/12/meme81112.jpg" width="1440" /></figure><h2 id="%F0%9F%93%86-trivia-bit">&#128198; <strong>Trivia Bit</strong></h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="norc installation at a facility" class="kg-image" height="1483" src="https://itsfoss.com/content/images/2026/12/norc-1955.jpeg" width="1902" /><figcaption><i><em class="italic" style="white-space: pre-wrap;">Source: </em></i><a href="https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Dahlgren/Who-We-Are/History/Blogs/NORC/"><i><em class="italic" style="white-space: pre-wrap;">Naval Sea Systems Command</em></i></a></figcaption></figure><p>On December 2, 1954, IBM presented the <a href="https://en.wikipedia.org/wiki/IBM_Naval_Ordnance_Research_Calculator">NORC</a> to the US Navy. One of the world's most powerful computers at the time, it could calculate pi to over 3,000 decimal places.</p><p><strong><em>Keep on Linux-ing, DIY-ing, and Tinker-ing!</em></strong> &#128640;&#128516;</p>
-<img height="1" src="https://feed.itsfoss.com/link/24361/17555303.gif" width="1" />]]></description>
-      <category>Newsletter ✉️</category>
+      <title>Учёные поняли, как собирать воду из воздуха даже в пустыне</title>
+      <link>https://4pda.to/2026/12/06/463926/uchyonye_ponyali_kak_sobirat_vodu_iz_vozdukha_dazhe_v_pustyne/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463926/uchyonye_ponyali_kak_sobirat_vodu_iz_vozdukha_dazhe_v_pustyne/</guid>
+      <pubDate>Sun, 06 Dec 2026 18:15:00 +0000</pubDate>
+      <description><![CDATA[В пустыне Саудовской Аравии испытали установку, которая добывает воду прямо из воздуха. За сутки она собирала в среднем 47 мл или примерно три столовые ложки воды. Этого пока недостаточно для бытовых нужд, [...]]]></description>
     </item>
     <item>
-      <title>Где устроить новогоднюю фотосессию без брони и оплаты? Собрали лучшие места в Минске</title>
+      <title>В Китае создают 61-тонный беспилотный самолёт Huanying 60</title>
+      <link>https://4pda.to/2026/12/06/463935/v_kitae_sozdayut_61_tonnyj_bespilotnyj_samolyot_huanying_60/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463935/v_kitae_sozdayut_61_tonnyj_bespilotnyj_samolyot_huanying_60/</guid>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[Китайская Shaanxi Aircraft Industry перевела проект беспилотного грузового самолёта Huanying 60 на стадию инженерной разработки и создания демонстрационного образца. Его называют первым в мире беспилотным [...]]]></description>
+    </item>
+    <item>
+      <title>Гуманоид UBTech Walker S3 способен самостоятельно менять батарею за 30 секунд</title>
+      <link>https://4pda.to/2026/12/06/463921/gumanoid_ubtech_walker_s3_sposoben_samostoyatelno_menyat_batareyu_za_30_sekund/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463921/gumanoid_ubtech_walker_s3_sposoben_samostoyatelno_menyat_batareyu_za_30_sekund/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:45:00 +0000</pubDate>
+      <description><![CDATA[Китайская компания UBTech представила гуманоидного робота Walker S3 для работы на заводах и складах. Он предназначен для сортировки деталей, перемещения грузов, погрузки, разгрузки и проверки качества.
+[youtube=OLpTkDL8pqE:640:360:::0]
+Одной [...]]]></description>
+    </item>
+    <item>
+      <title>Мини-камеру Lit можно носить на связке ключей</title>
+      <link>https://4pda.to/2026/12/06/463922/mini_kameru_lit_mozhno_nosit_na_svyazke_klyuchej/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463922/mini_kameru_lit_mozhno_nosit_na_svyazke_klyuchej/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:30:00 +0000</pubDate>
+      <description><![CDATA[Компания Lit представила крошечную цифровую камеру, которую можно носить на связке ключей в качестве брелока. Несмотря на размеры, она снимает фотографии с разрешением 8 Мп, записывает видео в Full HD [...]]]></description>
+    </item>
+    <item>
+      <title>Таурин увеличивает срок службы солнечных панелей в 5 раз</title>
+      <link>https://4pda.to/2026/12/06/463964/taurin_uvelichivaet_srok_sluzhby_solnechnykh_panelej_v_5_raz/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463964/taurin_uvelichivaet_srok_sluzhby_solnechnykh_panelej_v_5_raz/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:15:00 +0000</pubDate>
+      <description><![CDATA[Учёные из Южной Кореи нашли способ замедлить износ солнечных элементов нового типа. Для этого они использовали таурин — вещество, которое входит в состав некоторых пищевых добавок. Тонкий слой этого соединения [...]]]></description>
+    </item>
+    <item>
+      <title>Elecrow PiTower Gen 2 Gives Your Raspberry Pi 5 a Mini PC Makeover</title>
+      <link>https://feed.itsfoss.com/link/24361/17559170/elecrow-pitower-gen-2-review</link>
+      <guid isPermaLink="false">6b154f813f4160000123407e</guid>
+      <pubDate>Sun, 06 Dec 2026 13:52:01 +0000</pubDate>
+      <description><![CDATA[Elecrow PiTower Gen 2 with the stats screen and RGB lights on]]></description>
+      <category>Gadgets 🎛️</category>
+    </item>
+    <item>
+      <title>Робопёс ANYmal D с алгоритмами Apple прошёл альпийский маршрут</title>
+      <link>https://4pda.to/2026/12/06/463916/robopyos_anymal_d_s_algoritmami_apple_proshyol_alpijskij_marshrut/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463916/robopyos_anymal_d_s_algoritmami_apple_proshyol_alpijskij_marshrut/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:45:00 +0000</pubDate>
+      <description><![CDATA[Робот ANYmal D прошёл 10,1 км по швейцарским Альпам. Он самостоятельно выбирал дорогу, обходил камни и преодолевал крутые склоны. На протяжении почти всего пути робот обходился без помощи человека.
+[youtube=xcqVpbgklD4:640:360:::0]
+За [...]]]></description>
+    </item>
+    <item>
+      <title>«Жидкое» волокно защищает от комаров даже после нескольких лет стирок</title>
+      <link>https://4pda.to/2026/12/06/463876/zhidkoe_volokno_zaschischaet_ot_komarov_dazhe_posle_neskolkikh_let_stirok/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463876/zhidkoe_volokno_zaschischaet_ot_komarov_dazhe_posle_neskolkikh_let_stirok/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:30:00 +0000</pubDate>
+      <description><![CDATA[Учёные из швейцарской лаборатории Empa разработали волокно для москитных сеток, которое постепенно выделяет инсектицид. Технология должна помочь бороться с комарами, устойчивыми к распространённым средствам [...]]]></description>
+    </item>
+    <item>
+      <title>Ashy Terminal: SSH, SFTP and a File Manager in One Terminal</title>
+      <link>https://feed.itsfoss.com/link/24361/17559171/ashy-terminal</link>
+      <guid isPermaLink="false">6b123f0e75d50d00016c5bbf</guid>
+      <pubDate>Sun, 06 Dec 2026 13:11:14 +0000</pubDate>
+      <description><![CDATA[Ashy Terminal]]></description>
+      <category>Terminal Tools</category>
+    </item>
+    <item>
+      <title>Рыбаки уже вовсю сидят на первом льду. Видео из Дзержинска (видео)</title>
+      <link>https://people.onliner.by/go/1349699</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/06/rybaki-uzhe-vovsyu-sidyat</guid>
+      <pubDate>Sun, 06 Dec 2026 12:53:14 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/06/rybaki-uzhe-vovsyu-sidyat"><img alt="" src="https://content.onliner.by/news/thumbnail/6319e8f935589b2744e37dfea03713b6.jpg" /></a></p><p>Снега еще толком нет, а любители зимней рыбалки уже открыли сезон. В местном паблике Дзержинска <a href="https://t.me/fanipolby/21518">опубликовали</a> видео, снятое в субботу, 5 декабря, на городском водохранилище. Судя по кадрам, желающих порыбачить на первом льду набралось немало.</p><p><a href="https://people.onliner.by/2026/12/06/rybaki-uzhe-vovsyu-sidyat">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>В «Минск-Мире» сдают двухкомнатную квартиру за 500 рублей. Но есть нюансы</title>
+      <link>https://realt.onliner.by/go/1146515</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/06/v-minsk-mire-sdayut</guid>
+      <pubDate>Sun, 06 Dec 2026 12:32:50 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/06/v-minsk-mire-sdayut"><img alt="" src="https://content.onliner.by/news/thumbnail/e5f27c38de285f92831a10db751c043b.jpg" /></a></p><p>На одной из популярных барахолок <a href="https://re.kufar.by/vi/minsk/snyat/kvartiru/1098430801">появилось</a> любопытное предложение для тех, кто ищет недорогое жилье в столице. За 500 рублей в месяц можно арендовать двухкомнатную квартиру площадью 57 «квадратов» в «Минск-Мире». Правда, даже поход в туалет здесь потребует небольшой прогулки.</p><p><a href="https://realt.onliner.by/2026/12/06/v-minsk-mire-sdayut">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Чип с живыми тканями позволяет наблюдать за распространением рака</title>
+      <link>https://4pda.to/2026/12/06/463934/chip_s_zhivymi_tkanyami_pozvolyaet_nablyudat_za_rasprostraneniem_raka/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463934/chip_s_zhivymi_tkanyami_pozvolyaet_nablyudat_za_rasprostraneniem_raka/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:15:00 +0000</pubDate>
+      <description><![CDATA[Сотрудники Колумбийского университета создали чип, на котором можно наблюдать, как раковые клетки распространяются по организму.  С его помощью учёные&nbsp;смогли проследить, как рак проникает в другие [...]]]></description>
+    </item>
+    <item>
+      <title>В Минске открыли новый участок дороги. Изменится и маршрут автобуса</title>
+      <link>https://auto.onliner.by/go/1278288</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/06/v-minske-otkryli-novyj</guid>
+      <pubDate>Sun, 06 Dec 2026 12:11:46 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/06/v-minske-otkryli-novyj"><img alt="" src="https://content.onliner.by/news/thumbnail/944396196ef80dbfd214aa38e13f33df.jpg" /></a></p><p>У жителей «Северного берега» появился еще один вариант добраться до своего жилого комплекса на автомобиле. В субботу, 5 декабря, для движения открыли участок улицы Иосифа Лангбарда, который соединяет жилой комплекс с улицей Карастояновой.</p><p><a href="https://auto.onliner.by/2026/12/06/v-minske-otkryli-novyj">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Новая краска не выцветает и почти ничего не весит</title>
+      <link>https://4pda.to/2026/12/06/463881/novaya_kraska_ne_vytsvetaet_i_pochti_nichego_ne_vesit/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463881/novaya_kraska_ne_vytsvetaet_i_pochti_nichego_ne_vesit/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:45:00 +0000</pubDate>
+      <description><![CDATA[Исследователи из Университета Кобе разработали покрытие, которое создаёт яркий цвет без обычных красителей и пигментов. Оно не должно выцветать под воздействием света, сохраняет оттенок под разными углами [...]]]></description>
+    </item>
+    <item>
+      <title>Представлен Bowio 3 — необычный светильник для комфортного чтения</title>
+      <link>https://4pda.to/2026/12/06/463883/predstavlen_bowio_3_neobychnyj_svetilnik_dlya_komfortnogo_chteniya/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463883/predstavlen_bowio_3_neobychnyj_svetilnik_dlya_komfortnogo_chteniya/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:30:00 +0000</pubDate>
+      <description><![CDATA[Большинство светильников для чтения крепятся к обложке и направляют свет на страницы из одной точки. Из-за этого освещение получается неравномерным, а на развороте появляются тени. Новое решение от компании&nbsp;Bowio [...]]]></description>
+    </item>
+    <item>
+      <title>Белорус забыл забрать авто с зарядки. Утром его ждал неприятный сюрприз (обновлено)</title>
+      <link>https://auto.onliner.by/go/1278270</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/06/belorus-zabyl-zabrat-avto</guid>
+      <pubDate>Sun, 06 Dec 2026 09:23:58 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/06/belorus-zabyl-zabrat-avto"><img alt="" src="https://content.onliner.by/news/thumbnail/7806adb99a36f6f17f3d0e666d9595f5.jpg" /></a></p><p>Поставить электромобиль на зарядку вечером и вспомнить о нем только утром — удовольствие, как оказалось, недешевое. В редакцию Onlíner обратился читатель, который по забывчивости оставил машину на зарядной станции Zaryadka. В итоге за простой ему насчитали в пять раз больше, чем за саму зарядку.</p><p><a href="https://auto.onliner.by/2026/12/06/belorus-zabyl-zabrat-avto">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Нейроинтерфейс позволяет управлять видеоиграми силой мысли</title>
+      <link>https://4pda.to/2026/12/06/463992/nejrointerfejs_pozvolyaet_upravlyat_videoigrami_siloj_mysli/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463992/nejrointerfejs_pozvolyaet_upravlyat_videoigrami_siloj_mysli/</guid>
+      <pubDate>Sun, 06 Dec 2026 09:15:00 +0000</pubDate>
+      <description><![CDATA[Учёные из Йельского университета создали систему, которая позволяет управлять игровым персонажем силой мысли. Во время эксперимента участники освоили разработку менее чем за один час.
+Исследователи [...]]]></description>
+    </item>
+    <item>
+      <title>В Китае загорелся грузовик в тоннеле. Погибли 26 человек</title>
+      <link>https://auto.onliner.by/go/1278266</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/06/v-kitae-zagorelsya-gruzovik</guid>
+      <pubDate>Sun, 06 Dec 2026 09:02:00 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/06/v-kitae-zagorelsya-gruzovik"><img alt="" src="https://content.onliner.by/news/thumbnail/48db23b72e826133e54d8a448ad1bca7.jpg" /></a></p><p>Крупный пожар произошел в провинции Фуцзянь на востоке Китая. В автомобильном тоннеле длиной 2,4 километра загорелся грузовик, из-за чего внутри оказались заблокированы несколько транспортных средств. По меньшей мере 26 человек погибли, еще десять находятся в больницах.</p><p><a href="https://auto.onliner.by/2026/12/06/v-kitae-zagorelsya-gruzovik">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>УЗИ можно будет делать с помощью носимого пластыря</title>
+      <link>https://4pda.to/2026/12/06/463882/uzi_mozhno_budet_delat_s_pomoschyu_nosimogo_plastyrya/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463882/uzi_mozhno_budet_delat_s_pomoschyu_nosimogo_plastyrya/</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <description><![CDATA[Исследователи из Массачусетского технологического института разработали эластичный полимер, который передаёт ультразвуковые волны без привычного медицинского геля. Материал не содержит воды, не высыхает [...]]]></description>
+    </item>
+    <item>
+      <title>Белорусам предлагают бесплатную поездку в Узбекистан и $600 в придачу. В чем подвох?</title>
+      <link>https://money.onliner.by/go/358739</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/06/belorusam-predlagayut-3</guid>
+      <pubDate>Sun, 06 Dec 2026 08:58:32 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/06/belorusam-predlagayut-3"><img alt="" src="https://content.onliner.by/news/thumbnail/11aaed3a2c129691abfe5e4dbfe8212c.jpg" /></a></p><p>Белорусам предлагают слетать в Узбекистан за чужой счет и заодно заработать $600. Объявления с таким предложением распространяются в социальных сетях и мессенджерах. Правда, у организаторов поездки есть одно условие: туристам нужно посетить несколько местных банков. В милиции объяснили, почему соглашаться на такое не стоит.</p><p><a href="https://money.onliner.by/2026/12/06/belorusam-predlagayut-3">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Не дождался зеленого. Нетрезвый бобруйчанин попал под колеса BMW (видео)</title>
+      <link>https://auto.onliner.by/go/1278257</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/06/ne-dozhdalsya-zelenogo</guid>
+      <pubDate>Sun, 06 Dec 2026 08:38:53 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/06/ne-dozhdalsya-zelenogo"><img alt="" src="https://content.onliner.by/news/thumbnail/17b72c51114e9a97b4496b24c7a40691.jpg" /></a></p><p>Вечером 5 декабря в Бобруйске случилось ДТП, в котором пострадал 34-летний местный житель. Мужчина переходил дорогу на красный свет и попал под колеса BMW.</p><p><a href="https://auto.onliner.by/2026/12/06/ne-dozhdalsya-zelenogo">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Солигорчанка нашла в автобусе более 9 тысяч рублей</title>
+      <link>https://money.onliner.by/go/358732</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/06/pensionerka-ostavila</guid>
+      <pubDate>Sun, 06 Dec 2026 08:32:50 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/06/pensionerka-ostavila"><img alt="" src="https://content.onliner.by/news/thumbnail/882d2350a8b9cac98b302e75ca104271.jpg" /></a></p><p>Когда 74-летней жительнице Солигорска позвонили из милиции и сообщили, что нашли ее деньги, женщина сначала не поверила. Оказалось, пенсионерка забыла в общественном транспорте сумочку с крупной суммой наличных и даже не успела обнаружить пропажу.</p><p><a href="https://money.onliner.by/2026/12/06/pensionerka-ostavila">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Солдатик возвращается. Вышел новый трейлер приквела «Пацанов» (видео)</title>
+      <link>https://tech.onliner.by/go/804680</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/06/soldatik-vozvrashhaetsya-2</guid>
+      <pubDate>Sun, 06 Dec 2026 08:29:51 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/06/soldatik-vozvrashhaetsya-2"><img alt="" src="https://content.onliner.by/news/thumbnail/469f7114d4ddb0ef95ce2b4bbaae6d33.jpg" /></a></p><p>Поклонникам «Пацанов» осталось ждать чуть меньше трех месяцев до выхода нового сериала по знакомой вселенной. На фестивале CCXP представили полноценный трейлер «Восхождения Воут» (Vought Rising), а заодно раскрыли дату премьеры — 3 марта 2027 года. Шоу выйдет на стриминговом сервисе Prime Video.</p><p><a href="https://tech.onliner.by/2026/12/06/soldatik-vozvrashhaetsya-2">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Минчанин продал машину за $60 тысяч. Почти $7 тысяч оказались фальшивыми</title>
+      <link>https://money.onliner.by/go/358726</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/06/minchanin-prodal-mashinu</guid>
+      <pubDate>Sun, 06 Dec 2026 08:26:55 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/06/minchanin-prodal-mashinu"><img alt="" src="https://content.onliner.by/news/thumbnail/eab375d80b0705eacf4c2c009ce98a7b.jpg" /></a></p><p>Продажа автомобиля за наличные доллары может обернуться неприятным сюрпризом. В МВД рассказали сразу о нескольких случаях, когда белорусы получали за свои машины поддельные деньги. Причем некоторые успевали ими рассчитаться, даже не подозревая, что купюры ненастоящие.</p><p><a href="https://money.onliner.by/2026/12/06/minchanin-prodal-mashinu">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Белорусы жалуются на нехватку билетов на поезда</title>
+      <link>https://people.onliner.by/go/1349690</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/06/belorusy-zhaluyutsya-na-nexvatku-biletov-na-poezda</guid>
+      <pubDate>Sun, 06 Dec 2026 08:23:10 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/06/belorusy-zhaluyutsya-na-nexvatku-biletov-na-poezda"><img alt="" src="https://content.onliner.by/news/thumbnail/fb3748b1c55f5ebde30a92897eb8691e.jpg" /></a></p><p>До Нового года еще несколько недель, а у некоторых белорусов уже возникли сложности с планированием праздничных поездок. В соцсетях жалуются, что свободных мест в поездах на нужные даты практически не осталось. Впрочем, у тех, кто не успел обзавестись билетами, еще есть шансы уехать. О том, как железная дорога справляется с повышенным спросом, <a href="https://ont.by/ru/society-ru/view/v-internete-zhalujutsja-chto-zh-d-bilety-na-novogodnie-prazdniki-raskupili-chto-predlagaet-bzhd-330001-2026/">рассказали</a> в эфире ОНТ.</p><p><a href="https://people.onliner.by/2026/12/06/belorusy-zhaluyutsya-na-nexvatku-biletov-na-poezda">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Дед Мороз переедет во дворец. В Беловежской пуще строят новую резиденцию</title>
+      <link>https://realt.onliner.by/go/1146506</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/06/ded-moroz-pereedet-vo</guid>
+      <pubDate>Sun, 06 Dec 2026 08:19:36 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/06/ded-moroz-pereedet-vo"><img alt="" src="https://content.onliner.by/news/thumbnail/4dcc6a881344b7e0f68e20594f490635.jpg" /></a></p><p>У Деда Мороза намечается новоселье. Уже в 2027 году он может сменить свой небольшой дом на целый дворец с собственным тронным залом. Строительство новой резиденции в Беловежской пуще уже идет, <a href="https://belta.by/regions/view/novuju-rezidentsiju-deda-moroza-strojat-v-belovezhskoj-pusche-814172-2026/">пишет</a> БЕЛТА.</p><p><a href="https://realt.onliner.by/2026/12/06/ded-moroz-pereedet-vo">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Вибрации крыльев способны сократить расход топлива самолётов</title>
+      <link>https://4pda.to/2026/12/06/463878/vibratsii_krylev_sposobny_sokratit_raskhod_topliva_samolyotov/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463878/vibratsii_krylev_sposobny_sokratit_raskhod_topliva_samolyotov/</guid>
+      <pubDate>Sun, 06 Dec 2026 07:45:00 +0000</pubDate>
+      <description><![CDATA[Учёные из Университета Колорадо в Боулдере нашли необычный способ уменьшить аэродинамическое сопротивление самолётов — не меняя форму их крыльев и не используя подвижные механизмы. Для этого предлагается [...]]]></description>
+    </item>
+    <item>
+      <title>Steam захлебнулся в нейрослопе: 83% игр ноября не привлекли и десяти человек</title>
+      <link>https://4pda.to/2026/12/06/464078/steam_zakhlebnulsya_v_nejroslope_83_igr_noyabrya_ne_privlekli_i_desyati_chelovek/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/464078/steam_zakhlebnulsya_v_nejroslope_83_igr_noyabrya_ne_privlekli_i_desyati_chelovek/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:25:00 +0000</pubDate>
+      <description><![CDATA[Steam давно перенасыщен играми, большинство из которых оказываются примитивными и мало кому нужными. В ноябре это стало заметно особенно: аналитики проверили, сколько новинок магазина были&nbsp;востребованы [...]]]></description>
+    </item>
+    <item>
+      <title>Аккумулятор GAC выдержал взрыв гранаты и не загорелся</title>
+      <link>https://4pda.to/2026/12/06/463880/akkumulyator_gac_vyderzhal_vzryv_granaty_i_ne_zagorelsya/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/06/463880/akkumulyator_gac_vyderzhal_vzryv_granaty_i_ne_zagorelsya/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+      <description><![CDATA[Китайская компания GAC представила аккумулятор Magazine Battery 3.0, способный выдерживать серьёзные повреждения при авариях. На одной из демонстраций инженеры взорвали под ним ручную гранату. Батарея [...]]]></description>
+    </item>
+    <item>
+      <title>Самая новогодняя прогулка: составили очень красивый маршрут по Минску</title>
       <link>https://people.onliner.by/go/1349416</link>
       <guid isPermaLink="false">https://people.onliner.by/2026/12/06/novogodnie-lokacii-minska</guid>
       <pubDate>Sun, 06 Dec 2026 05:00:58 +0000</pubDate>
@@ -74,7 +265,7 @@
       <category>Технологии</category>
     </item>
     <item>
-      <title>Один рабочий день обернулся долгом почти в 8 тысяч. Суд пересмотрел дело</title>
+      <title>Помните водителя, который разлил краску и задолжал почти 8 тысяч? Есть продолжение</title>
       <link>https://money.onliner.by/go/358589</link>
       <guid isPermaLink="false">https://money.onliner.by/2026/12/06/odin-rabochij-den-obernulsya-dolgom-pochti-v-8-tysyach-sud-peresmotrel-delo</guid>
       <pubDate>Sun, 06 Dec 2026 05:00:01 +0000</pubDate>
@@ -106,7 +297,7 @@
       <category>Авто</category>
     </item>
     <item>
-      <title>Термос, кружка или термостакан: подробная инструкция по выбору посуды, которая сохранит тепло</title>
+      <title>Эволюция термосов и термокружек. Гайд по выбору идеальной посуды</title>
       <link>https://people.onliner.by/go/435087</link>
       <guid isPermaLink="false">https://people.onliner.by/2026/12/06/termokruzhki</guid>
       <pubDate>Sun, 06 Dec 2026 04:00:05 +0000</pubDate>
@@ -179,43 +370,11 @@
       <category>Авто</category>
     </item>
     <item>
-      <title>Минчанка оформила на знакомую семь микрозаймов</title>
-      <link>https://money.onliner.by/go/358713</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/05/minchanka-oformila</guid>
-      <pubDate>Sat, 05 Dec 2026 12:25:11 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/05/minchanka-oformila"><img alt="" src="https://content.onliner.by/news/thumbnail/5a025a34ac578b9ed4a9d34059c73c87.jpg" /></a></p><p>Около 5 тысяч рублей задолжала белоруска по займам, хотя сама их не брала. Как выяснила милиция, к этому причастна ее знакомая — 27-летняя жительница Минска.</p><p><a href="https://money.onliner.by/2026/12/05/minchanka-oformila">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
       <title>Умная ткань способна выступать в качестве обезболивающего</title>
       <link>https://4pda.to/2026/12/05/463984/umnaya_tkan_sposobna_vystupat_v_kachestve_obezbolivayuschego/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/05/463984/umnaya_tkan_sposobna_vystupat_v_kachestve_obezbolivayuschego/</guid>
       <pubDate>Sat, 05 Dec 2026 12:15:00 +0000</pubDate>
       <description><![CDATA[Учёные разработали многоразовые текстильные электроды, которые в будущем можно будет вшивать в повседневную одежду для облегчения боли. Для этого они воздействуют на тело с помощью слабых электрических [...]]]></description>
-    </item>
-    <item>
-      <title>Красный костел, «ворота города», соломенная коза. В Беларуси выпустили футболки с зимним Минском</title>
-      <link>https://people.onliner.by/go/1349598</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/05/mark-formelle-vypustil-futbolki</guid>
-      <pubDate>Sat, 05 Dec 2026 11:35:44 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/05/mark-formelle-vypustil-futbolki"><img alt="" src="https://content.onliner.by/news/thumbnail/84160933d108449b4b3ad0f64b4c2717.jpg" /></a></p><p>У белорусского производителя одежды Mark Formelle появилась новая коллекция футболок с изображениями столичных достопримечательностей. Рисунки для нее создал белорусский художник Максим Лагун.</p><p><a href="https://people.onliner.by/2026/12/05/mark-formelle-vypustil-futbolki">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>В Могилеве девушка без прав села за руль Audi. В больницу попали два человека (видео)</title>
-      <link>https://auto.onliner.by/go/1278190</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/05/v-mogileve-devushka-bez</guid>
-      <pubDate>Sat, 05 Dec 2026 11:27:17 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/05/v-mogileve-devushka-bez"><img alt="" src="https://content.onliner.by/news/thumbnail/b5b71538af68a4deebafb0a59a20a074.jpg" /></a></p><p>Сегодня около полудня на улице Первомайской в Могилеве автомобиль Audi врезался в металлическое ограждение. Как рассказали в ГАИ, за рулем находилась 23-летняя девушка, у которой не было права управления автомобилем.</p><p><a href="https://auto.onliner.by/2026/12/05/v-mogileve-devushka-bez">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Школьникам запретили выходить в туалет во время уроков? Объясняем, что происходит</title>
-      <link>https://people.onliner.by/go/1349609</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/05/shkolnikam-zapretili-vyxodit-v-tualet-vo-vremya-urokov-obyasnyaem-chto-proisxodit</guid>
-      <pubDate>Sat, 05 Dec 2026 11:23:54 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/05/shkolnikam-zapretili-vyxodit-v-tualet-vo-vremya-urokov-obyasnyaem-chto-proisxodit"><img alt="" src="https://content.onliner.by/news/thumbnail/beb230c916caad6f522be38110fe2385.jpg" /></a></p><p>В белорусском сегменте Threads разгорелась дискуссия о школьных правилах. Поводом стало сообщение, которое, как утверждается, учитель отправил в чат после совещания с директором. Из него следует, что детей теперь нельзя отпускать в туалет во время уроков без медицинских показаний. Ситуацию прокомментировали в районном управлении по образованию, <a href="https://minsknews.by/ne-po-mediczinskim-pokazatelyam-ne-otpuskat-mogut-li-zapretit-shkolnikam-vyhodit-v-tualet-na-uroke/">пишут</a> «Минск-Новости».</p><p><a href="https://people.onliner.by/2026/12/05/shkolnikam-zapretili-vyxodit-v-tualet-vo-vremya-urokov-obyasnyaem-chto-proisxodit">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
     </item>
     <item>
       <title>Google выпустила первую бету Android 18</title>
@@ -233,123 +392,6 @@
 Её [...]]]></description>
     </item>
     <item>
-      <title>Белорусы собирали деньги на продукты и дрова для многодетной семьи. Оказалось, ее не существует</title>
-      <link>https://people.onliner.by/go/1349476</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/05/belorusy-sobirali-dengi</guid>
-      <pubDate>Sat, 05 Dec 2026 09:38:56 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/05/belorusy-sobirali-dengi"><img alt="" src="https://content.onliner.by/news/thumbnail/4b6faba55142bd5e16bc5095f05dee21.jpg" /></a></p><p>В сентябре в TikTok появились истории о многодетной семье из Ошмян, которой якобы не хватало денег даже на продукты и дрова. Некоторые пользователи соцсети решили помочь и отправили деньги на указанную банковскую карту. Как выяснилось позже, за публикациями стоял 22-летний житель Глуска, рассказали в милиции.</p><p><a href="https://people.onliner.by/2026/12/05/belorusy-sobirali-dengi">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Датамайнеры раскопали материалы оригинальной версии Half-Life 3</title>
-      <link>https://4pda.to/2026/12/05/464049/datamajnery_raskopali_materialy_originalnoj_versii_half_life_3/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464049/datamajnery_raskopali_materialy_originalnoj_versii_half_life_3/</guid>
-      <pubDate>Sat, 05 Dec 2026 09:25:00 +0000</pubDate>
-      <description><![CDATA[Пока поклонники Half-Life гадают, когда же Valve анонсирует возвращение Гордона Фримена, инсайдеры продолжают копаться в прошлом компании. На этот раз в сеть попали любопытные кадры одной из ранних версий [...]]]></description>
-    </item>
-    <item>
-      <title>Могилевчанин сбил женщину «ватрушкой» на водохранилище. Вот во сколько ему это обошлось</title>
-      <link>https://people.onliner.by/go/1349463</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/05/mogilevchanin-sbil-zhenshhinu</guid>
-      <pubDate>Sat, 05 Dec 2026 09:19:19 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/05/mogilevchanin-sbil-zhenshhinu"><img alt="" src="https://content.onliner.by/news/thumbnail/957534011bffc75aa787b72409536194.jpg" /></a></p><p>В июне этого года 40-летняя женщина отдыхала на водохранилище Рудея в Чаусском районе. Она лежала на надувном матрасе недалеко от буйков, когда в нее на скорости врезалась «ватрушка» с людьми. Женщина оказалась в воде и получила серьезные травмы. На днях мужчине, который управлял катером, вынесли приговор.</p><p><a href="https://people.onliner.by/2026/12/05/mogilevchanin-sbil-zhenshhinu">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Lyric выпустила электробайк Vinyl в стиле кафе-рейсеров 1970-х</title>
-      <link>https://4pda.to/2026/12/05/464032/lyric_vypustila_elektrobajk_vinyl_v_stile_kafe_rejserov_1970_kh/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464032/lyric_vypustila_elektrobajk_vinyl_v_stile_kafe_rejserov_1970_kh/</guid>
-      <pubDate>Sat, 05 Dec 2026 09:15:00 +0000</pubDate>
-      <description><![CDATA[Американская компания Lyric Cycles представила электрический мотоцикл Vinyl, стилизованный под кафе-рейсеры 1960–1970-х годов. За винтажной внешностью скрывается современная силовая установка, а сам байк [...]]]></description>
-    </item>
-    <item>
-      <title>Аналитики ожидают падения продаж ПК до 22-летнего минимума</title>
-      <link>https://4pda.to/2026/12/05/464077/analitiki_ozhidayut_padeniya_prodazh_pk_do_22_letnego_minimuma/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464077/analitiki_ozhidayut_padeniya_prodazh_pk_do_22_letnego_minimuma/</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[Мировой рынок компьютеров столкнулся с теми же проблемами, что и рынок смартфонов: дорожающая память заставляет производителей повышать цены и сокращать выпуск устройств. По прогнозу IDC, спад продлится [...]]]></description>
-    </item>
-    <item>
-      <title>В Могилевской области при пожаре погибли отец и сын</title>
-      <link>https://realt.onliner.by/go/1146468</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/05/v-mogilevskoj-oblasti-pri</guid>
-      <pubDate>Sat, 05 Dec 2026 08:52:06 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/05/v-mogilevskoj-oblasti-pri"><img alt="" src="https://content.onliner.by/news/thumbnail/ca5683ce737a43052c267d18eb72a867.jpg" /></a></p><p>Ночью 5 декабря в деревне Пархимковичи Кировского района загорелся дом, в котором жил 47-летний мужчина. Когда спасатели потушили огонь, внутри обнаружили тела двух человек. По предварительным данным, это сам мужчина и его 23-летний сын, сообщает Следственный комитет.</p><p><a href="https://realt.onliner.by/2026/12/05/v-mogilevskoj-oblasti-pri">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>В Солигорске мужчина пошел на преступление ради трех детских кукол</title>
-      <link>https://money.onliner.by/go/358696</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/05/53-letnij-muzhchina-ukral</guid>
-      <pubDate>Sat, 05 Dec 2026 08:49:54 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/05/53-letnij-muzhchina-ukral"><img alt="" src="https://content.onliner.by/news/thumbnail/8ddab846d8de3d20c48c2e9aa0389476.jpg" /></a></p><p>Необычный товар для перепродажи выбрал 53-летний житель Солигорска. Мужчина решил заработать на брендовых куклах, причем вкладываться в закупку товара он не планировал. Три игрушки мужчина просто украл из местного магазина, рассказали в милиции.</p><p><a href="https://money.onliner.by/2026/12/05/53-letnij-muzhchina-ukral">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>В Молодечно кот научился открывать кран и затопил три квартиры</title>
-      <link>https://realt.onliner.by/go/1146461</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/05/v-molodechno-kot-nauchilsy</guid>
-      <pubDate>Sat, 05 Dec 2026 08:41:00 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/05/v-molodechno-kot-nauchilsy"><img alt="" src="https://content.onliner.by/news/thumbnail/0f5e52735d2d8b3cc7dc0bd736ba6d20.jpg" /></a></p><p>У 15-летнего кота по кличке Симба из Молодечно есть необычный талант: когда ему хочется пить, он может самостоятельно открыть водопроводный кран. Вот только закрывать его питомец так и не научился. Недавно из-за этого слишком умного кота пострадали сразу три квартиры, <a href="https://news.kraj.by/20261204/poznakomilis-s-15-letnim-kotom-simboj-iz-za-kotorogo-zalilo-tri-kvartiry">пишет</a> Kraj.by.</p><p><a href="https://realt.onliner.by/2026/12/05/v-molodechno-kot-nauchilsy">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Водителям начали присылать штрафы в мессенджерах. Вот почему их нельзя оплачивать</title>
-      <link>https://auto.onliner.by/go/1278180</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/05/avtomobilistam-rassylayut</guid>
-      <pubDate>Sat, 05 Dec 2026 08:37:00 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/05/avtomobilistam-rassylayut"><img alt="" src="https://content.onliner.by/news/thumbnail/b85aa368fe647128dee12c7542ee900d.jpg" /></a></p><p>Мошенники придумали очередной способ выманить деньги у автомобилистов. На этот раз в ход пошли поддельные уведомления о нарушениях ПДД, которые рассылают через мессенджеры. Причем выглядеть такие сообщения могут вполне убедительно, предупреждают в ГАИ.</p><p><a href="https://auto.onliner.by/2026/12/05/avtomobilistam-rassylayut">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>В центре Минска столкнулись три автомобиля. Один из водителей скончался (видео)</title>
-      <link>https://auto.onliner.by/go/1278174</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/05/v-centre-minska-stolknulis-2</guid>
-      <pubDate>Sat, 05 Dec 2026 08:25:49 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/05/v-centre-minska-stolknulis-2"><img alt="" src="https://content.onliner.by/news/thumbnail/5d5435662a1144ace93e2427f07c06e7.jpg" /></a></p><p>Сегодня утром на пересечении улиц Ульяновской и Бобруйской в Минске столкнулись три автомобиля. Как сообщили в столичной ГАИ, причиной аварии, предположительно, стало ухудшение самочувствия одного из водителей.</p><p><a href="https://auto.onliner.by/2026/12/05/v-centre-minska-stolknulis-2">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>В Минске столкнулись фура и легковушка. Водителя Peugeot доставили в больницу (видео)</title>
-      <link>https://auto.onliner.by/go/1278165</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/05/v-minske-stolknulis</guid>
-      <pubDate>Sat, 05 Dec 2026 08:14:47 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/05/v-minske-stolknulis"><img alt="" src="https://content.onliner.by/news/thumbnail/0936695d6434ca0383b0290049a93b7c.jpg" /></a></p><p>Вечером 4 декабря на улице Лейтенанта Кижеватова в Минске произошла авария с участием грузовика MAN и легкового автомобиля Peugeot.</p><p><a href="https://auto.onliner.by/2026/12/05/v-minske-stolknulis">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>В районе Комаровки закрылся детский сад. Что будет с его зданием?</title>
-      <link>https://realt.onliner.by/go/1146453</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/05/v-rajone-komarovki-zakrylsya</guid>
-      <pubDate>Sat, 05 Dec 2026 08:07:53 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/05/v-rajone-komarovki-zakrylsya"><img alt="" src="https://content.onliner.by/news/thumbnail/a49e4c73b31406c384bae4988042c514.jpg" /></a></p><p>Здание детского сада №247 на улице Пугачевской в Минске передадут Минскому государственному колледжу полиграфии имени Веры Хоружей. Как выяснилось, в последние годы дошкольное учреждение посещало все меньше детей, <a href="https://minsknews.by/pochemu-zakrylsya-detskij-sad-n-247-razyasnili-v-administraczii-sovetskogo-rajona/">пишут</a> «Минск-Новости».</p><p><a href="https://realt.onliner.by/2026/12/05/v-rajone-komarovki-zakrylsya">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Курс биткоина продолжает падать</title>
-      <link>https://tech.onliner.by/go/804665</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/05/bitkoin-obvalilsya-pochti-na</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:53 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/05/bitkoin-obvalilsya-pochti-na"><img alt="" src="https://content.onliner.by/news/thumbnail/e6c13645ef37c596aa03278fb7222348.jpg" /></a></p><p>Не самое приятное начало выходных для владельцев криптовалюты. В ночь на 5 декабря биткоин резко подешевел, потеряв почти 18% стоимости за сутки. Курс главной криптовалюты опустился ниже $44 тыс.</p><p><a href="https://tech.onliner.by/2026/12/05/bitkoin-obvalilsya-pochti-na">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>Фары можно настраивать со смартфона. Вот как это работает</title>
-      <link>https://auto.onliner.by/go/1278152</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/05/fary-mozhno-nastraivat</guid>
-      <pubDate>Sat, 05 Dec 2026 07:50:22 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/05/fary-mozhno-nastraivat"><img alt="" src="https://content.onliner.by/news/thumbnail/f27c9fece6431aaa75bb1fa936f857af.png" /></a></p><p>Автомобили давно предоставляют возможность управлять различными функциями удаленно через мобильное приложение. Оказывается, возможности изменения настроек доступны и для дополнительно устанавливаемого оборудования. Например, Bi-LED-модулей, которые устанавливаются в штатные фары взамен заводской начинки.
-</p><p><a href="https://auto.onliner.by/2026/12/05/fary-mozhno-nastraivat">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Учёные нашли способ сократить потери энергии в солнечных панелях</title>
-      <link>https://4pda.to/2026/12/05/464029/uchyonye_nashli_sposob_sokratit_poteri_energii_v_solnechnykh_panelyakh/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464029/uchyonye_nashli_sposob_sokratit_poteri_energii_v_solnechnykh_panelyakh/</guid>
-      <pubDate>Sat, 05 Dec 2026 07:30:00 +0000</pubDate>
-      <description><![CDATA[Сотрудники Оксфордского университета нашли материал, который может помочь создавать более эффективные солнечные панели. Он хорошо поглощает солнечный свет и теряет электрический заряд намного медленнее [...]]]></description>
-    </item>
-    <item>
       <title>This UK-based Company is Giving Us Hope for an Open Source GPS Watch for Builders</title>
       <link>https://feed.itsfoss.com/link/24361/17557784/una-gps-watch-builders</link>
       <guid isPermaLink="false">6b1289ff75d50d00016c5f9b</guid>
@@ -358,139 +400,11 @@
       <category>News</category>
     </item>
     <item>
-      <title>Главное за неделю: обзор TCL TAB A1 Plus NXTPAPER, новостная лента в Telegram, подорожание посылок из-за рубежа</title>
-      <link>https://4pda.to/2026/12/05/464076/glavnoe_za_nedelyu_obzor_tcl_tab_a1_plus_nxtpaper_novostnaya_lenta_v_telegram_podorozhanie_posylok_iz_za_rubezha/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464076/glavnoe_za_nedelyu_obzor_tcl_tab_a1_plus_nxtpaper_novostnaya_lenta_v_telegram_podorozhanie_posylok_iz_za_rubezha/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:30:00 +0000</pubDate>
-      <description><![CDATA[Первая семидневка морозной зимы отметилась горячими новостями. К нам на обзор прибыл TCL TAB A1 Plus NXTPAPER — планшет с продвинутым дисплеем, в мессенджере Telegram появилась лента с рекомендациями каналов, [...]]]></description>
-    </item>
-    <item>
-      <title>Умная перчатка поможет точнее определять травмы на ощупь</title>
-      <link>https://4pda.to/2026/12/05/464065/umnaya_perchatka_pomozhet_tochnee_opredelyat_travmy_na_oschup/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464065/umnaya_perchatka_pomozhet_tochnee_opredelyat_travmy_na_oschup/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:25:00 +0000</pubDate>
-      <description><![CDATA[Сотрудники Пекинского университета разработали перчатку, которая измеряет силу и характер прикосновений. Она записывает действия врача и переводит их в цифровые данные. Гаджет может сделать медицинские [...]]]></description>
-    </item>
-    <item>
-      <title>Hyundai показала новый Santa Fe с запасом хода до 1000 км</title>
-      <link>https://4pda.to/2026/12/05/464066/hyundai_pokazala_novyj_santa_fe_s_zapasom_khoda_do_1000_km/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464066/hyundai_pokazala_novyj_santa_fe_s_zapasom_khoda_do_1000_km/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:15:00 +0000</pubDate>
-      <description><![CDATA[Hyundai опубликовала первые изображения нового поколения Santa Fe. Внедорожник&nbsp;впервые получит EREV-версию. В автомобиле будет использоваться гибридная установка с электрическим&nbsp;приводом и&nbsp;бензиновым [...]]]></description>
-    </item>
-    <item>
-      <title>Гейб Ньюэлл хотел продавать реальные копии ножей из CS:GO. Его отговорили одним аргументом</title>
-      <link>https://4pda.to/2026/12/05/464051/gejb_nyuell_khotel_prodavat_realnye_kopii_nozhej_iz_cs_go_ego_otgovorili_odnim_argumentom/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464051/gejb_nyuell_khotel_prodavat_realnye_kopii_nozhej_iz_cs_go_ego_otgovorili_odnim_argumentom/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:05:00 +0000</pubDate>
-      <description><![CDATA[Геймеры привыкли тратить немалые деньги на виртуальные ножи в Counter-Strike, а ведь когда-то Valve могла начать торговать настоящими. Такую идею предложил сам Гейб Ньюэлл, но коллеги вовремя объяснили [...]]]></description>
-    </item>
-    <item>
-      <title>Новый реактор способен производить кислород прямо на Марсе</title>
-      <link>https://4pda.to/2026/12/05/463994/novyj_reaktor_sposoben_proizvodit_kislorod_pryamo_na_marse/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/463994/novyj_reaktor_sposoben_proizvodit_kislorod_pryamo_na_marse/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-      <description><![CDATA[Китайские учёные создали компактную&nbsp;установку, которая&nbsp;получает кислород из углекислого газа при комнатной температуре. Во время испытаний прототип расщепил&nbsp;больше половины поступившего [...]]]></description>
-    </item>
-    <item>
-      <title>Хотите корги или хаски? Вот что может удивить вас в этих и других породах</title>
-      <link>https://people.onliner.by/go/1348883</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/05/kak-vybrat-sobaku</guid>
-      <pubDate>Sat, 05 Dec 2026 05:00:41 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/05/kak-vybrat-sobaku"><img alt="" src="https://content.onliner.by/news/thumbnail/b495bbe6f54ddb0e6ab341916124d4fb.jpg" /></a></p><p>Иногда собаку решают завести после просмотра рилс в Instagram — просто потому, что порода попала в тренды. Но выбирать питомца как игрушку или модный аксессуар — плохая идея. На деле забота о животном и его содержание могут сильно отличаться от ожиданий и даже стать неприятным сюрпризом. Как выбрать «свою» породу? Разбираемся вместе с кинологом и зоопсихологом Полиной Устюжаниной.</p><p><a href="https://people.onliner.by/2026/12/05/kak-vybrat-sobaku">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Их отговаривали, а они никого не слушали. Машины, которые были куплены вопреки здравому смыслу</title>
-      <link>https://auto.onliner.by/go/1278056</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/05/ix-otgovarivali-a-oni-nikogo-ne-slushali</guid>
-      <pubDate>Sat, 05 Dec 2026 05:00:40 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/05/ix-otgovarivali-a-oni-nikogo-ne-slushali"><img alt="" src="https://content.onliner.by/news/thumbnail/66511013703dc9bb4f4f1cb9039e72e7.jpg" /></a></p><p>Конкурс «Машина, которую я купил вопреки здравому смыслу (и не жалею)» в самом разгаре: мы уже успели опубликовать <a href="https://auto.onliner.by/2026/11/28/kak-voobshhe-mozhno-bylo-takoe-kupit/" target="_blank">первую подборку</a> историй. Сегодняшняя — ничуть не хуже! В программе: редкий премиум Lexus LS 400, способный «раздеть до трусов», необычный Chrysler Crossfire (причем историю прислала супруга владельца!) и «работяга» Opel Meriva — не самый ликвидный, но такой родной. <strong>Если вы тоже вдохновитесь и решите поностальгировать, то присылайте вашу историю на <a href="mailto:sv@onliner.by">sv@onliner.by</a>. Правила конкурса — по <a href="https://auto.onliner.by/2026/11/24/novyj-konkurs-rasskazhite-pro-mashinu-kotoruyu-vy-kupili-vopreki-zdravomu-smyslu-i-ne-pozhaleli/" target="_blank">ссылке</a> (победителей будет трое!).</strong></p><p><a href="https://auto.onliner.by/2026/12/05/ix-otgovarivali-a-oni-nikogo-ne-slushali">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Притворяйся, пока не получится. Как маркетологи раскрутили непонятный напиток со странным вкусом</title>
-      <link>https://money.onliner.by/go/357260</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/05/red-bull</guid>
-      <pubDate>Sat, 05 Dec 2026 05:00:25 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/05/red-bull"><img alt="" src="https://content.onliner.by/news/thumbnail/ed47f8a35c19193a229e0e901db6f151.jpg" /></a></p><p>Утро после клубной ночи. На столах, подоконниках заведения и в ближайших уличных урнах поблескивают десятки серебристо-синих банок. Случайный гость или прохожий мгновенно считывает сигнал: этот напиток сейчас пьют все. Именно так выглядит одна из любимых баек маркетологов о запуске Red Bull в Европе. Согласно ей, сотрудники компании сами набивали урны пустой тарой, искусственно раздувая ажиотаж вокруг никому пока не известного энергетика. История эффектная и отлично помещается на один слайд, поэтому ее годами пересказывают на бизнес-конференциях. Проблема лишь в том, что подтверждений у красивой легенды нет. В реальности основатель бренда Дитрих Матешиц действительно создал иллюзию бешеного спроса, но сделал это, применив куда более тонкую механику с участием диджеев, студентов и бесплатного сэмплинга (метод продвижения, при котором потенциальным покупателям бесплатно раздают пробные образцы). Пример австрийского предпринимателя, с нуля построившего целый рынок, отлично показывает, как прием «Притворяйся, пока не получится» приносит миллиарды самым разным корпорациям.</p><p><a href="https://money.onliner.by/2026/12/05/red-bull">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Виртуальная реальность помогает пожарным готовиться к работе</title>
-      <link>https://4pda.to/2026/12/05/463982/virtualnaya_realnost_pomogaet_pozharnym_gotovitsya_k_rabote/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/463982/virtualnaya_realnost_pomogaet_pozharnym_gotovitsya_k_rabote/</guid>
-      <pubDate>Sat, 05 Dec 2026 04:45:00 +0000</pubDate>
-      <description><![CDATA[Исследователи Корнеллского университета вместе с пожарной службой города Итака разрабатывают&nbsp;VR-тренажёр. Он должен помочь сотрудникам служб учиться тушить огонь, работать в дыму и кооперироваться [...]]]></description>
-    </item>
-    <item>
-      <title>Геймеры выбрали 10 лучших игр года. Начался второй этап голосования The Game Awards 2026</title>
-      <link>https://4pda.to/2026/12/05/464079/gejmery_vybrali_10_luchshikh_igr_goda_nachalsya_vtoroj_etap_golosovaniya_the_game_awards_2026/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/464079/gejmery_vybrali_10_luchshikh_igr_goda_nachalsya_vtoroj_etap_golosovaniya_the_game_awards_2026/</guid>
-      <pubDate>Sat, 05 Dec 2026 04:25:00 +0000</pubDate>
-      <description><![CDATA[The Game Awards 2026 продолжает вести «Голос игроков» — из тридцати претендентов на звание лучшей игры года по версии геймеров осталось всего десять.
-Во втором туре на официальном сайте нужно отметить [...]]]></description>
-    </item>
-    <item>
-      <title>Электрокроссовер Lucid Gravity установил мировой рекорд по запасу хода</title>
-      <link>https://4pda.to/2026/12/05/463981/elektrokrossover_lucid_gravity_ustanovil_mirovoj_rekord_po_zapasu_khoda/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/463981/elektrokrossover_lucid_gravity_ustanovil_mirovoj_rekord_po_zapasu_khoda/</guid>
-      <pubDate>Sat, 05 Dec 2026 04:15:00 +0000</pubDate>
-      <description><![CDATA[Электрический кроссовер Lucid Gravity Grand Touring установил мировой рекорд дальности хода&nbsp;для внедорожников на одной зарядке. Он проехал более тысячи километров по дорогам Франции, не останавливаясь [...]]]></description>
-    </item>
-    <item>
-      <title>LG показала двуногого домашнего робота CLOiD</title>
-      <link>https://4pda.to/2026/12/05/463979/lg_pokazala_dvunogogo_domashnego_robota_cloid/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/05/463979/lg_pokazala_dvunogogo_domashnego_robota_cloid/</guid>
-      <pubDate>Sat, 05 Dec 2026 04:00:00 +0000</pubDate>
-      <description><![CDATA[LG готовит новую версию домашнего робота CLOiD. В отличие от предыдущей&nbsp;модели на колёсной базе, он сможет ходить на двух ногах. Это должно значительно повысить мобильность машины.
-За работу будут [...]]]></description>
-    </item>
-    <item>
-      <title>Топ-3 смартфона ноября по версии читателей 4PDA</title>
-      <link>https://4pda.to/2026/12/04/464063/top_3_smartfona_noyabrya_po_versii_chitatelej_4pda/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/04/464063/top_3_smartfona_noyabrya_po_versii_chitatelej_4pda/</guid>
-      <pubDate>Fri, 04 Dec 2026 19:30:00 +0000</pubDate>
-      <description><![CDATA[Пришло время подвести итоги ежемесячного голосования за лучшие новые смартфоны. В ноябре в список попали семь новых моделей, и пользователи 4PDA отдали голоса за понравившиеся устройства. Вот как распределились [...]]]></description>
-    </item>
-    <item>
-      <title>Инсайды #3991: трёхрежимный монитор ASUS ROG, HMD 102 4G и экраны Samsung Galaxy S27</title>
-      <link>https://4pda.to/2026/12/04/464055/insajdy_3991_tryokhrezhimnyj_monitor_asus_rog_hmd_102_4g_i_ekrany_samsung_galaxy_s27/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/04/464055/insajdy_3991_tryokhrezhimnyj_monitor_asus_rog_hmd_102_4g_i_ekrany_samsung_galaxy_s27/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-      <description><![CDATA[В этом выпуске Инсайдов: ASUS готовит игровой OLED-монитор с тремя режимами работы; Galaxy S27 Pro и S27 Ultra получат разные версии Privacy Display; кнопочный HMD 102 4G станет ещё компактнее.
-ASUS [...]]]></description>
-    </item>
-    <item>
-      <title>В Telegram появилась лента новостей. Как она работает и почему никому не нравится</title>
-      <link>https://4pda.to/2026/12/04/464084/v_telegram_poyavilas_lenta_novostej_kak_ona_rabotaet_i_pochemu_nikomu_ne_nravitsya/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/04/464084/v_telegram_poyavilas_lenta_novostej_kak_ona_rabotaet_i_pochemu_nikomu_ne_nravitsya/</guid>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
-      <description><![CDATA[Telegram становится всё больше похож на социальную сеть. В мессенджере появилась отдельная лента публикаций из каналов — в том числе с функцией рекомендованных постов.
-Выясняем, как пользоваться новостной [...]]]></description>
-    </item>
-    <item>
       <title>Collabora Office for Web 26.04.6.3 Ships With Signed SBOM and Self-Hostable Machine Translation</title>
       <link>https://feed.itsfoss.com/link/24361/17556233/collabora-office-web-26-04-6-release</link>
       <guid isPermaLink="false">6b1256a875d50d00016c5c6d</guid>
       <pubDate>Fri, 04 Dec 2026 11:07:56 +0000</pubDate>
       <description><![CDATA[collabora office for web banner with many screenshots and a laptop]]></description>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Ubuntu is Coming to RTX Spark Laptops With a Dedicated, Optimized Image</title>
-      <link>https://feed.itsfoss.com/link/24361/17555106/ubuntu-concept-image-rtx-spark</link>
-      <guid isPermaLink="false">6b0fa543a56cc40001cd5890</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <description><![CDATA[Ubuntu on RTX Spark]]></description>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Proton is Giving Small Teams a Free Password Manager With Shared Vaults</title>
-      <link>https://feed.itsfoss.com/link/24361/17554957/proton-pass-basic-launch</link>
-      <guid isPermaLink="false">6b0fcc26a56cc40001cd5962</guid>
-      <pubDate>Thu, 03 Dec 2026 11:01:00 +0000</pubDate>
-      <description><![CDATA[Proton Pass free offering]]></description>
       <category>News</category>
     </item>
   </channel>
