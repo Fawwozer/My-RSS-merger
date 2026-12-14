@@ -5,16 +5,145 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Sun, 13 Dec 2026 11:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:20:58 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
     <item>
-      <title>Proton's New Open Source Coding Agent Runs on Linux Too</title>
-      <link>https://feed.itsfoss.com/link/24361/17567108/proton-lumo-code-api-launch</link>
-      <guid isPermaLink="false">6b1a2ae8e4854e0001e0c23c</guid>
-      <pubDate>Thu, 10 Dec 2026 11:55:47 +0000</pubDate>
-      <description><![CDATA[a green-colored banner that shows the lumo code app in the middle]]></description>
-      <category>News</category>
+      <title>The Most Overlooked Part of Linux Customization? Your Cursor</title>
+      <link>https://feed.itsfoss.com/link/24361/17569448/cursor-themes-linux</link>
+      <guid isPermaLink="false">6b18fb1571c73800014b06be</guid>
+      <pubDate>Sun, 13 Dec 2026 13:25:00 +0000</pubDate>
+      <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/cursor-themes-linux.png" /></figure>
+<p>When you customize your Linux desktop, you probably start with the wallpaper, the <a href="https://itsfoss.com/best-icon-themes-ubuntu-16-04/" rel="noreferrer">icon theme</a> and maybe the <a href="https://itsfoss.com/best-gtk-themes/" rel="noreferrer">GTK theme</a>. The mouse cursor often gets left as it is, even though it's the one thing on your screen that you look at all the time.</p><p>Changing it is a small tweak, but it can make your whole setup feel fresher. I've put together a list of cursor themes that range from clean and minimal to colorful and downright silly. </p><p>They're not in any particular order, so pick the one that fits your and your desktop's style.</p><p>And before you see the cursors, let me quickly share how you can install those cursor themes on your system</p><h2 id="installing-cursor-themes-on-your-linux-system">Installing Cursor Themes on Your Linux System</h2><p>First, create a folder called <code>.icons</code> in your home directory, if you don't already have one.</p><pre><code>mkdir -p ~/.icons</code></pre><p>Now, download the theme you like from the links above. Once it's downloaded, extract the archive and move the extracted folder into <code>~/.icons</code>.</p><p>If you're on GNOME, you'll need the GNOME Tweaks tool to change the cursor theme. Install it from your distribution's official repository using the command for your distro (Ubuntu/Debian, Fedora or Arch, in that order):</p><pre><code>sudo apt install gnome-tweaks
+sudo dnf install gnome-tweaks
+sudo pacman -S gnome-tweaks</code></pre><p>Once installed, open Tweaks and go to the Appearance tab. Here, pick the cursor theme you want from the Cursor dropdown.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Change cursor theme in GNOME using GNOME Tweaks" class="kg-image" height="751" src="https://itsfoss.com/content/images/2026/12/set-cursor-theme-gnome.png" width="1099" /><figcaption><span style="white-space: pre-wrap;">Cursor theme in GNOME Tweaks</span></figcaption></figure><p>If you use KDE Plasma or Xfce, you don't need any extra tools. You can change the cursor right from the system settings.</p><p>On KDE Plasma, go to <strong>Settings -&gt; Colors and Themes -&gt; Cursors</strong> and select the theme you want.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Changing Cursor Theme in KDE Plasma" class="kg-image" height="918" src="https://itsfoss.com/content/images/2026/12/kde-plasma-cursor-theme.webp" width="1491" /><figcaption><span style="white-space: pre-wrap;">Changing Cursor Theme in KDE Plasma</span></figcaption></figure><p>On Xfce, search for Mouse and Touchpad in the system menu, open it, and pick your cursor theme from the Theme tab.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Setting Cursors Theme in Xfce" class="kg-image" height="503" src="https://itsfoss.com/content/images/2026/12/set-cursor-theme-xfce.png" width="617" /><figcaption><span style="white-space: pre-wrap;">Setting Cursors Theme in Xfce</span></figcaption></figure><p>With that aside, let's see some of the awesome cursor theme.</p><h2 id="night-diamond">Night Diamond</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Night Diamond cursor in blue and red" class="kg-image" height="800" src="https://itsfoss.com/content/images/2026/12/night-diamond-cursor-theme.webp" width="1240" /><figcaption><span style="white-space: pre-wrap;">Night Diamond </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1295073?ref=itsfoss.com" target="_blank"><i><em class="italic" style="white-space: pre-wrap;">kicshikxo</em></i></a></figcaption></figure><p>Night Diamond turns your pointer into a sharp, angular shape that looks like a cut gemstone. The glossy blue facets sit inside a black frame, which gives it a bold, gamer-style look. It comes in blue and red, and both look best on a dark desktop.</p><p>In addition, you have some cool blink animations for hovering over link, which truly looks amazing.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1295073?ref=itsfoss.com">Night Diamond</a></div><h2 id="material-cursors">Material Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Material cursor theme in Material, Dark and Light versions" class="kg-image" height="360" src="https://itsfoss.com/content/images/2026/12/material-cursor-theme.webp" width="784" /><figcaption><span style="white-space: pre-wrap;">Material Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1346778"><i><em class="italic" style="white-space: pre-wrap;">x-varlesh-x</em></i></a></figcaption></figure><p>Material is a sleek cursor theme with a few unique pointer shapes you'll notice right away. It comes in three color versions: Material (Blue Grey), Dark and Light. Each version is available in different sizes as well.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1346778">Material Cursors</a></div><h2 id="splatoon-3-cursors">Splatoon 3 Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Splatoon 3 squid and octopus cursors" class="kg-image" height="392" src="https://itsfoss.com/content/images/2026/12/splatoon-3-cursor-theme.webp" width="920" /><figcaption><span style="white-space: pre-wrap;">Splatoon 3 Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/2040163?ref=itsfoss.com" target="_blank"><i><em class="italic" style="white-space: pre-wrap;">northwestwind</em></i></a></figcaption></figure><p>If you're a Splatoon fan, this one's for you. Splatoon 3 Cursors swaps your plain pointer for colorful squid and octopus characters from the game, with big googly eyes and bright yellow and cyan colors. It's a fun, cartoony pick that instantly makes your desktop feel more playful.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/2040163?ref=itsfoss.com">Splatoon 3 Cursors</a></div><h2 id="googledot">GoogleDot</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="GoogleDot Blue cursor theme" class="kg-image" height="617" src="https://itsfoss.com/content/images/2026/12/googledot-cursor-theme.webp" width="1000" /><figcaption><span style="white-space: pre-wrap;">GoogleDot Blue </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1215613"><i><em class="italic" style="white-space: pre-wrap;">Kaiz</em></i></a></figcaption></figure><p>GoogleDot is a Google-inspired cursor theme with a soft, rounded look. The pointers lean on circles, dots and teardrop shapes instead of the usual sharp arrow, which makes them feel friendly and a bit playful. It looks clean and minimal on screen, and if blue isn't your thing, you can grab it in black, white or red too.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1215613">GoogleDot Cursors</a></div><h2 id="banana-cursors">Banana Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Banana Cursor theme" class="kg-image" height="731" src="https://itsfoss.com/content/images/2026/12/banana-cursor-theme.webp" width="1400" /><figcaption><span style="white-space: pre-wrap;">Banana Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1931412?ref=itsfoss.com" target="_blank"><i><em class="italic" style="white-space: pre-wrap;">Kaiz</em></i></a></figcaption></figure><p>Yes, your mouse pointer can be a banana. Banana Cursor replaces the usual arrow with a yellow banana, and the rest of the set follows the theme, with brown arrows, a peeled banana and even blue and green bananas for some states. It's silly in the best way and sure to get a laugh from anyone who looks at your screen.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1931412?ref=itsfoss.com">Banana Cursors</a></div><h2 id="comix-cursors">Comix Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Comix Cursors cursor theme" class="kg-image" height="330" src="https://itsfoss.com/content/images/2026/12/comix-cursor-theme.webp" width="550" /><figcaption><span style="white-space: pre-wrap;">Comix Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/999996"><i><em class="italic" style="white-space: pre-wrap;">jlue</em></i></a></figcaption></figure><p>Comix Cursors gives your mouse pointer a hand-drawn, comic book feel. The pointers have wobbly outlines and soft shadows, and a there is some fun little touches, like a skull and grab pointer. You can pick from six colors in slim or normal weight.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/999996">Comix Cursors</a></div><h2 id="empty-pixel-cursor">Empty Pixel Cursor</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Empty Pixel Cursor theme with its 10 color options" class="kg-image" height="841" src="https://itsfoss.com/content/images/2026/12/empty-pixel-cursor-theme.webp" width="1400" /><figcaption><span style="white-space: pre-wrap;">Empty Pixel Cursor </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1964581"><i><em class="italic" style="white-space: pre-wrap;">moyash</em></i></a></figcaption></figure><p>Empty Pixel Cursor is a pixel-art cursor theme where every pointer is just a thin outline with a hollow middle. That see-through style gives it a light, retro look, a bit like the cursors from an old-school game. It comes in 10 bright colors, from blue and cyan to magenta and yellow, so it's easy to match with your theme's accent color.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1964581">Empty Pixel Cursors</a></div><h2 id="bibata-modern-ice">Bibata Modern Ice</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Bibata Modern Ice cursor theme" class="kg-image" height="908" src="https://itsfoss.com/content/images/2026/12/bibata-modern-ice-cursor-theme.webp" width="1400" /><figcaption><span style="white-space: pre-wrap;">Bibata Modern Ice </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1197198"><i><em class="italic" style="white-space: pre-wrap;">Kaiz</em></i></a></figcaption></figure><p>Bibata is one of the most popular cursor themes in the Linux community, and Modern Ice is its clean white version. The pointers have soft rounded edges and a thin black outline, with small colored dots added for states like loading, copy or error.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1197198">Bibata Modern Ice</a></div><h2 id="catppuccin-cursor">Catppuccin Cursor</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Catppuccin Mocha cursors in 16 colors" class="kg-image" height="635" src="https://itsfoss.com/content/images/2026/12/catppuccin-mocha-cursor-theme.webp" width="688" /><figcaption><span style="white-space: pre-wrap;">Catppuccin Cursor </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/2135236"><i><em class="italic" style="white-space: pre-wrap;">catppuccin</em></i></a></figcaption></figure><p>Catppuccin Mocha Cursors brings the popular Catppuccin pastel palette to your mouse pointer. The cursors are soft and colorful without being loud, and they look great on a dark desktop. There are 16 colors to pick from, like Rosewater, Mauve, Peach, Teal and Lavender, so if you already use a Catppuccin theme, your cursor can finally match the rest of your setup.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/2135236">Catppuccin Cursors</a></div><h2 id="qogir-cursors">Qogir Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Qogir cursor theme on light and dark backgrounds" class="kg-image" height="1118" src="https://itsfoss.com/content/images/2026/12/qogir-cursor-theme.webp" width="900" /><figcaption><span style="white-space: pre-wrap;">Qogir Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1366182"><i><em class="italic" style="white-space: pre-wrap;">vinceliuice</em></i></a></figcaption></figure><p>Qogir Cursors looks like a regular cursor at first glance, but the design is sleeker than usual. The arrow drops the long tail at the bottom and adds a bit of roundness in places, which gives it a compact, modern feel. It comes from the same project as the popular Qogir icon theme, so it's a natural match if you already use those icons.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1366182">Qogir Cursors</a></div><h2 id="oreo-cursors">Oreo Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Oreo Cursors color options" class="kg-image" height="360" src="https://itsfoss.com/content/images/2026/12/oreo-cursor-theme.webp" width="784" /><figcaption><span style="white-space: pre-wrap;">Oreo Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1360254"><i><em class="italic" style="white-space: pre-wrap;">x-varlesh-x</em></i></a></figcaption></figure><p>Oreo Cursors uses a chunky, rounded teardrop pointer with a small spinner arc inside. The cursors have a cute animation too, which makes them feel lively on the desktop. There are plenty of colors to choose from, including purple, green, orange, lime, pink and white, so you can easily find one that suits your theme.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1360254">Oreo Cursors</a></div><h2 id="future-cursors">Future Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Future Cursors cursor theme" class="kg-image" height="750" src="https://itsfoss.com/content/images/2026/12/future-cursor-theme.webp" width="1200" /><figcaption><span style="white-space: pre-wrap;">Future Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1457141"><i><em class="italic" style="white-space: pre-wrap;">yeyushengfan258</em></i></a></figcaption></figure><p>Future Cursors uses white pointers with a bold dark outline and small yellow accents. The busy cursor stands out, with a cluster of colored hexagons that looks like a tiny honeycomb. It's a bright, tidy set that stays easy to spot on both light and dark backgrounds.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1457141">Future Cursors</a></div><h2 id="bdmz-cursors">bDMZ Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="bDMZ cursors with colored circle highlights" class="kg-image" height="370" src="https://itsfoss.com/content/images/2026/12/bdmz-cursor-theme.webp" width="480" /><figcaption><span style="white-space: pre-wrap;">bDMZ Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/999801"><i><em class="italic" style="white-space: pre-wrap;">markitos66</em></i></a></figcaption></figure><p>bDMZ puts the classic white DMZ arrow on top of a solid colored circle, so every pointer comes with its own highlight. That makes it a good choice for video recording, as viewers can follow the cursor easily without you adding any highlight effect while editing. The circle comes in seven colors, including aqua, fuchsia, green, red and yellow.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/999801">bDMZ Cursors</a></div><h2 id="pokemon-cursors">Pokemon Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Pokemon Cursor theme" class="kg-image" height="868" src="https://itsfoss.com/content/images/2026/12/pokemon-cursor-theme.webp" width="1400" /><figcaption><span style="white-space: pre-wrap;">Pokemon Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/1701595"><i><em class="italic" style="white-space: pre-wrap;">Kaiz</em></i></a></figcaption></figure><p>Pokemon Cursor is an unofficial cursor theme that borrows the the classic Pok&eacute;mon styles. The pointers are chunky, with a thick dark outline, and a few of them carry a tiny Pok&eacute; Ball. It's a cheerful pick for anyone who grew up with the games and wants a small nod to them on the desktop.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/1701595">Pokemon Cursors</a></div><h2 id="hexmask-cursors">Hexmask Cursors</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Hexmask neon green cursor theme" class="kg-image" height="760" src="https://itsfoss.com/content/images/2026/12/hexmask-cursor-theme.webp" width="1200" /><figcaption><span style="white-space: pre-wrap;">Hexmask Cursors </span><i><em class="italic" style="white-space: pre-wrap;">Image Credit: </em></i><a href="https://www.gnome-look.org/p/2376980"><i><em class="italic" style="white-space: pre-wrap;">hexmask</em></i></a></figcaption></figure><p>Hexmask Cursors goes all in on a glowing neon green look, like something straight out of a hacker movie. Every pointer has a bright green outline with a soft glow, and there are fun details like a crosshair, a skull and crossbones, and a little animated hexagon for the wait cursor. It's a bold pick that looks best on a dark desktop with a matching green accent.</p><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.gnome-look.org/p/2376980">Hexmask Cursors</a></div><h2 id="wrapping-up">Wrapping Up</h2><p>That's my list of cursor themes for your Linux desktop. Some of them keep things simple, while others like Banana and Splatoon are there just for fun. Most of them come in several colors, so you can match the cursor to your theme's accent color without much effort.</p><p>Which one did you go with? Or do you have a favorite cursor theme that I missed? Let me know in the comments.</p>
+<img height="1" src="https://feed.itsfoss.com/link/24361/17569448.gif" width="1" />]]></description>
+      <category>List 📋</category>
+    </item>
+    <item>
+      <title>Colorful анонсировала «оверклокерскую» материнскую плату iGame X870E VULCAN</title>
+      <link>https://4pda.to/2026/12/14/464375/colorful_anonsirovala_overklokerskuyu_materinskuyu_platu_igame_x870e_vulcan/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464375/colorful_anonsirovala_overklokerskuyu_materinskuyu_platu_igame_x870e_vulcan/</guid>
+      <pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate>
+      <description><![CDATA[Colorful обновила флагманскую материнскую плату iGame X870E VULCAN для процессоров AMD Ryzen. Версия с индексом X получила изменённый дизайн и расширенную поддержку разгона оперативной памяти, сохранив [...]]]></description>
+    </item>
+    <item>
+      <title>Спасатели проверят кибернасекомых в условиях землетрясения</title>
+      <link>https://4pda.to/2026/12/13/464136/spasateli_proveryat_kibernasekomykh_v_usloviyakh_zemletryaseniya/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464136/spasateli_proveryat_kibernasekomykh_v_usloviyakh_zemletryaseniya/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:55:00 +0000</pubDate>
+      <description><![CDATA[Исследователи из Университета Квинсленда в Австралии готовят кибернасекомых. Жуков и тараканов с электронными модулями будут испытывать в условиях, имитирующих последствия землетрясения. Учёные рассчитывают, [...]]]></description>
+    </item>
+    <item>
+      <title>Санта-Клаус пересел с оленьей упряжки на электрогрузовик Mercedes</title>
+      <link>https://4pda.to/2026/12/13/464200/santa_klaus_peresel_s_olenej_upryazhki_na_elektrogruzovik_mercedes/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464200/santa_klaus_peresel_s_olenej_upryazhki_na_elektrogruzovik_mercedes/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:45:00 +0000</pubDate>
+      <description><![CDATA[В этом году Санта-Клаус решил дать отдых своим оленям и пересел на электрический грузовик Mercedes-Benz eActros 600. Компания превратила тягач в праздничные сани и отправила его в тур по Германии.
+Проект [...]]]></description>
+    </item>
+    <item>
+      <title>Лазерный бур упростит добычу тепла из недр Земли</title>
+      <link>https://4pda.to/2026/12/13/464138/lazernyj_bur_uprostit_dobychu_tepla_iz_nedr_zemli/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464138/lazernyj_bur_uprostit_dobychu_tepla_iz_nedr_zemli/</guid>
+      <pubDate>Sun, 13 Dec 2026 18:15:00 +0000</pubDate>
+      <description><![CDATA[Стартап Terrawave испытал лазерную установку, которая пробивает твёрдую породу без классического бура. В лаборатории она прошла через метр базальта, оставив вертикальное отверстие шириной 10 см. Разработчики [...]]]></description>
+    </item>
+    <item>
+      <title>Двухметровый робот Honghu 2 может вращать тело и руки на 360 градусов</title>
+      <link>https://4pda.to/2026/12/13/464139/dvukhmetrovyj_robot_honghu_2_mozhet_vraschat_telo_i_ruki_na_360_gradusov/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464139/dvukhmetrovyj_robot_honghu_2_mozhet_vraschat_telo_i_ruki_na_360_gradusov/</guid>
+      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[Китайский Центр инноваций гуманоидной робототехники Чэнду представил двухметрового робота Honghu 2. Он рассчитан на работу с грузами тяжелее 50 кг и предназначен для заводов, складов и строительных площадок.&nbsp;
+У [...]]]></description>
+    </item>
+    <item>
+      <title>В Витебске в квартире обрушился потолок (видео)</title>
+      <link>https://realt.onliner.by/go/1147791</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/13/v-vitebske-v-kvartire-obrushilsya-potolok</guid>
+      <pubDate>Sun, 13 Dec 2026 17:18:21 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/13/v-vitebske-v-kvartire-obrushilsya-potolok"><img alt="" src="https://content.onliner.by/news/thumbnail/f22b07ec9b41d0741cf69a597dea2b15.jpg" /></a></p><p>Сегодня вечером спасателей вызвали в двухэтажный жилой дом на улице Революционной в Витебске. В одной из квартир на втором этаже обрушилось чердачное перекрытие, сообщает МЧС.</p><p><a href="https://realt.onliner.by/2026/12/13/v-vitebske-v-kvartire-obrushilsya-potolok">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Каждому свой MatePad: гид по линейке планшетов HUAWEI в 2026 году</title>
+      <link>https://4pda.to/2026/12/13/464368/kazhdomu_svoj_matepad_gid_po_linejke_planshetov_huawei_v_2026_godu/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464368/kazhdomu_svoj_matepad_gid_po_linejke_planshetov_huawei_v_2026_godu/</guid>
+      <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
+      <description><![CDATA[Планшет может быть домашним кинотеатром, электронной тетрадью, мобильным офисом или холстом художника. Всё зависит от того, какую модель выбрать и как её использовать. В актуальной линейке HUAWEI есть [...]]]></description>
+    </item>
+    <item>
+      <title>Глава Ferrari назвал неожиданную причину негативной реакции на первый электрокар бренда</title>
+      <link>https://4pda.to/2026/12/13/464202/glava_ferrari_nazval_neozhidannuyu_prichinu_negativnoj_reaktsii_na_pervyj_elektrokar_brenda/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464202/glava_ferrari_nazval_neozhidannuyu_prichinu_negativnoj_reaktsii_na_pervyj_elektrokar_brenda/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:45:00 +0000</pubDate>
+      <description><![CDATA[Дебютный электрокар Ferrari был встречен далеко не лучшим образом, а многие и вовсе раскритиковали Luce за отсутствие какой-либо связи с машинами итальянского бренда. В основном претензии были связаны [...]]]></description>
+    </item>
+    <item>
+      <title>Уехал на рыбалку и не вернулся. В Городокском районе утонул мужчина</title>
+      <link>https://people.onliner.by/go/1351285</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/13/uexal-na-rybalku-i-ne-vernulsya-v-gorodokskom-rajone-utonul-muzhchina</guid>
+      <pubDate>Sun, 13 Dec 2026 16:40:44 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/13/uexal-na-rybalku-i-ne-vernulsya-v-gorodokskom-rajone-utonul-muzhchina"><img alt="" src="https://content.onliner.by/news/thumbnail/7ca7a34446e64f8cd51c435e85b87b97.jpg" /></a></p><p>На озере Черное вблизи деревни Сурмино Городокского района погиб рыбак. Мужчина отправился на водоем еще утром 11 декабря, но домой так и не вернулся.</p><p><a href="https://people.onliner.by/2026/12/13/uexal-na-rybalku-i-ne-vernulsya-v-gorodokskom-rajone-utonul-muzhchina">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Torras выпустила туристический пауэрбанк со встроенным фонариком</title>
+      <link>https://4pda.to/2026/12/13/464196/torras_vypustila_turisticheskij_pauerbank_so_vstroennym_fonarikom/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464196/torras_vypustila_turisticheskij_pauerbank_so_vstroennym_fonarikom/</guid>
+      <pubDate>Sun, 13 Dec 2026 16:30:00 +0000</pubDate>
+      <description><![CDATA[Компания Torras представила в Китае&nbsp;портативный аккумулятор Pebble Pro ёмкостью 10 000 мАч. Гаджет получил встроенный кабель USB Type-C, карабин для крепления к рюкзаку и встроенный фонарь с режимом [...]]]></description>
+    </item>
+    <item>
+      <title>Переработанные ковры помогут сделать бетон прочнее</title>
+      <link>https://4pda.to/2026/12/13/464197/pererabotannye_kovry_pomogut_sdelat_beton_prochnee/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464197/pererabotannye_kovry_pomogut_sdelat_beton_prochnee/</guid>
+      <pubDate>Sun, 13 Dec 2026 15:15:00 +0000</pubDate>
+      <description><![CDATA[Сотрудники Королевского технологического университета Мельбурна (RMIT) разработали бетон с волокнами переработанных ковров. Добавка должна повышать прочность материала и уменьшать образование трещин. Из&nbsp;такой [...]]]></description>
+    </item>
+    <item>
+      <title>Водитель Audi устроил дрифт рядом с прохожими в Борисове. Видео попало в ГАИ (видео)</title>
+      <link>https://auto.onliner.by/go/1279518</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/13/voditel-audi-ustroil-drift-ryadom-s-proxozhimi-v-borisove-video-popalo-v-gai</guid>
+      <pubDate>Sun, 13 Dec 2026 15:07:49 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/13/voditel-audi-ustroil-drift-ryadom-s-proxozhimi-v-borisove-video-popalo-v-gai"><img alt="" src="https://content.onliner.by/news/thumbnail/a03819d59693fcc3ead1d0988f67fc6b.jpg" /></a></p><p>22-летнему жителю Борисова предстоит ответить за дрифт на улице Якова Крейзера. Маневры водителя Audi сняли на видео и отправили в чат-бот МВД.</p><p><a href="https://auto.onliner.by/2026/12/13/voditel-audi-ustroil-drift-ryadom-s-proxozhimi-v-borisove-video-popalo-v-gai">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Пока девушки фотографировались в переходе, у них украли даже штаны</title>
+      <link>https://money.onliner.by/go/359922</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/13/poka-devushki-fotografirovalis</guid>
+      <pubDate>Sun, 13 Dec 2026 14:18:12 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/13/poka-devushki-fotografirovalis"><img alt="" src="https://content.onliner.by/news/thumbnail/7e38da51d3bef223fcb110a34db845b8.jpg" /></a></p><p>Около 800 рублей — в такую сумму оценили ущерб две подруги, решившие устроить фотосессию в подземном переходе в Минске. Пока девушки были заняты съемкой, оставленные на лестнице сумка, куртка, штаны и кроссовки исчезли.</p><p><a href="https://money.onliner.by/2026/12/13/poka-devushki-fotografirovalis">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Электрический Mercedes AMG C 53 разгоняется до сотни за 3,2 секунды</title>
+      <link>https://4pda.to/2026/12/13/464276/elektricheskij_mercedes_amg_c_53_razgonyaetsya_do_sotni_za_3_2_sekundy/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464276/elektricheskij_mercedes_amg_c_53_razgonyaetsya_do_sotni_za_3_2_sekundy/</guid>
+      <pubDate>Sun, 13 Dec 2026 13:45:00 +0000</pubDate>
+      <description><![CDATA[Mercedes-AMG представила спортивную версию электрического седана C-Class — C 53 4MATIC electric. Модель получила фирменные черты подразделения AMG и призвана показать, каким может быть заряженный седан [...]]]></description>
+    </item>
+    <item>
+      <title>Новая технология нанесения меди может ускорить передачу данных на 30%</title>
+      <link>https://4pda.to/2026/12/13/464246/novaya_tekhnologiya_naneseniya_medi_mozhet_uskorit_peredachu_dannykh_na_30/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464246/novaya_tekhnologiya_naneseniya_medi_mozhet_uskorit_peredachu_dannykh_na_30/</guid>
+      <pubDate>Sun, 13 Dec 2026 13:30:00 +0000</pubDate>
+      <description><![CDATA[Южнокорейская компания Copper Innovation Technologies (CIT) разработала технологию нанесения меди, способную ускорить передачу данных на 30%. Метод получил название AseDep и позволяет управлять расположением [...]]]></description>
+    </item>
+    <item>
+      <title>Бывший инженер Microsoft раскрыл назначение стандартных игр в Windows</title>
+      <link>https://4pda.to/2026/12/13/464289/byvshij_inzhener_microsoft_raskryl_naznachenie_standartnykh_igr_v_windows/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464289/byvshij_inzhener_microsoft_raskryl_naznachenie_standartnykh_igr_v_windows/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:15:00 +0000</pubDate>
+      <description><![CDATA[Бывший инженер Microsoft Дэйв Пламмер рассказал, зачем компания добавляла игры в старые версии Windows. Оказалось, они были не только развлечением, но и своеобразными учебными инструментами. С их помощью [...]]]></description>
+    </item>
+    <item>
+      <title>Летающие автомобили Aridge публично испытали на Бали</title>
+      <link>https://4pda.to/2026/12/13/464195/letayuschie_avtomobili_aridge_publichno_ispytali_na_bali/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/13/464195/letayuschie_avtomobili_aridge_publichno_ispytali_na_bali/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[Китайская компания Aridge&nbsp;при поддержке автопроизводителя&nbsp;XPeng провела публичную демонстрацию&nbsp;полёта своего летающего аппарата Land Aircraft Carrier на Бали. На мероприятии присутствовал [...]]]></description>
     </item>
     <item>
       <title>Работники месяца: что умеют планшеты TCL Note A1 NXTPAPER и TAB A1 Plus NXTPAPER?</title>
@@ -24,7 +153,7 @@
       <description><![CDATA[Хороший планшет для работы должен чётко отображать текст, поддерживать стилус и быть безопасным для зрения. TCL Note A1 NXTPAPER и TCL TAB A1 Plus NXTPAPER с матовыми «бумажными» дисплеями сочетают все [...]]]></description>
     </item>
     <item>
-      <title>В Беларуси начали выпускать Forthing T5 EVO в новой версии. Сколько стоит кроссовер?</title>
+      <title>В Беларуси выпустил Forthing T5 EVO в новой версии. Сколько стоит кроссовер?</title>
       <link>https://auto.onliner.by/go/1279496</link>
       <guid isPermaLink="false">https://auto.onliner.by/2026/12/13/v-belarusi-nachali-vypuskat-forthing-t5-evo-v-novoj-versii-skolko-stoit-krossover</guid>
       <pubDate>Sun, 13 Dec 2026 10:45:54 +0000</pubDate>
@@ -221,40 +350,12 @@
       <category>Люди</category>
     </item>
     <item>
-      <title>Из электрокроссовера Volkswagen ID. Cross сделали грузовой фургон</title>
-      <link>https://4pda.to/2026/12/12/464321/iz_elektrokrossovera_volkswagen_id_cross_sdelali_gruzovoj_furgon/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464321/iz_elektrokrossovera_volkswagen_id_cross_sdelali_gruzovoj_furgon/</guid>
-      <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[Volkswagen представила грузовую версию компактного электрокроссовера ID. Cross. Модель получила название toCargo и лишилась задних сидений, благодаря чему освободилось&nbsp;место для перевозки габаритных [...]]]></description>
-    </item>
-    <item>
-      <title>Энтузиасты смогли запустить iOS 27 на смартфоне внутри GTA VI</title>
-      <link>https://4pda.to/2026/12/12/464373/entuziasty_smogli_zapustit_ios_27_na_smartfone_vnutri_gta_vi/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464373/entuziasty_smogli_zapustit_ios_27_na_smartfone_vnutri_gta_vi/</guid>
-      <pubDate>Sat, 12 Dec 2026 13:30:00 +0000</pubDate>
-      <description><![CDATA[В GTA VI большая часть механик завязана на внутриигровом смартфоне, через который персонажи взаимодействуют друг с другом и с миром. Но один энтузиаст решил пойти дальше и превратил гаджет в полноценный [...]]]></description>
-    </item>
-    <item>
       <title>French Organizations Are Chipping in to Build a Jira and Confluence Alternative</title>
       <link>https://feed.itsfoss.com/link/24361/17569017/french-organizations-jira-confluence-alternative</link>
       <guid isPermaLink="false">6b1bc2d637d0360001edfd28</guid>
       <pubDate>Sat, 12 Dec 2026 13:22:58 +0000</pubDate>
       <description><![CDATA[a banner that shows many logos and a picture of a european city in the background]]></description>
       <category>News</category>
-    </item>
-    <item>
-      <title>Компактные видеорегистраторы 70mai доступны по сниженным ценам</title>
-      <link>https://4pda.to/2026/12/12/464317/kompaktnye_videoregistratory_70mai_dostupny_po_snizhennym_tsenam/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464317/kompaktnye_videoregistratory_70mai_dostupny_po_snizhennym_tsenam/</guid>
-      <pubDate>Sat, 12 Dec 2026 12:30:00 +0000</pubDate>
-      <description><![CDATA[Видеорегистратор — один из тех гаджетов, пользу которого особенно хорошо понимаешь после первой спорной ситуации на дороге. Он фиксирует происходящее на дороге, помогает восстановить обстоятельства аварии [...]]]></description>
-    </item>
-    <item>
-      <title>Tensor запустила производство беспилотного электроседана со складным рулём</title>
-      <link>https://4pda.to/2026/12/12/464345/tensor_zapustila_proizvodstvo_bespilotnogo_elektrosedana_so_skladnym_rulyom/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464345/tensor_zapustila_proizvodstvo_bespilotnogo_elektrosedana_so_skladnym_rulyom/</guid>
-      <pubDate>Sat, 12 Dec 2026 12:15:00 +0000</pubDate>
-      <description><![CDATA[Стартап Tensor объявил о начале серийного производства Robocar — электрического седана, способного&nbsp;ездить по дорогам без&nbsp;водителя. Первые&nbsp;поставки&nbsp;для покупателей из&nbsp;ОАЭ начнутся [...]]]></description>
     </item>
     <item>
       <title>Break Free! 8 Open Source Smartwatches That Answer to You</title>
@@ -281,13 +382,6 @@
       <category>Кошелек</category>
     </item>
     <item>
-      <title>Обзор TCL 32X3B: больше, чем просто монитор</title>
-      <link>https://4pda.to/2026/12/12/463931/obzor_tcl_32x3b_bolshe_chem_prosto_monitor/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/463931/obzor_tcl_32x3b_bolshe_chem_prosto_monitor/</guid>
-      <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
-      <description><![CDATA[Современная панель OLED+ (Tandem WOLED) четвёртого поколения, 4K при 240 Гц, акустика от Bang &amp; Olufsen и внешность в духе дорогих моноблоков. Знакомимся с монитором TCL 32X3B, который одинаково интересно [...]]]></description>
-    </item>
-    <item>
       <title>Mercedes и Renault столкнулись под Могилевом. Троих человек доставили в больницу</title>
       <link>https://auto.onliner.by/go/1279449</link>
       <guid isPermaLink="false">https://auto.onliner.by/2026/12/12/mercedes-i-renault-stolknulis-pod-mogilevom-troix-chelovek-dostavili-v-bolnicu</guid>
@@ -296,54 +390,12 @@
       <category>Авто</category>
     </item>
     <item>
-      <title>Ноутбук Oukitel RG14-P защищён от воды и заряжается от света</title>
-      <link>https://4pda.to/2026/12/12/464312/noutbuk_oukitel_rg14_p_zaschischyon_ot_vody_i_zaryazhaetsya_ot_sveta/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464312/noutbuk_oukitel_rg14_p_zaschischyon_ot_vody_i_zaryazhaetsya_ot_sveta/</guid>
-      <pubDate>Sat, 12 Dec 2026 10:45:00 +0000</pubDate>
-      <description><![CDATA[Oukitel представила RG14-P — первый в мире&nbsp;ноутбук со встроенными солнечными панелями для зарядки в полевых условиях. Кроме того, его корпус способен выдерживать удары и падения, а также защищён от [...]]]></description>
-    </item>
-    <item>
-      <title>OpenAI представила GPT-6.3 Astra с поддержкой анализа видео и аудио</title>
-      <link>https://4pda.to/2026/12/12/464372/openai_predstavila_gpt_6_3_astra_s_podderzhkoj_analiza_video_i_audio/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464372/openai_predstavila_gpt_6_3_astra_s_podderzhkoj_analiza_video_i_audio/</guid>
-      <pubDate>Sat, 12 Dec 2026 10:30:00 +0000</pubDate>
-      <description><![CDATA[OpenAI выпустила GPT-6.3 Astra — новую флагманскую модель, рассчитанную на сложные профессиональные задачи. Компания заявляет, что она лучше справляется с программированием, дизайном и инженерными проектами, [...]]]></description>
-    </item>
-    <item>
-      <title>Обзор Tineco Floor One i6 Stretch Plus: хватит мыть пол руками</title>
-      <link>https://4pda.to/2026/12/12/463874/obzor_tineco_floor_one_i6_stretch_plus_khvatit_myt_pol_rukami/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/463874/obzor_tineco_floor_one_i6_stretch_plus_khvatit_myt_pol_rukami/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:30:00 +0000</pubDate>
-      <description><![CDATA[Умная швабра — штука полезная: сама подаёт воду, оттирает пол вращающимся валиком и собирает грязь в отдельный бак. Но у продвинутых моделей количество новых функций пропорционально увеличивает цену. А [...]]]></description>
-    </item>
-    <item>
-      <title>Классическую Diablo превратили в экшен с видом от первого лица</title>
-      <link>https://4pda.to/2026/12/12/464300/klassicheskuyu_diablo_prevratili_v_ekshen_s_vidom_ot_pervogo_litsa/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464300/klassicheskuyu_diablo_prevratili_v_ekshen_s_vidom_ot_pervogo_litsa/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:25:00 +0000</pubDate>
-      <description><![CDATA[За без малого 30 лет поклонники Diablo наверняка успели изучить подземелья Тристрама вдоль и поперёк. А вот увидеть их глазами самого героя до недавнего времени было проблематично: камера в играх серии [...]]]></description>
-    </item>
-    <item>
-      <title>В 2027 году на Android и iOS могут выпустить 6,7 млн новых приложений</title>
-      <link>https://4pda.to/2026/12/12/464287/v_2027_godu_na_android_i_ios_mogut_vypustit_6_7_mln_novykh_prilozhenij/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464287/v_2027_godu_na_android_i_ios_mogut_vypustit_6_7_mln_novykh_prilozhenij/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:15:00 +0000</pubDate>
-      <description><![CDATA[Аналитическая компания Sensor Tower прогнозирует резкий рост числа новых мобильных приложений в 2027 году. По её оценке, в App Store и Google Play выпустят более 6,7 млн новых программ и игр — почти в [...]]]></description>
-    </item>
-    <item>
       <title>В Беларуси утвердили бюджет на 2027 год. На что выделят больше денег?</title>
       <link>https://money.onliner.by/go/359874</link>
       <guid isPermaLink="false">https://money.onliner.by/2026/12/12/v-belarusi-utverdili-byudzhet</guid>
       <pubDate>Sat, 12 Dec 2026 09:04:10 +0000</pubDate>
       <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/12/v-belarusi-utverdili-byudzhet"><img alt="" src="https://content.onliner.by/news/thumbnail/061005ba77664792dca13bb946ae36f0.jpg" /></a></p><p>Александр Лукашенко 11 декабря подписал три закона, касающиеся финансов страны в следующем году. Речь идет о республиканском бюджете, бюджете Фонда социальной защиты населения и изменениях в Налоговый кодекс.</p><p><a href="https://money.onliner.by/2026/12/12/v-belarusi-utverdili-byudzhet">Читать далее…</a></p>]]></description>
       <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Водородный Hyundai NEXO поставил мировой рекорд по дальности хода</title>
-      <link>https://4pda.to/2026/12/12/464324/vodorodnyj_hyundai_nexo_postavil_mirovoj_rekord_po_dalnosti_khoda/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464324/vodorodnyj_hyundai_nexo_postavil_mirovoj_rekord_po_dalnosti_khoda/</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[Водородный кроссовер Hyundai NEXO установил рекорд Гиннесса по дальности поездки без дозаправки. Во время испытания в Японии автомобиль преодолел около 1468 км,&nbsp;превзойдя предыдущий результат Toyota, [...]]]></description>
     </item>
     <item>
       <title>Взрывы осветили небо над поселком. В Сербии эвакуируют жителей после ЧП на заводе (видео, обновлено)</title>
@@ -362,59 +414,12 @@
       <category>Авто</category>
     </item>
     <item>
-      <title>Пациент с Neuralink научился управлять роботизированной рукой</title>
-      <link>https://4pda.to/2026/12/12/464273/patsient_s_neuralink_nauchilsya_upravlyat_robotizirovannoj_rukoj/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464273/patsient_s_neuralink_nauchilsya_upravlyat_robotizirovannoj_rukoj/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:30:00 +0000</pubDate>
-      <description><![CDATA[Имплант Neuralink помог мужчине с параличом управлять роботизированной рукой и выполнять повседневные действия. В опубликованном компанией видео участник эксперимента по имени Билли берёт предметы, играет [...]]]></description>
-    </item>
-    <item>
       <title>Умерла старейшая жительница планеты. Ей было 117 лет</title>
       <link>https://people.onliner.by/go/1351166</link>
       <guid isPermaLink="false">https://people.onliner.by/2026/12/12/umerla-starejshaya-zhitelnica</guid>
       <pubDate>Sat, 12 Dec 2026 06:52:30 +0000</pubDate>
       <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/12/umerla-starejshaya-zhitelnica"><img alt="" src="https://content.onliner.by/news/thumbnail/ce362ff5e92d7d706a438e43cfdb601c.png" /></a></p><p>Две мировые войны, пандемия испанского гриппа и коронавирус, которым она переболела в 110 лет. Все это пережила британка Этель Катерхэм, до недавнего времени считавшаяся самым пожилым человеком на планете. Женщина умерла в возрасте 117 лет и 111 дней, <a href="https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752">сообщает</a> Sky News.</p><p><a href="https://people.onliner.by/2026/12/12/umerla-starejshaya-zhitelnica">Читать далее…</a></p>]]></description>
       <category>Люди</category>
-    </item>
-    <item>
-      <title>В Минске открылся спа-центр «для взрослых». Тайный гость сходил одним из первых</title>
-      <link>https://people.onliner.by/go/1351076</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/12/zen-spa-marine</guid>
-      <pubDate>Sat, 12 Dec 2026 05:00:56 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/12/zen-spa-marine"><img alt="" src="https://content.onliner.by/news/thumbnail/30e6e74214218fe8107d64b2279a3002.jpg" /></a></p><p>В конце этой недели в «Маяке Минска» открылось новое спа-пространство. В инстаграм-аккаунте пишут, что сюда пускают только с 16 лет, а помимо массажа, сауны и хаммама организуют киновечера — фильм на большом экране можно смотреть прямо из бассейна. Тайный гость наведался в спа-центр в день открытия и делится впечатлениями с пылу с жару раскаленных камней в сауне.</p><p><a href="https://people.onliner.by/2026/12/12/zen-spa-marine">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Здесь «зарыты» тысячи минских «квадратов». Квартал для очередников в Новинках</title>
-      <link>https://realt.onliner.by/go/1147593</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/12/kvartal-dlya-ocherednikov-v-novinkax</guid>
-      <pubDate>Sat, 12 Dec 2026 05:00:42 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/12/kvartal-dlya-ocherednikov-v-novinkax"><img alt="" src="https://content.onliner.by/news/thumbnail/5d06a3e11378cecbd298f3a6113d40e0.jpg" /></a></p><p>В течение нескольких лет подряд на севере Минска идет большая стройка. Некогда «полевые» гектары «засеиваются» многоквартирными домами. Усилия коммерческого застройщика — не единственное, что меняет облик окраины столицы. В двух шагах от «Северного берега» растет уксовский «город для очередников». Наконец растет! Смотрим, как меняется квартал, который должен обеспечить жильем почти 2000 нуждающихся семей.</p><p><a href="https://realt.onliner.by/2026/12/12/kvartal-dlya-ocherednikov-v-novinkax">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Студент, не выходя из комнаты, превратил $15 тысяч в $210 миллионов</title>
-      <link>https://money.onliner.by/go/359473</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/12/takashi-kotegawa</guid>
-      <pubDate>Sat, 12 Dec 2026 05:00:40 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/12/takashi-kotegawa"><img alt="" src="https://content.onliner.by/news/thumbnail/8cf990317722895b16d873561ca4cbd2.jpg" /></a></p><p>Шесть мониторов, скромная квартира и лапша быстрого приготовления на завтрак, обед и ужин — так в телерепортажах второй половины нулевых выглядело рабочее место человека, за восемь лет превратившего студенческие сбережения в состояние размером около 21,8 млрд иен ($210 млн по курсу 2008 года). Высшего образования у Такаси Котэгавы, известного на биржевых форумах под ником B.N.F., не было, ведь университет он бросил буквально в шаге от диплома из-за одного несданного зачета. Начинал будущий мультимиллионер в 2000 году на падающем японском рынке, все еще приходившем в себя после краха пузыря девяностых, однако быстро нащупал собственную стратегию, оказавшуюся куда сложнее в исполнении, чем в теории. Однажды скорость реакции и вовсе принесла ему целое состояние всего за несколько утренних минут. Судьба Котэгавы наглядно показывает, за что фондовый рынок платит на самом деле, но оставляет главный вопрос: почему к 2009 году один из самых успешных частных трейдеров Японии предпочел исчезнуть из поля зрения прессы?</p><p><a href="https://money.onliner.by/2026/12/12/takashi-kotegawa">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>«Пожалейте себя и свой кошелек». Эти машины точно были куплены вопреки здравому смыслу</title>
-      <link>https://auto.onliner.by/go/1279280</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/12/pozhalejte-sebya-i-svoj-koshelek</guid>
-      <pubDate>Sat, 12 Dec 2026 05:00:30 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/12/pozhalejte-sebya-i-svoj-koshelek"><img alt="" src="https://content.onliner.by/news/thumbnail/fd06ddc2e04b5818eb63327b825c691a.jpg" /></a></p><p>Финальная подборка конкурсных работ наших читателей на тему «Машина, которую я купил вопреки здравому смыслу (и не жалею)». Первые две подборки можно почитать <a href="https://auto.onliner.by/2026/11/28/kak-voobshhe-mozhno-bylo-takoe-kupit/" target="_blank">здесь</a> и <a href="https://auto.onliner.by/2026/12/05/ix-otgovarivali-a-oni-nikogo-ne-slushali/" target="_blank">здесь</a> — сделайте это обязательно, а то вам еще голосовать и распределять призы! Хотя мы в замешательстве: все истории такие разные, но интересные и трогательные… Кто же выиграет (победителей, напомним, будет трое)? Ладно, не будем торопить события — переходим к рассказам. Не забудьте отметить в комментариях «любимчиков» и поделиться тем, что вас зацепило.</p><p><a href="https://auto.onliner.by/2026/12/12/pozhalejte-sebya-i-svoj-koshelek">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>10 увлекательных сайтов, на которых вы зависнете на часы (с большим удовольствием)</title>
-      <link>https://tech.onliner.by/go/804956</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/12/uvlekatelnye-sajty</guid>
-      <pubDate>Sat, 12 Dec 2026 05:00:29 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/12/uvlekatelnye-sajty"><img alt="" src="https://content.onliner.by/news/thumbnail/05d01569d3e687a1eb6dae24c7d23880.jpg" /></a></p><p>Большинство из нас ежедневно пользуются интернетом. Но на каких сайтах мы чаще всего обитаем? Обычно это мессенджеры, соцсети, рабочие ресурсы да пару новостных порталов. Но этим Всемирная паутина не ограничивается, в сети есть множество потрясающих веб-сайтов, на которых можно с большим удовольствием и пользой пропасть на часы. Предлагаем подборку интересных проектов, где можно почувствовать себя музыкантом, заглянуть в разные уголки Земли, сбросить куда-нибудь астероид и даже сесть за штурвал космического корабля.</p><p><a href="https://tech.onliner.by/2026/12/12/uvlekatelnye-sajty">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
     </item>
     <item>
       <title>SuperPoD OS: openEuler's Attempt to Treat a Rack of Servers as a Single Computer</title>
@@ -424,30 +429,6 @@
       <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/SuperPoD-OS.webp" /></figure>
 <p>The short version: openEuler is changing the kernel and the software around it so that many tightly linked servers can share memory and behave like one big machine. </p><p>It targets companies running large AI agent and inference workloads on specialized datacenter-level hardware. If you run Linux on a laptop or in a homelab, well, this SuperPoD OS is not for you. Still, it's worth knowing where things are going in the industry.</p><p>Last week, I wrote about <a href="https://itsfoss.com/news/openeuler-as-agentic-os/">openEuler calling itself an "agentic OS"</a>. Some of you told me that piece leaned too hard on jargon and never explained what any of it actually does. That's fair. So this time I'm taking one part of the plan, the SuperPoD OS, and breaking it down properly.</p><p>The core idea here is simple. An operating system has always assumed one machine, one kernel, one pool of RAM. openEuler wants the OS to stretch across dozens of machines (servers), so a program on one machine can read and write memory sitting on another.</p><figure class="kg-card kg-image-card"><img alt="SuperPoD OS: Three layer architecture" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/openEuler_SuperPoD_Affinity_EN_html_9be5b47a.png" width="1600" /></figure><h2 id="what-is-a-superpod-anyway">What is a SuperPoD, anyway?</h2><figure class="kg-card kg-image-card"><img alt="SuperPodOS" class="kg-image" height="480" src="https://itsfoss.com/content/images/2026/12/superpod-os-scematic.png" width="1200" /></figure><p>SuperPoD is a term popularized by Huawei for a large cluster of AI accelerator servers wired together with a very fast interconnect. An interconnect here means a direct hardware link between machines, a lot more faster than regular networking. This specialized version is called UnifiedBus. </p><p>Why go to this trouble? Because AI agents. An agent works on long tasks, keeps a lot of data around, and constantly passes small bits of information between parallel workers. When that data lives on another machine, every round trip costs time, and that negatively impacts the performance.</p><p>openEuler is addressing this with SuperPoD OS. openEuler is a popular enterprise Linux in China. Consider them equivalent to Red Hat Enterprise Linux. They are leading the innovation on the operating system side, specially on the AI front. SuperPoD is part of that effort.</p><figure class="kg-card kg-embed-card"></figure><h2 id="sending-messages-vs-reaching-into-shared-memory">Sending messages vs reaching into shared memory</h2><p>Here's the actual problem openEuler is trying to solve. Today, when one server needs data from another, it uses what's called message semantics. Think of asking a colleague in another building for a document. You write a request, it gets packaged, shipped, unpacked, copied into their system, and then they confirm receipt.</p><p><a href="https://www.openeuler.org/en/blog/20261015-Agentic%20Scaling%20with%20openEuler/20261015-Agentic%20Scaling%20with%20openEuler.html">openEuler's own description</a> counts at least eight steps for this, with data converted between formats along the way. That's true even over fast links like RDMA (a technology that lets one machine write into another's memory with less CPU involvement).</p><p>Memory semantics is the alternative here. Now imagine your colleague's filing cabinet is in your room. You just open the drawer. That analogy is hypothetical, of course. </p><p>In technical terms, all the memory across the cluster gets one shared set of addresses (a unified address space), and a program reads or writes remote memory with the same kind of instruction it uses for local memory. openEuler says that this way eight steps are reduced to three: find the address, read or write, compute.</p><p>The biggest gains come for small messages. Think in this manner. With postal mail, the fixed cost of an envelope and stamp matters most when you're sending a single sticky note. Agent workloads are full of "sticky notes" like cache lookups, routing decisions, workers checking in with each other. </p><p>openEuler says calls between machines over memory semantics drop to hundreds of nanoseconds. </p><figure class="kg-card kg-image-card"><img alt="Message semantics" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/openEuler_SuperPoD_Affinity_EN_html_d44eb074.png" width="1600" /></figure><p>This is also why openEuler argues fast hardware alone isn't enough. If the OS still treats each server as a separate box talking over a network, it will keep on using most of the old overhead anyway, even on the faster hardware.</p><h2 id="so-is-this-an-os-change-or-just-bundled-tooling">So is this an OS change, or just bundled tooling?</h2><p>This came up in the comments last time and the honest answer is both.</p><p>Some of it really is operating system work. Making memory across machines addressable as one space is kernel territory and o is fault handling. openEuler says a memory error on one machine no longer causes a kernel panic (a full system crash) on other machines sharing that memory. </p><p>There's scheduler work too, built on <a href="https://docs.kernel.org/scheduler/sched-eevdf.html">EEVDF</a>, the default Linux CPU scheduler since kernel 6.6, tuned so tasks receiving remote data get CPU time quickly.</p><p>Other parts are software that ships with the distro rather than changes to the OS itself. The shared KV cache pool, the fast sandbox startup, and the UMDK communication library are services and libraries running on top. </p><p>Keep in mind that this idea isn't new. Projects like <a href="https://mosix.cs.huji.ac.il/">MOSIX</a> and <a href="https://openssi.net/">OpenSSI</a> tried to make clusters look like one machine decades ago, and mainline Linux has been adding CXL memory pooling support for a few years. </p><p>What's different now is hardware fast enough to make it practical and openEuler packaging it as a distro feature instead of a research project.</p><h2 id="two-examples-that-make-it-concrete">Two examples that make it concrete</h2><p><strong>KV cache.</strong> When an AI model works through a long conversation or document, it keeps a working memory of everything it has already processed. That's the KV cache. Rebuilding it from scratch is expensive, so keeping and reusing it makes responses faster and cheaper to serve.</p><p>For long agent tasks, that cache can outgrow a single server. openEuler's design spreads it across a shared memory pool of up to 300 TB, supports more than 1,000 KV cache instances, and claims rolling upgrades in under 2 minutes without interrupting service. The people who benefit are the ones running inference services. As an end user of some AI product, you'd at most notice snappier replies.</p><p><strong>Sandboxes.</strong> AI agents often write and run their own code. You don't want that code touching the host, so it runs in a sandbox, a throwaway isolated environment similar to a lightweight container. A platform running thousands of agents creates and destroys these constantly.</p><p>openEuler reported 100,000 sandboxes starting in 10 seconds, with each one created in under 50 ms. Part of the trick here is lazy image loading, which pulls in only the parts of a sandbox image that are actually needed. </p><p>Because sandbox snapshots sit in shared memory, rolling an agent back to a saved state takes seconds across the whole cluster instead of a restore on each machine. You can see the improvements now.</p><h2 id="what-the-numbers-do-and-dont-tell-you">What the numbers do and don't tell you</h2><p>Every figure in this article comes from openEuler's own presentation at <a href="https://www.openeuler.org/en/interaction/summit-list/summit2026/">openEuler Summit 2026</a> in Beijing. None have been independently tested yet.</p><p>Some stats also lack a clear baseline. The community claims 38% lower communication latency, 40% better stability, and 20% higher inference throughput, but doesn't say compared to what, or how "stability" was measured. I'd read these as the direction openEuler is heading.</p><p>There's at least one production user here, JD.com, the Chinese e-commerce company, presented how it runs advertising workloads on an openEuler-based SuperPoD at the summit. So some of these stats do come from real-world usage.</p><h2 id="what-this-means-for-you">What this means for you</h2><p>If you use Linux on a desktop, laptop, or homelab server, this doesn't affect you. The whole point depends on SuperPoD hardware you almost certainly don't have. </p><p>If you work on AI infrastructure, it's definitely worth watching. It's open source and already shipping: openEuler 24.03 LTS SP3 in December 2025 was the first release with SuperPoD OS support, and 24.03 LTS SP5 arrived in November 2026. </p><p>The catch, and there is one, is vendor lock-in (being tied to one supplier's hardware and software), since much of this is built around Huawei's interconnect.</p><p>You can still see the trend, though. The OS is slowly shifting from managing one box to managing a pool of hardware. If ideas like these make it into the mainline kernel, the benefits would eventually trickle down to everyone in one form or another.</p><p>I mean, homelabbers also deploy clusters of Raspberry Pis. There is no limit to human creativity.</p>
 <img height="1" src="https://feed.itsfoss.com/link/24361/17567858.gif" width="1" />]]></description>
-      <category>News</category>
-    </item>
-    <item>
-      <title>A Year After Its Debut, Collabora Office for Desktop Has Enterprise Support</title>
-      <link>https://feed.itsfoss.com/link/24361/17567312/collabora-office-desktop-enterprise</link>
-      <guid isPermaLink="false">6b1a588de4854e0001e0c32b</guid>
-      <pubDate>Thu, 10 Dec 2026 15:16:00 +0000</pubDate>
-      <description><![CDATA[collabora office desktop enterprise banner that contains an illustration depicting a office, and a computer monitor]]></description>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Red Hat Fixed 1,000+ Hidden Java Flaws. The Rest Now Depends on Upstream</title>
-      <link>https://feed.itsfoss.com/link/24361/17567209/red-hat-lightwell-1000-java-vulnerabilities</link>
-      <guid isPermaLink="false">6b1a5828e4854e0001e0c324</guid>
-      <pubDate>Thu, 10 Dec 2026 15:09:37 +0000</pubDate>
-      <description><![CDATA[Project Lightwell]]></description>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Quantum-resistant Tuta Drive is Finally Out of Closed Beta</title>
-      <link>https://feed.itsfoss.com/link/24361/17567210/tuta-drive-public-beta</link>
-      <guid isPermaLink="false">6b18e37a71c73800014b0612</guid>
-      <pubDate>Thu, 10 Dec 2026 14:21:06 +0000</pubDate>
-      <description><![CDATA[a mixed-green gradient image that shows screenshot of a tuta drive public beta sessio in the center]]></description>
       <category>News</category>
     </item>
   </channel>
