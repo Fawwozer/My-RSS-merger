@@ -5,9 +5,19 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Mon, 14 Dec 2026 03:20:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:41:51 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
+    <item>
+      <title>Представлен Linux-планшет Juno Tab 4 с 16 ГБ ОЗУ и Intel Core Ultra 5</title>
+      <link>https://4pda.to/2026/12/14/464397/predstavlen_linux_planshet_juno_tab_4_s_16_gb_ozu_i_intel_core_ultra_5/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464397/predstavlen_linux_planshet_juno_tab_4_s_16_gb_ozu_i_intel_core_ultra_5/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:45:00 +0000</pubDate>
+      <description><![CDATA[Компания Juno Computers показала новый&nbsp;планшет Tab 4, работающий&nbsp;под управлением Linux. Устройство
+ориентировано на пользователей, которым нужна полноценная настольная система в
+компактном формате.
+Планшет [...]]]></description>
+    </item>
     <item>
       <title>The Most Overlooked Part of Linux Customization? Your Cursor</title>
       <link>https://feed.itsfoss.com/link/24361/17569448/cursor-themes-linux</link>
@@ -21,333 +31,451 @@ sudo pacman -S gnome-tweaks</code></pre><p>Once installed, open Tweaks and go to
       <category>List 📋</category>
     </item>
     <item>
-      <title>Colorful анонсировала «оверклокерскую» материнскую плату iGame X870E VULCAN</title>
-      <link>https://4pda.to/2026/12/14/464375/colorful_anonsirovala_overklokerskuyu_materinskuyu_platu_igame_x870e_vulcan/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/14/464375/colorful_anonsirovala_overklokerskuyu_materinskuyu_platu_igame_x870e_vulcan/</guid>
-      <pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate>
-      <description><![CDATA[Colorful обновила флагманскую материнскую плату iGame X870E VULCAN для процессоров AMD Ryzen. Версия с индексом X получила изменённый дизайн и расширенную поддержку разгона оперативной памяти, сохранив [...]]]></description>
+      <title>Опрос: вы пробуете новые приложения или уже нашли всё, что нужно?</title>
+      <link>https://4pda.to/2026/12/14/464411/opros_vy_probuete_novye_prilozheniya_ili_uzhe_nashli_vsyo_chto_nuzhno/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464411/opros_vy_probuete_novye_prilozheniya_ili_uzhe_nashli_vsyo_chto_nuzhno/</guid>
+      <pubDate>Mon, 14 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[Распространение ИИ-инструментов вернуло нас в эпоху первых лет существования Android и iOS, когда рынок постоянно наводняли новые приложения. Благодаря нейросетям создавать программы стало проще, и, по [...]]]></description>
     </item>
     <item>
-      <title>Спасатели проверят кибернасекомых в условиях землетрясения</title>
-      <link>https://4pda.to/2026/12/13/464136/spasateli_proveryat_kibernasekomykh_v_usloviyakh_zemletryaseniya/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464136/spasateli_proveryat_kibernasekomykh_v_usloviyakh_zemletryaseniya/</guid>
-      <pubDate>Sun, 13 Dec 2026 19:55:00 +0000</pubDate>
-      <description><![CDATA[Исследователи из Университета Квинсленда в Австралии готовят кибернасекомых. Жуков и тараканов с электронными модулями будут испытывать в условиях, имитирующих последствия землетрясения. Учёные рассчитывают, [...]]]></description>
+      <title>Обзор Honor Pad 20: всё, чего не хватало в планшете среднего класса</title>
+      <link>https://4pda.to/2026/12/14/464370/obzor_honor_pad_20_vsyo_chego_ne_khvatalo_v_planshete_srednego_klassa/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464370/obzor_honor_pad_20_vsyo_chego_ne_khvatalo_v_planshete_srednego_klassa/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:30:00 +0000</pubDate>
+      <description><![CDATA[Большой сенсорный экран, мощная ИИ-база и аппаратная платформа, которой хватит на более серьёзные задачи, чем браузер, фильмы и рисование — уже неплохой задел для планшета с умеренной стоимостью. Но помимо [...]]]></description>
     </item>
     <item>
-      <title>Санта-Клаус пересел с оленьей упряжки на электрогрузовик Mercedes</title>
-      <link>https://4pda.to/2026/12/13/464200/santa_klaus_peresel_s_olenej_upryazhki_na_elektrogruzovik_mercedes/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464200/santa_klaus_peresel_s_olenej_upryazhki_na_elektrogruzovik_mercedes/</guid>
-      <pubDate>Sun, 13 Dec 2026 19:45:00 +0000</pubDate>
-      <description><![CDATA[В этом году Санта-Клаус решил дать отдых своим оленям и пересел на электрический грузовик Mercedes-Benz eActros 600. Компания превратила тягач в праздничные сани и отправила его в тур по Германии.
-Проект [...]]]></description>
+      <title>Не только геймеры. Сотрудники Xbox теряют веру в руководство</title>
+      <link>https://4pda.to/2026/12/14/464413/ne_tolko_gejmery_sotrudniki_xbox_teryayut_veru_v_rukovodstvo/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464413/ne_tolko_gejmery_sotrudniki_xbox_teryayut_veru_v_rukovodstvo/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:15:00 +0000</pubDate>
+      <description><![CDATA[Аша Шарма, сменившая Фила Спенсера во главе Xbox, пообещала завоевать доверие геймеров — но вот среди собственных сотрудников репутация у неё не из лучших. В распоряжении издания Vertical Slice оказались [...]]]></description>
     </item>
     <item>
-      <title>Лазерный бур упростит добычу тепла из недр Земли</title>
-      <link>https://4pda.to/2026/12/13/464138/lazernyj_bur_uprostit_dobychu_tepla_iz_nedr_zemli/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464138/lazernyj_bur_uprostit_dobychu_tepla_iz_nedr_zemli/</guid>
-      <pubDate>Sun, 13 Dec 2026 18:15:00 +0000</pubDate>
-      <description><![CDATA[Стартап Terrawave испытал лазерную установку, которая пробивает твёрдую породу без классического бура. В лаборатории она прошла через метр базальта, оставив вертикальное отверстие шириной 10 см. Разработчики [...]]]></description>
+      <title>Инсайды #3997: зарядка Samsung Trio, стилусы Apple Pencil и Galaxy XCover8</title>
+      <link>https://4pda.to/2026/12/14/464394/insajdy_3997_zaryadka_samsung_trio_stilusy_apple_pencil_i_galaxy_xcover8/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464394/insajdy_3997_zaryadka_samsung_trio_stilusy_apple_pencil_i_galaxy_xcover8/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[В этом выпуске Инсайдов: Samsung готовит к выпуску&nbsp;тройную  магнитную зарядку; Apple готовит обновлённые версии сразу двух стилусов; раскрыты характеристики Samsung Galaxy XCover8 и Galaxy A18 5G.
+Samsung [...]]]></description>
     </item>
     <item>
-      <title>Двухметровый робот Honghu 2 может вращать тело и руки на 360 градусов</title>
-      <link>https://4pda.to/2026/12/13/464139/dvukhmetrovyj_robot_honghu_2_mozhet_vraschat_telo_i_ruki_na_360_gradusov/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464139/dvukhmetrovyj_robot_honghu_2_mozhet_vraschat_telo_i_ruki_na_360_gradusov/</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-      <description><![CDATA[Китайский Центр инноваций гуманоидной робототехники Чэнду представил двухметрового робота Honghu 2. Он рассчитан на работу с грузами тяжелее 50 кг и предназначен для заводов, складов и строительных площадок.&nbsp;
-У [...]]]></description>
-    </item>
-    <item>
-      <title>В Витебске в квартире обрушился потолок (видео)</title>
-      <link>https://realt.onliner.by/go/1147791</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/13/v-vitebske-v-kvartire-obrushilsya-potolok</guid>
-      <pubDate>Sun, 13 Dec 2026 17:18:21 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/13/v-vitebske-v-kvartire-obrushilsya-potolok"><img alt="" src="https://content.onliner.by/news/thumbnail/f22b07ec9b41d0741cf69a597dea2b15.jpg" /></a></p><p>Сегодня вечером спасателей вызвали в двухэтажный жилой дом на улице Революционной в Витебске. В одной из квартир на втором этаже обрушилось чердачное перекрытие, сообщает МЧС.</p><p><a href="https://realt.onliner.by/2026/12/13/v-vitebske-v-kvartire-obrushilsya-potolok">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Каждому свой MatePad: гид по линейке планшетов HUAWEI в 2026 году</title>
-      <link>https://4pda.to/2026/12/13/464368/kazhdomu_svoj_matepad_gid_po_linejke_planshetov_huawei_v_2026_godu/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464368/kazhdomu_svoj_matepad_gid_po_linejke_planshetov_huawei_v_2026_godu/</guid>
-      <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
-      <description><![CDATA[Планшет может быть домашним кинотеатром, электронной тетрадью, мобильным офисом или холстом художника. Всё зависит от того, какую модель выбрать и как её использовать. В актуальной линейке HUAWEI есть [...]]]></description>
-    </item>
-    <item>
-      <title>Глава Ferrari назвал неожиданную причину негативной реакции на первый электрокар бренда</title>
-      <link>https://4pda.to/2026/12/13/464202/glava_ferrari_nazval_neozhidannuyu_prichinu_negativnoj_reaktsii_na_pervyj_elektrokar_brenda/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464202/glava_ferrari_nazval_neozhidannuyu_prichinu_negativnoj_reaktsii_na_pervyj_elektrokar_brenda/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:45:00 +0000</pubDate>
-      <description><![CDATA[Дебютный электрокар Ferrari был встречен далеко не лучшим образом, а многие и вовсе раскритиковали Luce за отсутствие какой-либо связи с машинами итальянского бренда. В основном претензии были связаны [...]]]></description>
-    </item>
-    <item>
-      <title>Уехал на рыбалку и не вернулся. В Городокском районе утонул мужчина</title>
-      <link>https://people.onliner.by/go/1351285</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/13/uexal-na-rybalku-i-ne-vernulsya-v-gorodokskom-rajone-utonul-muzhchina</guid>
-      <pubDate>Sun, 13 Dec 2026 16:40:44 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/13/uexal-na-rybalku-i-ne-vernulsya-v-gorodokskom-rajone-utonul-muzhchina"><img alt="" src="https://content.onliner.by/news/thumbnail/7ca7a34446e64f8cd51c435e85b87b97.jpg" /></a></p><p>На озере Черное вблизи деревни Сурмино Городокского района погиб рыбак. Мужчина отправился на водоем еще утром 11 декабря, но домой так и не вернулся.</p><p><a href="https://people.onliner.by/2026/12/13/uexal-na-rybalku-i-ne-vernulsya-v-gorodokskom-rajone-utonul-muzhchina">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Torras выпустила туристический пауэрбанк со встроенным фонариком</title>
-      <link>https://4pda.to/2026/12/13/464196/torras_vypustila_turisticheskij_pauerbank_so_vstroennym_fonarikom/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464196/torras_vypustila_turisticheskij_pauerbank_so_vstroennym_fonarikom/</guid>
-      <pubDate>Sun, 13 Dec 2026 16:30:00 +0000</pubDate>
-      <description><![CDATA[Компания Torras представила в Китае&nbsp;портативный аккумулятор Pebble Pro ёмкостью 10 000 мАч. Гаджет получил встроенный кабель USB Type-C, карабин для крепления к рюкзаку и встроенный фонарь с режимом [...]]]></description>
-    </item>
-    <item>
-      <title>Переработанные ковры помогут сделать бетон прочнее</title>
-      <link>https://4pda.to/2026/12/13/464197/pererabotannye_kovry_pomogut_sdelat_beton_prochnee/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464197/pererabotannye_kovry_pomogut_sdelat_beton_prochnee/</guid>
-      <pubDate>Sun, 13 Dec 2026 15:15:00 +0000</pubDate>
-      <description><![CDATA[Сотрудники Королевского технологического университета Мельбурна (RMIT) разработали бетон с волокнами переработанных ковров. Добавка должна повышать прочность материала и уменьшать образование трещин. Из&nbsp;такой [...]]]></description>
-    </item>
-    <item>
-      <title>Водитель Audi устроил дрифт рядом с прохожими в Борисове. Видео попало в ГАИ (видео)</title>
-      <link>https://auto.onliner.by/go/1279518</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/13/voditel-audi-ustroil-drift-ryadom-s-proxozhimi-v-borisove-video-popalo-v-gai</guid>
-      <pubDate>Sun, 13 Dec 2026 15:07:49 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/13/voditel-audi-ustroil-drift-ryadom-s-proxozhimi-v-borisove-video-popalo-v-gai"><img alt="" src="https://content.onliner.by/news/thumbnail/a03819d59693fcc3ead1d0988f67fc6b.jpg" /></a></p><p>22-летнему жителю Борисова предстоит ответить за дрифт на улице Якова Крейзера. Маневры водителя Audi сняли на видео и отправили в чат-бот МВД.</p><p><a href="https://auto.onliner.by/2026/12/13/voditel-audi-ustroil-drift-ryadom-s-proxozhimi-v-borisove-video-popalo-v-gai">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Пока девушки фотографировались в переходе, у них украли даже штаны</title>
-      <link>https://money.onliner.by/go/359922</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/13/poka-devushki-fotografirovalis</guid>
-      <pubDate>Sun, 13 Dec 2026 14:18:12 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/13/poka-devushki-fotografirovalis"><img alt="" src="https://content.onliner.by/news/thumbnail/7e38da51d3bef223fcb110a34db845b8.jpg" /></a></p><p>Около 800 рублей — в такую сумму оценили ущерб две подруги, решившие устроить фотосессию в подземном переходе в Минске. Пока девушки были заняты съемкой, оставленные на лестнице сумка, куртка, штаны и кроссовки исчезли.</p><p><a href="https://money.onliner.by/2026/12/13/poka-devushki-fotografirovalis">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Электрический Mercedes AMG C 53 разгоняется до сотни за 3,2 секунды</title>
-      <link>https://4pda.to/2026/12/13/464276/elektricheskij_mercedes_amg_c_53_razgonyaetsya_do_sotni_za_3_2_sekundy/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464276/elektricheskij_mercedes_amg_c_53_razgonyaetsya_do_sotni_za_3_2_sekundy/</guid>
-      <pubDate>Sun, 13 Dec 2026 13:45:00 +0000</pubDate>
-      <description><![CDATA[Mercedes-AMG представила спортивную версию электрического седана C-Class — C 53 4MATIC electric. Модель получила фирменные черты подразделения AMG и призвана показать, каким может быть заряженный седан [...]]]></description>
-    </item>
-    <item>
-      <title>Новая технология нанесения меди может ускорить передачу данных на 30%</title>
-      <link>https://4pda.to/2026/12/13/464246/novaya_tekhnologiya_naneseniya_medi_mozhet_uskorit_peredachu_dannykh_na_30/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464246/novaya_tekhnologiya_naneseniya_medi_mozhet_uskorit_peredachu_dannykh_na_30/</guid>
-      <pubDate>Sun, 13 Dec 2026 13:30:00 +0000</pubDate>
-      <description><![CDATA[Южнокорейская компания Copper Innovation Technologies (CIT) разработала технологию нанесения меди, способную ускорить передачу данных на 30%. Метод получил название AseDep и позволяет управлять расположением [...]]]></description>
-    </item>
-    <item>
-      <title>Бывший инженер Microsoft раскрыл назначение стандартных игр в Windows</title>
-      <link>https://4pda.to/2026/12/13/464289/byvshij_inzhener_microsoft_raskryl_naznachenie_standartnykh_igr_v_windows/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464289/byvshij_inzhener_microsoft_raskryl_naznachenie_standartnykh_igr_v_windows/</guid>
-      <pubDate>Sun, 13 Dec 2026 12:15:00 +0000</pubDate>
-      <description><![CDATA[Бывший инженер Microsoft Дэйв Пламмер рассказал, зачем компания добавляла игры в старые версии Windows. Оказалось, они были не только развлечением, но и своеобразными учебными инструментами. С их помощью [...]]]></description>
-    </item>
-    <item>
-      <title>Летающие автомобили Aridge публично испытали на Бали</title>
-      <link>https://4pda.to/2026/12/13/464195/letayuschie_avtomobili_aridge_publichno_ispytali_na_bali/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464195/letayuschie_avtomobili_aridge_publichno_ispytali_na_bali/</guid>
-      <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
-      <description><![CDATA[Китайская компания Aridge&nbsp;при поддержке автопроизводителя&nbsp;XPeng провела публичную демонстрацию&nbsp;полёта своего летающего аппарата Land Aircraft Carrier на Бали. На мероприятии присутствовал [...]]]></description>
-    </item>
-    <item>
-      <title>Работники месяца: что умеют планшеты TCL Note A1 NXTPAPER и TAB A1 Plus NXTPAPER?</title>
-      <link>https://4pda.to/2026/12/13/463450/rabotniki_mesyatsa_chto_umeyut_planshety_tcl_note_a1_nxtpaper_i_tab_a1_plus_nxtpaper/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/463450/rabotniki_mesyatsa_chto_umeyut_planshety_tcl_note_a1_nxtpaper_i_tab_a1_plus_nxtpaper/</guid>
-      <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
-      <description><![CDATA[Хороший планшет для работы должен чётко отображать текст, поддерживать стилус и быть безопасным для зрения. TCL Note A1 NXTPAPER и TCL TAB A1 Plus NXTPAPER с матовыми «бумажными» дисплеями сочетают все [...]]]></description>
-    </item>
-    <item>
-      <title>В Беларуси выпустил Forthing T5 EVO в новой версии. Сколько стоит кроссовер?</title>
-      <link>https://auto.onliner.by/go/1279496</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/13/v-belarusi-nachali-vypuskat-forthing-t5-evo-v-novoj-versii-skolko-stoit-krossover</guid>
-      <pubDate>Sun, 13 Dec 2026 10:45:54 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/13/v-belarusi-nachali-vypuskat-forthing-t5-evo-v-novoj-versii-skolko-stoit-krossover"><img alt="" src="https://content.onliner.by/news/thumbnail/418a500a5e41bf9a3cb4bd5d34b0804d.png" /></a></p><p>В беларуских автоцентрах Dongfeng появился кроссовер Forthing T5 EVO в версии Limited Edition. Автомобиль собирают в Беларуси, на старте продаж за него просят 69 900 рублей.</p><p><a href="https://auto.onliner.by/2026/12/13/v-belarusi-nachali-vypuskat-forthing-t5-evo-v-novoj-versii-skolko-stoit-krossover">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Новый аккумулятор Eve Energy можно зарядить за 36 секунд</title>
-      <link>https://4pda.to/2026/12/13/464245/novyj_akkumulyator_eve_energy_mozhno_zaryadit_za_36_sekund/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464245/novyj_akkumulyator_eve_energy_mozhno_zaryadit_za_36_sekund/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:45:00 +0000</pubDate>
-      <description><![CDATA[Китайская компания Eve Energy представила аккумулятор для гоночных электромобилей, который, по её заявлениям, поддерживает зарядку и разрядку на уровне более 100C. Теоретически это позволяет полностью [...]]]></description>
-    </item>
-    <item>
-      <title>3D-печать позволит сделать охлаждение электроники тише и эффективнее</title>
-      <link>https://4pda.to/2026/12/13/464201/3d_pechat_pozvolit_sdelat_okhlazhdenie_elektroniki_tishe_i_effektivnee/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464201/3d_pechat_pozvolit_sdelat_okhlazhdenie_elektroniki_tishe_i_effektivnee/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:30:00 +0000</pubDate>
-      <description><![CDATA[Сотрудники Сеульского национального университета науки и технологий разработали съёмные конструкции для охлаждения мощных светодиодов. Их можно напечатать на 3D-принтере и установить поверх существующего [...]]]></description>
-    </item>
-    <item>
-      <title>Пусковые устройства 70mai помогут завести автомобиль даже в мороз</title>
-      <link>https://4pda.to/2026/12/13/464316/puskovye_ustrojstva_70mai_pomogut_zavesti_avtomobil_dazhe_v_moroz/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464316/puskovye_ustrojstva_70mai_pomogut_zavesti_avtomobil_dazhe_v_moroz/</guid>
-      <pubDate>Sun, 13 Dec 2026 09:30:00 +0000</pubDate>
-      <description><![CDATA[Зимой автомобильный аккумулятор подвергается повышенной нагрузке, и однажды утром двигатель может просто отказаться запускаться. Причиной бывает сильный мороз, забытые включённые фары или длительная стоянка. [...]]]></description>
-    </item>
-    <item>
-      <title>В Гродно женщина обнаружила во дворе кота с капканом на лапе</title>
-      <link>https://people.onliner.by/go/1351264</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/13/v-grodno-kot-popal-lapoj-v-kapkan-na-pomoshh-priexali-spasateli</guid>
-      <pubDate>Sun, 13 Dec 2026 09:15:46 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/13/v-grodno-kot-popal-lapoj-v-kapkan-na-pomoshh-priexali-spasateli"><img alt="" src="https://content.onliner.by/news/thumbnail/fd9db11f97622ad9f613f4e38a4dc52d.jpg" /></a></p><p>Вчера в гродненском микрорайоне Зарица помощь сотрудников МЧС понадобилась коту. Животное с капканом на лапе обнаружила во дворе своего дома местная жительница, <a href="https://newgrodno.by/society/v-grodno-sotrudniki-mchs-spasli-kota/">пишет</a> NewGrodno.by.</p><p><a href="https://people.onliner.by/2026/12/13/v-grodno-kot-popal-lapoj-v-kapkan-na-pomoshh-priexali-spasateli">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>BYD испытала сверхбыструю зарядку электромобилей при -30 °C</title>
-      <link>https://4pda.to/2026/12/13/464198/byd_ispytala_sverkhbystruyu_zaryadku_elektromobilej_pri_30_c/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464198/byd_ispytala_sverkhbystruyu_zaryadku_elektromobilej_pri_30_c/</guid>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[Компания BYD показала&nbsp;работу своей системы Flash Charging в условиях сильного мороза. Испытания прошли в городе Мохэ на севере Китая, где температура опускалась до -30 °C. Даже после обледенения четыре [...]]]></description>
-    </item>
-    <item>
-      <title>В космос отправили четырёх мышей для изучения работы мозга в невесомости</title>
-      <link>https://4pda.to/2026/12/13/464199/v_kosmos_otpravili_chetyryokh_myshej_dlya_izucheniya_raboty_mozga_v_nevesomosti/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464199/v_kosmos_otpravili_chetyryokh_myshej_dlya_izucheniya_raboty_mozga_v_nevesomosti/</guid>
-      <pubDate>Sun, 13 Dec 2026 07:45:00 +0000</pubDate>
-      <description><![CDATA[Китайские учёные отправили на орбиту четырёх мышей, чтобы изучить, как длительное пребывание в невесомости влияет на мозг. У двоих мышей&nbsp;установлены беспроводные импланты для записи мозговой активности. [...]]]></description>
-    </item>
-    <item>
-      <title>С 1 января начнут оформлять электронные больничные по беременности и родам</title>
-      <link>https://money.onliner.by/go/359915</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/13/s-1-yanvarya-nachnu</guid>
-      <pubDate>Sun, 13 Dec 2026 07:20:46 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/13/s-1-yanvarya-nachnu"><img alt="" src="https://content.onliner.by/news/thumbnail/867aac95ab87beffdcad80324b052cce.jpg" /></a></p><p>С 1 января 2027 года в Беларуси электронный больничный по беременности и родам можно будет использовать для назначения пособия наравне с бумажным. Соответствующее постановление подписал премьер-министр Александр Турчин.</p><p><a href="https://money.onliner.by/2026/12/13/s-1-yanvarya-nachnu">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Под Жлобином обнаружили клад возрастом около тысячи лет</title>
-      <link>https://money.onliner.by/go/359908</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/13/pod-zhlobinom-obnaruzhili</guid>
-      <pubDate>Sun, 13 Dec 2026 07:14:44 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/13/pod-zhlobinom-obnaruzhili"><img alt="" src="https://content.onliner.by/news/thumbnail/62def9f37c747537d17594338fff544b.jpg" /></a></p><p>Стеклянные и сердоликовые бусы, металлические подвески, браслет и перстень — такой набор украшений обнаружили в Жлобинском районе. По предварительным оценкам археологов, предметы относятся к XI—XII векам. Причем <a href="https://ndsmi.by/obshchestvo/54181-novaya-sensatsionnaya-arkheologicheskaya-nakhodka-obnaruzhena-v-zhlobinskom-rajone">нашли</a> их совершенно случайно, пишет районная газета «Новы дзень».</p><p><a href="https://money.onliner.by/2026/12/13/pod-zhlobinom-obnaruzhili">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Эксперт призвал готовиться к «тормозам» в GTA VI даже на мощных ПК</title>
-      <link>https://4pda.to/2026/12/13/464311/ekspert_prizval_gotovitsya_k_tormozam_v_gta_vi_dazhe_na_moschnykh_pk/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464311/ekspert_prizval_gotovitsya_k_tormozam_v_gta_vi_dazhe_na_moschnykh_pk/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:25:00 +0000</pubDate>
-      <description><![CDATA[Пока одни геймеры колесят по Вайс-Сити на консолях, другие прикидывают, какое железо понадобится для комфортной игры в GTA VI на PC. Однако, по мнению арт-директора студии Massive Damage Брайана Хемскерка, [...]]]></description>
-    </item>
-    <item>
-      <title>Найдено решение главной проблемы беспроводной зарядки электрокаров</title>
-      <link>https://4pda.to/2026/12/13/464133/najdeno_reshenie_glavnoj_problemy_besprovodnoj_zaryadki_elektrokarov/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464133/najdeno_reshenie_glavnoj_problemy_besprovodnoj_zaryadki_elektrokarov/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-      <description><![CDATA[Команда Университета Осаки испытала систему, которая помогает электромобилям занимать нужное&nbsp;положение над беспроводной зарядной площадкой. Благодаря использованию радиосигналов исследователям удалось [...]]]></description>
-    </item>
-    <item>
-      <title>Конец света не наступил. Как бункер в пещере стал арендным домом за $2200 в сутки</title>
-      <link>https://realt.onliner.by/go/1147221</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/13/cave-hotel</guid>
-      <pubDate>Sun, 13 Dec 2026 05:00:38 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/13/cave-hotel"><img alt="" src="https://content.onliner.by/news/thumbnail/f2b29e9882123d9bf615a4e732be7c83.jpg" /></a></p><p>В гостиной этого дома шумит настоящий водопад, с каменного потолка свисают сталактиты, под ними на полу собираются лужицы. Необычный отель Beckham Creek Cave Lodge спрятан в лесной глуши округа Ньютон на севере американского штата Арканзас и сдается целиком компании до восьми человек, гарантируя постояльцам полное отсутствие соседей на десятки гектаров вокруг. Правда, задумывался этот подземный особняк для совершенно иных целей. В начале 1980-х основатель крупной чайной компании искал надежное место, чтобы пересидеть возможную ядерную войну, и местные друзья показали ему природную пещеру. Апокалипсиса не случилось (пока), зато осталось убежище, которое за четыре десятилетия успело побывать закрытым ночным клубом с вертолетной площадкой, пережить затяжное запустение и в итоге превратиться в арендное жилье за $2200 в сутки. Как инженерам удалось заставить капризную пещеру жить по человеческим правилам, чем за это пришлось заплатить и почему природа до сих пор не сдается?</p><p><a href="https://realt.onliner.by/2026/12/13/cave-hotel">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>«Не могли поверить». Два года девочка провела в полной тишине, но об этом никто не знал</title>
-      <link>https://people.onliner.by/go/1351178</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/13/trizhdy-proveryali-slux-i-vse-bylo-xorosho-roditeli-neozhidanno-uznali-o-gluxote-dochki</guid>
-      <pubDate>Sun, 13 Dec 2026 05:00:25 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/13/trizhdy-proveryali-slux-i-vse-bylo-xorosho-roditeli-neozhidanno-uznali-o-gluxote-dochki"><img alt="" src="https://content.onliner.by/news/thumbnail/db4291d15b0a095ef0d16fd52f73e2e1.jpg" /></a></p><p>Долгое время родные маленькой Ярославы Роговцовой из Добруша не догадывались о том, что девочка не слышит. Она развивалась по возрасту, понимала окружающих по жестам и мимике, но почти не говорила. Родители обращались к неврологу и генетику, несколько раз проверяли слух, но причину молчания так и не удавалось найти. Диагноз поставили, когда Яре было почти два года. Вскоре девочке сделали кохлеарную имплантацию на левое ухо, и после подключения устройства она произнесла первые слова. Сейчас семья собирает деньги на второй имплант. Он нужен, чтобы Ярослава лучше ориентировалась в пространстве, различала звуки, безопасно гуляла и училась общаться со сверстниками.
-</p><p><a href="https://people.onliner.by/2026/12/13/trizhdy-proveryali-slux-i-vse-bylo-xorosho-roditeli-neozhidanno-uznali-o-gluxote-dochki">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>«Если у меня нет пакета, я не пойду в магазин». Как минчанка живет на 1000 рублей</title>
-      <link>https://money.onliner.by/go/358711</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/13/esli-u-menya-net-paketa-ya</guid>
-      <pubDate>Sun, 13 Dec 2026 05:00:10 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/13/esli-u-menya-net-paketa-ya"><img alt="" src="https://content.onliner.by/news/thumbnail/4cc38380ee70bc97ecd78bebf0d4ba83.jpg" /></a></p><p>Пять мандаринов вместо килограмма, выпечка по вечерним скидкам, бесплатный автобус вместо проездного. Из таких, казалось бы, мелочей складывается экономия нашей героини Татьяны. Зарабатывая около тысячи рублей в месяц, минчанка умудряется оплачивать счета, покупать продукты и помогать детям. Поговорили с женщиной о том, как ей удается жить на эти деньги, на чем приходится экономить и от чего за последние годы пришлось отказаться.</p><p><a href="https://money.onliner.by/2026/12/13/esli-u-menya-net-paketa-ya">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Дикая кошка, невиданные обезьяны и пингвины. Какие животные удивили ученых в 2026 году?</title>
-      <link>https://tech.onliner.by/go/805394</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/13/zhivotnye-2026-goda</guid>
-      <pubDate>Sun, 13 Dec 2026 05:00:07 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/13/zhivotnye-2026-goda"><img alt="" src="https://content.onliner.by/news/thumbnail/6af0bc444f8d22bb04ed915fd624ae5a.jpg" /></a></p><p>Кажется, что ученые уже изучили большую часть животного мира, и новые открытия в этой области должны быть скорее исключением. Но это не так: даже сегодня исследователи продолжают находить виды, о существовании которых раньше не подозревали. Причем речь необязательно о каких-то крошечных организмах, которых можно разглядеть только под микроскопом. Среди открытий 2026 года — новая дикая кошка из Боливии, неизвестные прежде пингвины, обезьяны из джунглей Конго и даже ярко-желтые глубоководные кораллы. Рассказываем, что о них удалось узнать и почему некоторые из этих животных уже оказались под угрозой исчезновения.
-</p><p><a href="https://tech.onliner.by/2026/12/13/zhivotnye-2026-goda">Читать далее…</a></p>]]></description>
+      <title>Возвращаемся в Средиземье. Вышел первый тизер нового «Властелина колец» (видео)</title>
+      <link>https://tech.onliner.by/go/805672</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/14/vozvrashhaemsya-v-sredizeme</guid>
+      <pubDate>Mon, 14 Dec 2026 17:31:29 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/14/vozvrashhaemsya-v-sredizeme"><img alt="" src="https://content.onliner.by/news/thumbnail/20073357f2667faf3e8f448821406953.jpg" /></a></p><p>Warner Bros. показала первый тизер фильма «Властелин колец: Охота на Голлума». До премьеры еще целый год — картина выйдет 17 декабря 2027-го. Режиссером выступил Энди Серкис, который вновь сыграет Голлума.</p><p><a href="https://tech.onliner.by/2026/12/14/vozvrashhaemsya-v-sredizeme">Читать далее…</a></p>]]></description>
       <category>Технологии</category>
     </item>
     <item>
-      <title>Нейроимплант DeepAxtiv уменьшает симптомы депрессии</title>
-      <link>https://4pda.to/2026/12/13/464137/nejroimplant_deepaxtiv_umenshaet_simptomy_depressii/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464137/nejroimplant_deepaxtiv_umenshaet_simptomy_depressii/</guid>
-      <pubDate>Sun, 13 Dec 2026 04:45:00 +0000</pubDate>
-      <description><![CDATA[Китайские учёные испытали мозговой имплант DeepAxtiv для лечения тяжёлой депрессии, которая не поддаётся обычной терапии. Все шесть участников тестов показали значительное улучшение в течение первых восьми [...]]]></description>
+      <title>В YouTube и Telegram запретят размещать рекламу. Что будет с нашими любимыми блогерами и каналами?</title>
+      <link>https://4pda.to/2026/12/14/464423/v_youtube_i_telegram_zapretyat_razmeschat_reklamu_chto_budet_s_nashimi_lyubimymi_blogerami_i_kanalami/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464423/v_youtube_i_telegram_zapretyat_razmeschat_reklamu_chto_budet_s_nashimi_lyubimymi_blogerami_i_kanalami/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+      <description><![CDATA[С 1 января 2027 года размещать рекламу в Telegram и на YouTube в России будет нельзя. Федеральная антимонопольная служба (ФАС) решила не продлевать переходный период, в течение которого за рекламные интеграции [...]]]></description>
     </item>
     <item>
-      <title>Nintendo Switch научили запускать игры Switch 2. Три проекта уже работают</title>
-      <link>https://4pda.to/2026/12/13/464310/nintendo_switch_nauchili_zapuskat_igry_switch_2_tri_proekta_uzhe_rabotayut/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464310/nintendo_switch_nauchili_zapuskat_igry_switch_2_tri_proekta_uzhe_rabotayut/</guid>
-      <pubDate>Sun, 13 Dec 2026 04:15:00 +0000</pubDate>
-      <description><![CDATA[Пока Nintendo выпускает эксклюзивы для своей новой консоли, энтузиасты нашли способ продлить жизнь её предшественнице. Разработчик под ником traumzip представил инструмент Ounce2NX, благодаря которому [...]]]></description>
+      <title>Windows 11 получила переработанный поиск с быстрыми действиями и компактным интерфейсом</title>
+      <link>https://4pda.to/2026/12/14/464396/windows_11_poluchila_pererabotannyj_poisk_s_bystrymi_dejstviyami_i_kompaktnym_interfejsom/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464396/windows_11_poluchila_pererabotannyj_poisk_s_bystrymi_dejstviyami_i_kompaktnym_interfejsom/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:30:00 +0000</pubDate>
+      <description><![CDATA[Microsoft начала
+распространять переработанную функцию поиска в Windows 11. Она получила
+нативный интерфейс WinUI 3, стала быстрее открываться и потребляет меньше
+оперативной памяти. Обновление постепенно [...]]]></description>
     </item>
     <item>
-      <title>Mercedes-Benz не старше 10 лет и до 45 000 рублей — такие вообще есть?</title>
-      <link>https://auto.onliner.by/go/794744</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/13/avtobaraxolka-25</guid>
-      <pubDate>Sun, 13 Dec 2026 04:00:52 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/13/avtobaraxolka-25"><img alt="" src="https://content.onliner.by/news/thumbnail/9258f7a70be22552540e93107a52ee59.jpg" /></a></p><p>Mercedes-Benz по определению не может стоить дешево, даже на вторичном рынке — обычно он дороже своих ровесников и одноклассников. Но что делать, если бюджет ограничен, покупать древний хлам не хочется, а три луча на решетке радиатора все же манят? В таком случае стоит искать доступные модели марки, но нужно быть готовым к тому, что недорогие экземпляры в прошлом эксплуатировались интенсивно. Если у вас имеется примерно 40—45 тысяч рублей, то шансы найти Mercedes-Benz не старше 10 лет все же есть. Это подтверждают объявления на <a href="https://ab.onliner.by/">«Автобарахолке»</a>.
-</p><p><a href="https://auto.onliner.by/2026/12/13/avtobaraxolka-25">Читать далее…</a></p>]]></description>
+      <title>Видеорегистраторы 70mai защитят от спорных ситуаций на дороге</title>
+      <link>https://4pda.to/2026/12/14/464374/videoregistratory_70mai_zaschityat_ot_spornykh_situatsij_na_doroge/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464374/videoregistratory_70mai_zaschityat_ot_spornykh_situatsij_na_doroge/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:30:00 +0000</pubDate>
+      <description><![CDATA[Видеорегистратор полезен не только при ДТП: он помогает разобраться в спорных ситуациях, зафиксировать повреждения на парковке и в целом контролировать происходящее вокруг автомобиля. В ассортименте&nbsp;70mai [...]]]></description>
+    </item>
+    <item>
+      <title>В Минске уже больше недели ищут пропавшего пенсионера</title>
+      <link>https://people.onliner.by/go/1351495</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/14/v-minske-uzhe-bolshe-nedeli</guid>
+      <pubDate>Mon, 14 Dec 2026 15:20:25 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/14/v-minske-uzhe-bolshe-nedeli"><img alt="" src="https://content.onliner.by/news/thumbnail/9be8ef96599ec50994ab2c6187468908.jpg" /></a></p><p>Милиция разыскивает 68-летнего Петра Зубка. Мужчина 3 декабря ушел из медицинского учреждения, и с тех пор его местонахождение неизвестно. Последний раз пенсионера видели 4 декабря в столичном микрорайоне Сухарево.</p><p><a href="https://people.onliner.by/2026/12/14/v-minske-uzhe-bolshe-nedeli">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Заведующую складом больницы задержали с целыми пакетами продуктов</title>
+      <link>https://money.onliner.by/go/360125</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/14/zaveduyushhuyu-skladom-bolnicy-zaderzhali-s-celymi-paketami-produktov</guid>
+      <pubDate>Mon, 14 Dec 2026 15:19:07 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/14/zaveduyushhuyu-skladom-bolnicy-zaderzhali-s-celymi-paketami-produktov"><img alt="" src="https://content.onliner.by/news/thumbnail/e41e6c29159db63a6ea5836ee7108723.jpg" /></a></p><p>Заведующую складом пищеблока одной из больниц задержали сотрудники Первомайского отдела охраны. При себе у женщины обнаружили несколько пакетов с продуктами, часть которых она спрятала в личную сумку.</p><p><a href="https://money.onliner.by/2026/12/14/zaveduyushhuyu-skladom-bolnicy-zaderzhali-s-celymi-paketami-produktov">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>В Могилеве установили впечатляющие весы. Вес человека измеряют в необычных единицах</title>
+      <link>https://people.onliner.by/go/1351430</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/14/v-mogileve-ustanovili-vpechatlyayushhie-vesy-ves-cheloveka-izmeryayut-v-neobychnyx-edinicax</guid>
+      <pubDate>Mon, 14 Dec 2026 15:13:36 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/14/v-mogileve-ustanovili-vpechatlyayushhie-vesy-ves-cheloveka-izmeryayut-v-neobychnyx-edinicax"><img alt="" src="https://content.onliner.by/news/thumbnail/d0c7c2fd744cbf98c284a8f7b0c43ac2.jpg" /></a></p><p>В Театральном сквере Могилева установили большие весы. Но главная фишка даже не размер: любой желающий может узнать свой вес в мандаринах.
+</p><p><a href="https://people.onliner.by/2026/12/14/v-mogileve-ustanovili-vpechatlyayushhie-vesy-ves-cheloveka-izmeryayut-v-neobychnyx-edinicax">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Google научила Mac запускать Android-приложения без эмулятора</title>
+      <link>https://4pda.to/2026/12/14/464416/google_nauchila_mac_zapuskat_android_prilozheniya_bez_emulyatora/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464416/google_nauchila_mac_zapuskat_android_prilozheniya_bez_emulyatora/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[Google разрабатывает инструмент apksim, который позволяет запускать Android-приложения на компьютерах Mac и Linux без полноценного эмулятора или виртуальной машины. Он уже доступен разработчикам в составе [...]]]></description>
+    </item>
+    <item>
+      <title>Водитель каршерингового Volkswagen врезался в авто, которое отлетело в Tesla. Видео от читателя  (видео, обновлено)</title>
+      <link>https://auto.onliner.by/go/1279590</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/14/ne-spravilsya-s-upravleniem-9</guid>
+      <pubDate>Mon, 14 Dec 2026 14:50:24 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/14/ne-spravilsya-s-upravleniem-9"><img alt="" src="https://content.onliner.by/news/thumbnail/ae595a80e7b1e835d95e6c72c4e5c59b.jpg" /></a></p><p>19-летний водитель каршерингового Volkswagen не учел погодные условия, не справился с управлением и столкнулся с припаркованным автомобилем Mazda. Авария произошла сегодня утром на улице Станислава Монюшко в Минске.</p><p><a href="https://auto.onliner.by/2026/12/14/ne-spravilsya-s-upravleniem-9">Читать далее…</a></p>]]></description>
       <category>Авто</category>
     </item>
     <item>
-      <title>CR450 готовится стать самым быстрым серийным поездом в мире</title>
-      <link>https://4pda.to/2026/12/13/464134/cr450_gotovitsya_stat_samym_bystrym_serijnym_poezdom_v_mire/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/13/464134/cr450_gotovitsya_stat_samym_bystrym_serijnym_poezdom_v_mire/</guid>
-      <pubDate>Sun, 13 Dec 2026 04:00:00 +0000</pubDate>
-      <description><![CDATA[В Китае завершили основные испытания скоростного поезда CR450. Он рассчитан на движение со скоростью до 400 км/ч и может стать самым быстрым серийным поездом. Теперь составу предстоит получить сертификаты [...]]]></description>
+      <title>«Сняли деньги за поездку, которой не было». Возвращался из бара на такси — вот чем закончилось</title>
+      <link>https://auto.onliner.by/go/1279650</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/14/snyali-dengi-za-poezdku-kotoroj-ne-bylo-vozvrashhalsya-iz-bara-na-taksi-vot-chem-zakonchilos</guid>
+      <pubDate>Mon, 14 Dec 2026 14:42:30 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/14/snyali-dengi-za-poezdku-kotoroj-ne-bylo-vozvrashhalsya-iz-bara-na-taksi-vot-chem-zakonchilos"><img alt="" src="https://content.onliner.by/news/thumbnail/6c85812d9751bf31555958b73a38b163.jpg" /></a></p><p><p dir="ltr">Наш читатель из Минска рассказал: приложение WB Taxi списало с него деньги за поездку, которой не было. По крайней мере, так он утверждает и показывает скриншоты: в это время вообще ехал домой на «Яндексе». Как так произошло?<br /></p>
+</p><p><a href="https://auto.onliner.by/2026/12/14/snyali-dengi-za-poezdku-kotoroj-ne-bylo-vozvrashhalsya-iz-bara-na-taksi-vot-chem-zakonchilos">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
     </item>
     <item>
-      <title>Инвалидная коляска PixelWerks One способна сама подниматься по лестницам</title>
-      <link>https://4pda.to/2026/12/12/464274/invalidnaya_kolyaska_pixelwerks_one_sposobna_sama_podnimatsya_po_lestnitsam/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464274/invalidnaya_kolyaska_pixelwerks_one_sposobna_sama_podnimatsya_po_lestnitsam/</guid>
-      <pubDate>Sat, 12 Dec 2026 19:45:00 +0000</pubDate>
-      <description><![CDATA[Американская компания PixelWerks совместно с BMW Designworks разрабатывает электрическую коляску PixelWerks One. Необычной её делает возможность ездить по неровной местности, самостоятельно объезжать объекты [...]]]></description>
+      <title>В этом белорусском городе есть замок. И он стал туристической столицей СНГ в 2027 году</title>
+      <link>https://realt.onliner.by/go/1147929</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/14/stal-turisticheskoj-stolicej-sng</guid>
+      <pubDate>Mon, 14 Dec 2026 14:30:44 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/14/stal-turisticheskoj-stolicej-sng"><img alt="" src="https://content.onliner.by/news/thumbnail/69807ba8432bcc2920a17a8754eb13b6.jpg" /></a></p><p>Славный город Лида стал туристической столицей Содружества Независимых Государств в 2027 году. Такое решение было принято в конце прошлой недели на заседании Совета глав правительств СНГ. Считается, что подобный статус помогает городу привлечь еще больше путешественников и инвестиций. Ну и «раструбить» на весь мир о своих достопримечательностях. Мол, когда СМИ говорят о свежей локации, кому-то обязательно захочется увидеть ее своими глазами.
+</p><p><a href="https://realt.onliner.by/2026/12/14/stal-turisticheskoj-stolicej-sng">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
     </item>
     <item>
-      <title>С новым датчиком роботы могут одновременно чувствовать форму и тепло</title>
-      <link>https://4pda.to/2026/12/12/464238/s_novym_datchikom_roboty_mogut_odnovremenno_chuvstvovat_formu_i_teplo/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464238/s_novym_datchikom_roboty_mogut_odnovremenno_chuvstvovat_formu_i_teplo/</guid>
-      <pubDate>Sat, 12 Dec 2026 19:30:00 +0000</pubDate>
-      <description><![CDATA[Исследователи из Шанхайского университета Цзяотун разработали гибкий сенсор, который  распознаёт форму предметов и измеряет их температуру одновременно. Такая технология может помочь роботам работать с [...]]]></description>
+      <title>TerraMaster D4-321 Review: A No-Fuss 4-Bay DAS That Lets Your Hard Drives Run at Full Speed</title>
+      <link>https://feed.itsfoss.com/link/24361/17569848/terramaster-d4-321-review</link>
+      <guid isPermaLink="false">6b1e7df3ab1a490001b73bf9</guid>
+      <pubDate>Mon, 14 Dec 2026 14:25:00 +0000</pubDate>
+      <description><![CDATA[TerraMaster D4-321 Review]]></description>
+      <category>Gadgets 🎛️</category>
     </item>
     <item>
-      <title>В Китае показали экраноплан Haiyan с футуристичным дизайном</title>
-      <link>https://4pda.to/2026/12/12/464301/v_kitae_pokazali_ekranoplan_haiyan_s_futuristichnym_dizajnom/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464301/v_kitae_pokazali_ekranoplan_haiyan_s_futuristichnym_dizajnom/</guid>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
-      <description><![CDATA[На авиасалоне Airshow China показали Haiyan — небольшой экраноплан, который способен лететь всего в нескольких метрах над водой. По конструкции он напоминает гибрид самолёта и катера. Разработчики рассчитывают [...]]]></description>
+      <title>Эволюция Bethesda. Инсайдер рассказал о плейтесте The Elder Scrolls VI: Sentinel</title>
+      <link>https://4pda.to/2026/12/14/464410/evolyutsiya_bethesda_insajder_rasskazal_o_plejteste_the_elder_scrolls_vi_sentinel/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464410/evolyutsiya_bethesda_insajder_rasskazal_o_plejteste_the_elder_scrolls_vi_sentinel/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:20:00 +0000</pubDate>
+      <description><![CDATA[Пока Bethesda не спешит знакомить геймеров с новой частью «Древних свитков», на 4chan объявился человек, якобы успевший поиграть в The Elder Scrolls VI: Sentinel. Аноним представился тестировщиком и довольно [...]]]></description>
     </item>
     <item>
-      <title>Башня из термопрокладок снизила температуру SSD на 36 °C</title>
-      <link>https://4pda.to/2026/12/12/464290/bashnya_iz_termoprokladok_snizila_temperaturu_ssd_na_36_c/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464290/bashnya_iz_termoprokladok_snizila_temperaturu_ssd_na_36_c/</guid>
-      <pubDate>Sat, 12 Dec 2026 16:45:00 +0000</pubDate>
-      <description><![CDATA[Пользователь Reddit нашёл необычный способ охладить перегревающийся SSD-накопитель в своём компьютере. Для этого он использовал установленные друг на друга 14 термопрокладок. По его словам, температура [...]]]></description>
+      <title>В реестр автомобильных перевозок пассажиров внесли изменения. Что нового?</title>
+      <link>https://auto.onliner.by/go/1279639</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/14/v-reestr-avtomobilnyx-perevozok-passazhirov-vnesli-izmeneniya-chto-novogo</guid>
+      <pubDate>Mon, 14 Dec 2026 14:14:10 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/14/v-reestr-avtomobilnyx-perevozok-passazhirov-vnesli-izmeneniya-chto-novogo"><img alt="" src="https://content.onliner.by/news/thumbnail/b8065046ebc06f68fb56574c963ebff8.jpg" /></a></p><p>4 декабря Совет Министров принял постановление №648 — оно внесло изменения в «Реестр автомобильных перевозок пассажиров в нерегулярном сообщении», который регулирует в том числе деятельность такси.
+</p><p><a href="https://auto.onliner.by/2026/12/14/v-reestr-avtomobilnyx-perevozok-passazhirov-vnesli-izmeneniya-chto-novogo">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
     </item>
     <item>
-      <title>Под Минском устроили зимние гулянья. Показываем, как это выглядит</title>
-      <link>https://people.onliner.by/go/1351221</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/12/pod-minskom-ustroili-zimnie</guid>
-      <pubDate>Sat, 12 Dec 2026 16:37:06 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/12/pod-minskom-ustroili-zimnie"><img alt="" src="https://content.onliner.by/news/thumbnail/4350b7e8aafb529648061dfdcccd003e.jpg" /></a></p><p>Снег в эту субботу оказался как нельзя кстати. Пока одни белорусы доставали лопаты и откапывали машины, другие отправились на прогулку с детьми. В жилом комплексе «Зеленая гавань» сегодня устроили зимние гулянья. Судя по фотографиям, желающих провести время на свежем воздухе нашлось немало.</p><p><a href="https://people.onliner.by/2026/12/12/pod-minskom-ustroili-zimnie">Читать далее…</a></p>]]></description>
+      <title>Baseus выпустила зарядную станцию c активным охлаждением и четырьмя встроенными кабелями</title>
+      <link>https://4pda.to/2026/12/14/464402/baseus_vypustila_zaryadnuyu_stantsiyu_c_aktivnym_okhlazhdeniem_i_chetyrmya_vstroennymi_kabelyami/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464402/baseus_vypustila_zaryadnuyu_stantsiyu_c_aktivnym_okhlazhdeniem_i_chetyrmya_vstroennymi_kabelyami/</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 +0000</pubDate>
+      <description><![CDATA[Baseus представила настольную зарядную станцию EnerGeek Pro GD31 для обладателей большого числа гаджетов. Она позволяет одновременно питать до шести устройств и избавляет от необходимости держать на столе [...]]]></description>
+    </item>
+    <item>
+      <title>В лесу случайно нашли золото на 28 тысяч евро. Вот кому оно достанется</title>
+      <link>https://money.onliner.by/go/360047</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/14/v-lesu-sluchajno-nashli-zoloto-na-28-tysyach-evro</guid>
+      <pubDate>Mon, 14 Dec 2026 13:58:37 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/14/v-lesu-sluchajno-nashli-zoloto-na-28-tysyach-evro"><img alt="" src="https://content.onliner.by/news/thumbnail/5378f3758de409d9ba4a5482c321ef08.jpg" /></a></p><p>В Германии дети нашли в лесу банку с золотыми украшениями стоимостью 28 520 евро. Находку они вместе с родителями отнесли в полицию, но установить ее владельца так и не удалось. Теперь по закону драгоценности могут оставить себе нашедшие.
+</p><p><a href="https://money.onliner.by/2026/12/14/v-lesu-sluchajno-nashli-zoloto-na-28-tysyach-evro">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Новый форм-фактор смартфонов? Samsung подала заявку на патент загадочного устройства</title>
+      <link>https://tech.onliner.by/go/805624</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/14/smartfon-s-vydvizhnym-ekranom</guid>
+      <pubDate>Mon, 14 Dec 2026 13:52:32 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/14/smartfon-s-vydvizhnym-ekranom"><img alt="" src="https://content.onliner.by/news/thumbnail/0fc48d0be2c3192d5a77bc037b7b2911.jpg" /></a></p><p><p dir="ltr">По <a href="https://x.com/UniverseIce/status/2132391911877165388" target="_blank">данным</a> известного инсайдера Ice Universe, Samsung недавно подала заявку на регистрацию товарного знака Z Flex. Профильные специалисты предполагают, что это, вероятно, указывает на грядущий смартфон Galaxy Z Flex, который может стать первым коммерческим телефоном со сворачиваемым или выдвижным экраном.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/14/smartfon-s-vydvizhnym-ekranom">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Монитор Lenovo L24-4r с экраном 165 Гц и игровыми функциями оценили в $97</title>
+      <link>https://4pda.to/2026/12/14/464395/monitor_lenovo_l24_4r_s_ekranom_165_gts_i_igrovymi_funktsiyami_otsenili_v_97/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464395/monitor_lenovo_l24_4r_s_ekranom_165_gts_i_igrovymi_funktsiyami_otsenili_v_97/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:45:00 +0000</pubDate>
+      <description><![CDATA[Lenovo представила в Китае
+доступный монитор L24-4r, ориентированный прежде всего на офисную работу. При
+этом высокая частота обновления экрана и дополнительные возможности позволяют
+использовать его и [...]]]></description>
+    </item>
+    <item>
+      <title>«Где был хозяин?» Что сейчас известно о двух громких случаях с пострадавшими собаками</title>
+      <link>https://people.onliner.by/go/1351388</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/14/gde-byl-xozyain-chto-sejchas-izvestno-o-dvux-gromkix-sluchayax-s-postradavshimi-sobakami</guid>
+      <pubDate>Mon, 14 Dec 2026 13:42:29 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/14/gde-byl-xozyain-chto-sejchas-izvestno-o-dvux-gromkix-sluchayax-s-postradavshimi-sobakami"><img alt="" src="https://content.onliner.by/news/thumbnail/65b457129a5501e07b5211ef0f0a0b70.jpg" /></a></p><p>В конце ноября белорусы активно обсуждали две громкие истории, связанные с животными. В обоих случаях пострадали собаки, которых нашли с поврежденными лапами. Подробнее о состоянии животных рассказали волонтеры, а о ходе расследования сообщили в Ассоциации зоозащитных организаций.
+</p><p><a href="https://people.onliner.by/2026/12/14/gde-byl-xozyain-chto-sejchas-izvestno-o-dvux-gromkix-sluchayax-s-postradavshimi-sobakami">Читать далее…</a></p>]]></description>
       <category>Люди</category>
     </item>
     <item>
-      <title>Умное кольцо Qringstore Titan 2 Duo поддерживает Apple Health и управление жестами</title>
-      <link>https://4pda.to/2026/12/12/464323/umnoe_koltso_qringstore_titan_2_duo_podderzhivaet_apple_health_i_upravlenie_zhestami/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/12/464323/umnoe_koltso_qringstore_titan_2_duo_podderzhivaet_apple_health_i_upravlenie_zhestami/</guid>
-      <pubDate>Sat, 12 Dec 2026 16:30:00 +0000</pubDate>
-      <description><![CDATA[Компания Qringstore расширила линейку умных колец новой моделью Titan 2 Duo. Кольцо выполнено в двухцветном корпусе с зеркальной полировкой и многослойным гальваническим покрытием.
-Кольцо весит около [...]]]></description>
+      <title>BioShock переделают основательно. Раскрыты первые детали ремейка</title>
+      <link>https://4pda.to/2026/12/14/464414/bioshock_peredelayut_osnovatelno_raskryty_pervye_detali_remejka/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464414/bioshock_peredelayut_osnovatelno_raskryty_pervye_detali_remejka/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:25:00 +0000</pubDate>
+      <description><![CDATA[В следующем году первой BioShock исполнится 20 лет, и к юбилею культового шутера издательство 2K готовит возвращение в Восторг. Причём разработчики из Certain Affinity намерены не просто осовременить классику, [...]]]></description>
     </item>
     <item>
-      <title>В Речице 14-летний подросток упал в ледяную воду во время рыбалки</title>
-      <link>https://people.onliner.by/go/1351218</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/12/v-rechice-14-letnij-podrostok-upal-v-ledyanuyu-vodu-vo-vremya-rybalki</guid>
-      <pubDate>Sat, 12 Dec 2026 16:16:21 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/12/v-rechice-14-letnij-podrostok-upal-v-ledyanuyu-vodu-vo-vremya-rybalki"><img alt="" src="https://content.onliner.by/news/thumbnail/3f1be48c22d931de540b1e87b8828b80.jpg" /></a></p><p>Сегодня в Речице спасатели ОСВОД пришли на помощь 14-летнему подростку. Юноша рыбачил на притоке реки Ведрич, когда упал с понтона в воду.</p><p><a href="https://people.onliner.by/2026/12/12/v-rechice-14-letnij-podrostok-upal-v-ledyanuyu-vodu-vo-vremya-rybalki">Читать далее…</a></p>]]></description>
+      <title>Голосование! Лучшая машина, купленная вопреки здравому смыслу</title>
+      <link>https://auto.onliner.by/go/1279587</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/14/golosovanie-luchshaya-mashina-kuplennaya-vopreki-zdravomu-smyslu</guid>
+      <pubDate>Mon, 14 Dec 2026 13:23:49 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/14/golosovanie-luchshaya-mashina-kuplennaya-vopreki-zdravomu-smyslu"><img alt="" src="https://content.onliner.by/news/thumbnail/75625b50fc4495315f3f2bf9b0b693da.jpg" /></a></p><p><p dir="ltr">Конкурс «Машина, которую я купил вопреки здравому смыслу (и не жалею)» подошел к концу: вместе с ООО <a href="https://8028.shop.onliner.by/">«Корпоративный стандарт»</a> мы отобрали 12 историй — и вы можете прочитать их <a href="https://auto.onliner.by/2026/11/28/kak-voobshhe-mozhno-bylo-takoe-kupit" target="_blank">здесь</a>, <a href="https://auto.onliner.by/2026/12/05/ix-otgovarivali-a-oni-nikogo-ne-slushali" target="_blank">здесь</a> и <a href="https://auto.onliner.by/2026/12/12/pozhalejte-sebya-i-svoj-koshelek" target="_blank">здесь</a>. Все они пронумерованы — так что определяйтесь с любимчиком и голосуйте за него в опросе. Чтобы освежить память, ниже предлагаем вам краткий пересказ каждой истории. Победителя будет три: кто именно заберет классные призы от нашего партнера — решать вам!<br /></p>
+</p><p><a href="https://auto.onliner.by/2026/12/14/golosovanie-luchshaya-mashina-kuplennaya-vopreki-zdravomu-smyslu">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>БМЗ снова выпустил календарь с красотками — они работают на заводе</title>
+      <link>https://money.onliner.by/go/360094</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/14/bmz-snova-vypustil-kalendar-s-krasotkami-oni-rabotayut-na-zavode</guid>
+      <pubDate>Mon, 14 Dec 2026 13:19:47 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/14/bmz-snova-vypustil-kalendar-s-krasotkami-oni-rabotayut-na-zavode"><img alt="" src="https://content.onliner.by/news/thumbnail/d72955dcfd16d17720e714f7127dde2e.jpg" /></a></p><p>У Белорусского металлургического завода вышел новый корпоративный календарь. На этот раз его героини примерили украшения из металла, в которых обыграли белорусские орнаменты.
+</p><p><a href="https://money.onliner.by/2026/12/14/bmz-snova-vypustil-kalendar-s-krasotkami-oni-rabotayut-na-zavode">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Выпущен vivo S70 с чипом Snapdragon, АКБ на 8000 мАч и продвинутыми камерами</title>
+      <link>https://4pda.to/2026/12/14/464418/vypuschen_vivo_s70_s_chipom_snapdragon_akb_na_8000_mach_i_prodvinutymi_kamerami/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464418/vypuschen_vivo_s70_s_chipom_snapdragon_akb_na_8000_mach_i_prodvinutymi_kamerami/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:15:00 +0000</pubDate>
+      <description><![CDATA[Компания vivo представила новую серию смартфонов S70. Главный акцент производитель сделал на съёмке портретов и даже разработал для этих целей отдельный аксессуар. По техническому оснащению устройства [...]]]></description>
+    </item>
+    <item>
+      <title>«Очень странная запись». В соцсети озадачились примером «из американского экзамена»</title>
+      <link>https://tech.onliner.by/go/805595</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/14/polzovateli-threads-byutsya-nad-zadachkoj-yakoby-iz-amerikanskogo-ekzamena-a-vy-spravites</guid>
+      <pubDate>Mon, 14 Dec 2026 12:53:46 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/14/polzovateli-threads-byutsya-nad-zadachkoj-yakoby-iz-amerikanskogo-ekzamena-a-vy-spravites"><img alt="" src="https://content.onliner.by/news/thumbnail/b6072e24e9563f67cf97089f3e3a5e30.jpg" /></a></p><p><p dir="ltr">Обитатели Threads, которые так полюбили решать математические головоломки, добрались до примеров из образовательной системы США. По крайней мере, так утверждает девушка, опубликовавшая необычную <a href="https://www.threads.com/@al_name.li/post/Dg5ZsEgiEu1" target="_blank">задачку</a>, которая, как она уверяет, «из американского экзамена». Некоторым юзерам это показалось очень легко, а других непривычное сочетание корней и процентов завело в тупик.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/14/polzovateli-threads-byutsya-nad-zadachkoj-yakoby-iz-amerikanskogo-ekzamena-a-vy-spravites">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Nissan показала новое поколение культового Skyline</title>
+      <link>https://4pda.to/2026/12/14/464407/nissan_pokazala_novoe_pokolenie_kultovogo_skyline/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464407/nissan_pokazala_novoe_pokolenie_kultovogo_skyline/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:35:00 +0000</pubDate>
+      <description><![CDATA[После 12-летнего ожидания Nissan официально презентовала новое поколение культового спортивного седана Skyline. Глава компании Иван Эспиноса лично презентовал его на финале фестиваля NISMO на автодроме [...]]]></description>
+    </item>
+    <item>
+      <title>Весной уже можно будет плавать на сапах? «Белорусские Мальдивы» скоро заживут бурной жизнью</title>
+      <link>https://realt.onliner.by/go/1147907</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/14/belorusskie-maldivy-4</guid>
+      <pubDate>Mon, 14 Dec 2026 12:30:59 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/14/belorusskie-maldivy-4"><img alt="" src="https://content.onliner.by/news/thumbnail/3aa681ae11327801b06323193b2d89b4.jpg" /></a></p><p>В ноябре этого года случилось настоящее чудо: «белорусские Мальдивы», они же меловые карьеры под Волковысском, перестали быть «вне закона». Территорию, которая привлекает путешественников, признали «геологическим памятником природы местного значения». А уже этот статус открыл двери в мир большого туризма. Что сейчас происходит с «линзами» и когда уже можно будет занырнуть в лазурные воды, рассказывает издание <a href="https://grodnonews.by/news/zhizn/melovye_karery_volkovysk_kurort.html" target="_blank">«Гродзенская праўда»</a>.<strong> </strong>
+</p><p><a href="https://realt.onliner.by/2026/12/14/belorusskie-maldivy-4">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>За три недели — больше 1000 пострадавших. Медики рассказали о гололедных травмах</title>
+      <link>https://people.onliner.by/go/1351374</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/14/za-tri-nedeli-bolshe-1000-postradavshix-mediki-rasskazali-o-gololednyx-travmax</guid>
+      <pubDate>Mon, 14 Dec 2026 12:28:05 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/14/za-tri-nedeli-bolshe-1000-postradavshix-mediki-rasskazali-o-gololednyx-travmax"><img alt="" src="https://content.onliner.by/news/thumbnail/a0f1186040e3b4c85978913c4b977061.jpg" /></a></p><p>За последние три недели в Минске больше 1000 человек пострадали из-за гололеда. Сообщается, что из них 73 были госпитализированы. В том числе трое детей.
+</p><p><a href="https://people.onliner.by/2026/12/14/za-tri-nedeli-bolshe-1000-postradavshix-mediki-rasskazali-o-gololednyx-travmax">Читать далее…</a></p>]]></description>
       <category>Люди</category>
+    </item>
+    <item>
+      <title>Белоруска хотела сохранить номер мобильного, но лишилась 29 000 рублей</title>
+      <link>https://tech.onliner.by/go/805575</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/14/moshenniki-vyudili-u-beloruski-29-000-rublej</guid>
+      <pubDate>Mon, 14 Dec 2026 12:24:28 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/14/moshenniki-vyudili-u-beloruski-29-000-rublej"><img alt="" src="https://content.onliner.by/news/thumbnail/b97d730f64681e9cb3a66a2fd75f717d.jpg" /></a></p><p><p dir="ltr">76-летняя пенсионерка из Волковысского района стала очередной жертвой мошенников. Женщине позвонила в Viber девушка, представившаяся сотрудницей оператора связи, и предупредила о необходимости продления договора на использование мобильного номера, <a href="https://sk.gov.by/ru/news-usk-grodno-ru/view/prodlenie-dogovora-svjazi-obernulos-dlja-zhitelnitsy-volkovysskogo-rajona-poterej-29-tysjach-rublej-16629" target="_blank">рассказывает</a> СК Беларуси. Это оказался лишь первый этап мошеннической схемы, в результате которой белоруска потеряла крупную сумму денег.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/14/moshenniki-vyudili-u-beloruski-29-000-rublej">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>«Ведьмака 4» добавили в списки желаемого более миллиона человек за сутки</title>
+      <link>https://4pda.to/2026/12/14/464415/vedmaka_4_dobavili_v_spiski_zhelaemogo_bolee_milliona_chelovek_za_sutki/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464415/vedmaka_4_dobavili_v_spiski_zhelaemogo_bolee_milliona_chelovek_za_sutki/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:20:00 +0000</pubDate>
+      <description><![CDATA[До выхода нового «Ведьмака» ещё далеко, но CD Projekt RED празднует первые успехи: едва студия завела страницы RPG в цифровых магазинах, как число добавлений игры в списки желаемого перевалило за миллион.
+Возможность [...]]]></description>
+    </item>
+    <item>
+      <title>Елочные базары заработают уже на следующей неделе. Где искать?</title>
+      <link>https://money.onliner.by/go/360055</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/14/elochnye-bazary-zarabotayut-uzhe-na-sleduyushhej-nedele-gde-iskat</guid>
+      <pubDate>Mon, 14 Dec 2026 11:57:08 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/14/elochnye-bazary-zarabotayut-uzhe-na-sleduyushhej-nedele-gde-iskat"><img alt="" src="https://content.onliner.by/news/thumbnail/43c2892f57018137879f5da8cf8a1d3d.jpg" /></a></p><p>В Минске с 22 по 31 декабря будут работать 53 елочных базара. Еще несколько площадок откроют возле крупных торговых центров — там продавать новогодние деревья начнут раньше.
+</p><p><a href="https://money.onliner.by/2026/12/14/elochnye-bazary-zarabotayut-uzhe-na-sleduyushhej-nedele-gde-iskat">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Появились подробности о дизайне и характеристиках первого гаджета OpenAI</title>
+      <link>https://4pda.to/2026/12/14/464409/poyavilis_podrobnosti_o_dizajne_i_kharakteristikakh_pervogo_gadzheta_openai/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464409/poyavilis_podrobnosti_o_dizajne_i_kharakteristikakh_pervogo_gadzheta_openai/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:55:00 +0000</pubDate>
+      <description><![CDATA[В сети появились новые подробности о первом полноценном устройстве OpenAI. По слухам, компания планирует выпустить компактный гаджет для взаимодействия с искусственным интеллектом, а его разработка ведётся [...]]]></description>
+    </item>
+    <item>
+      <title>ДТП на трассе: водитель микроавтобуса выехал на встречную полосу и столкнулся с грузовиком</title>
+      <link>https://auto.onliner.by/go/1279602</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/14/stolknulsya-s-gruzovikom</guid>
+      <pubDate>Mon, 14 Dec 2026 11:51:35 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/14/stolknulsya-s-gruzovikom"><img alt="" src="https://content.onliner.by/news/thumbnail/4a7504204fcbd0b9f6b9548503bafe63.jpg" /></a></p><p>Сегодня около 11:40 52-летний водитель Opel ехал по трассе Н145 (Жабинка — Новосады). Там водитель выехал на встречную полосу и столкнулся с грузовым DAF, за рулем которого был 42-летний водитель.</p><p><a href="https://auto.onliner.by/2026/12/14/stolknulsya-s-gruzovikom">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Новые смарт-часы Honor Life Watch H3 получили встроенный тонометр</title>
+      <link>https://4pda.to/2026/12/14/464405/novye_smart_chasy_honor_life_watch_h3_poluchili_vstroennyj_tonometr/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464405/novye_smart_chasy_honor_life_watch_h3_poluchili_vstroennyj_tonometr/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:40:00 +0000</pubDate>
+      <description><![CDATA[Honor представила новую модель умных часов Life Watch H3, способных измерять артериальное давление. Делают они это с помощью полноценного надувного манжета — как у настоящего тонометра.
+В ремешок [...]]]></description>
+    </item>
+    <item>
+      <title>Portable Markdown is Like PDF But in Editable Markdown. Exactly What We Needed!</title>
+      <link>https://feed.itsfoss.com/link/24361/17569765/portable-markdown-document-format</link>
+      <guid isPermaLink="false">6b1f98394969c1000183d4dd</guid>
+      <pubDate>Mon, 14 Dec 2026 11:32:20 +0000</pubDate>
+      <description><![CDATA[portable markdown format being showcased with a desktop monitor and a laptop]]></description>
+      <category>News</category>
+    </item>
+    <item>
+      <title>Drama Alert! Ubuntu Studio &amp; Edubuntu Lead Quits Over Code of Conduct, Takes Site Offline</title>
+      <link>https://feed.itsfoss.com/link/24361/17569766/ubuntu-studio-edubuntu-project-lead-leaves</link>
+      <guid isPermaLink="false">6b1f78bd1c1ce30001417fa5</guid>
+      <pubDate>Mon, 14 Dec 2026 11:29:54 +0000</pubDate>
+      <description><![CDATA[two cloth banners are shown depicting the ubuntu studio and edubuntu logos, with an empty office chair in the middle]]></description>
+      <category>News</category>
+    </item>
+    <item>
+      <title>В Китае — мощное землетрясение: десятки погибших и сотни раненых</title>
+      <link>https://tech.onliner.by/go/805552</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/14/v-kitae-moshhnoe-zemletryasenie</guid>
+      <pubDate>Mon, 14 Dec 2026 11:25:49 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/14/v-kitae-moshhnoe-zemletryasenie"><img alt="" src="https://content.onliner.by/news/thumbnail/29a7131d4589b71e809ba9025646ca7d.jpg" /></a></p><p><p dir="ltr">На северо-западе Китая произошло землетрясение магнитудой 5,8, в результате которого погиб по меньшей мере 61 человек, более 100 получили ранения, а тысячи домов были частично или полностью разрушены, <a href="https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/" target="_blank">передает</a> Reuters. По данным Китайского центра сейсмологических сетей, землетрясение произошло рано утром по местному времени в сельской холмистой местности провинции Ганьсу.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/14/v-kitae-moshhnoe-zemletryasenie">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Авторы EVE Online признались, что их взломали. Хакер получил личные данные множества игроков</title>
+      <link>https://4pda.to/2026/12/14/464406/avtory_eve_online_priznalis_chto_ikh_vzlomali_khaker_poluchil_lichnye_dannye_mnozhestva_igrokov/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464406/avtory_eve_online_priznalis_chto_ikh_vzlomali_khaker_poluchil_lichnye_dannye_mnozhestva_igrokov/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:25:00 +0000</pubDate>
+      <description><![CDATA[Хакеры регулярно воруют большие объёмы личных данных у различных компаний — и на сей раз под удар попали разработчики EVE Online.
+Студия Fenris Creations заявила о том, что 5 декабря неизвестное третье [...]]]></description>
+    </item>
+    <item>
+      <title>В Минске строят классные таунхаусы с навесами для авто</title>
+      <link>https://realt.onliner.by/go/1147863</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/14/klassnye-taunxausy</guid>
+      <pubDate>Mon, 14 Dec 2026 11:15:34 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/14/klassnye-taunxausy"><img alt="" src="https://content.onliner.by/news/thumbnail/c667f3e1a5e4ca022a6d7ff60dfdf12e.jpg" /></a></p><p>Минск строительный полон сюрпризов. В один день мы узнаем, что прямо возле метро «Слуцкий гостинец» <a href="https://realt.onliner.by/2026/12/11/modnyy-kvartal-u-metro/" target="_blank">появится</a> стильный ЖК, а в другой — что планы по развитию некоторых территорий могут на ходу <a href="https://realt.onliner.by/2026/12/07/v-severnom-arendnye-kvadraty/" target="_blank">меняться</a>.</p><p><a href="https://realt.onliner.by/2026/12/14/klassnye-taunxausy">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Hisense представила смартфон T6 Pro за $80: два экрана и камера на 64 Мп</title>
+      <link>https://4pda.to/2026/12/14/464393/hisense_predstavila_smartfon_t6_pro_za_80_dva_ekrana_i_kamera_na_64_mp/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464393/hisense_predstavila_smartfon_t6_pro_za_80_dva_ekrana_i_kamera_na_64_mp/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:15:00 +0000</pubDate>
+      <description><![CDATA[Hisense выпустила недорогой смартфон T6 Pro. Его главная особенность —
+дополнительный дисплей на задней панели, расположенный рядом с основным блоком
+датчиков.
+[gallery=1]
+Диагональ заднего экрана
+составляет [...]]]></description>
+    </item>
+    <item>
+      <title>HMD вернулась в 2012-й с наушниками в духе Apple EarPods под 3,5-мм разъём</title>
+      <link>https://4pda.to/2026/12/14/464390/hmd_vernulas_v_2012_j_s_naushnikami_v_dukhe_apple_earpods_pod_3_5_mm_razyom/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464390/hmd_vernulas_v_2012_j_s_naushnikami_v_dukhe_apple_earpods_pod_3_5_mm_razyom/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:30:00 +0000</pubDate>
+      <description><![CDATA[Пока производители смартфонов всё чаще отказываются от 3,5-мм разъёма, HMD продолжает выпускать аксессуары для него. Компания расширила ассортимент проводными наушниками HMD 108, которые внешне напоминают [...]]]></description>
+    </item>
+    <item>
+      <title>Работник пожаловался на отказ продлевать контракт и получил 20 тысяч рублей</title>
+      <link>https://money.onliner.by/go/360022</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/14/rabotnik-pozhalovalsya-na-otkaz-prodlevat-kontrakt-i-poluchil-20-tysyach-rublej</guid>
+      <pubDate>Mon, 14 Dec 2026 10:25:19 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/14/rabotnik-pozhalovalsya-na-otkaz-prodlevat-kontrakt-i-poluchil-20-tysyach-rublej"><img alt="" src="https://content.onliner.by/news/thumbnail/4fe187a941036cb09cec4f31a23b6ea4.jpg" /></a></p><p>В Витебской области работнику строительной организации не стали продлевать годовой контракт, хотя у него не было дисциплинарных взысканий. Мужчина обратился за помощью в профсоюз и в итоге добился компенсации.
+</p><p><a href="https://money.onliner.by/2026/12/14/rabotnik-pozhalovalsya-na-otkaz-prodlevat-kontrakt-i-poluchil-20-tysyach-rublej">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Path of Exile 2 вышла из раннего доступа и стала бесплатной. Игра побила рекорд онлайна</title>
+      <link>https://4pda.to/2026/12/14/464404/path_of_exile_2_vyshla_iz_rannego_dostupa_i_stala_besplatnoj_igra_pobila_rekord_onlajna/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464404/path_of_exile_2_vyshla_iz_rannego_dostupa_i_stala_besplatnoj_igra_pobila_rekord_onlajna/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:15:00 +0000</pubDate>
+      <description><![CDATA[На минувших выходных состоялся полноценный релиз Path of Exile 2 — хардкорный диаблоид вышел из стадии раннего доступа и перешёл на условно-бесплатные рельсы. После этого тайтл обновил свой рекорд онлайна.
+[youtube=NpK-q2hoazc:640:360:::0]
+Вчера [...]]]></description>
+    </item>
+    <item>
+      <title>Colorful представила лёгкий и тонкий ноутбук Yuan Air 14 Pro 2026 на чипе Intel Lunar Lake</title>
+      <link>https://4pda.to/2026/12/14/464391/colorful_predstavila_lyogkij_i_tonkij_noutbuk_yuan_air_14_pro_2026_na_chipe_intel_lunar_lake/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464391/colorful_predstavila_lyogkij_i_tonkij_noutbuk_yuan_air_14_pro_2026_na_chipe_intel_lunar_lake/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+      <description><![CDATA[Компания Colorful открыла
+предзаказы на ноутбук Yuan Air 14 Pro 2026. Новинка получила
+14-дюймовый экран с разрешением 2,8K, процессор Intel Lunar Lake и тонкий корпус из
+магниевого сплава весом всего [...]]]></description>
+    </item>
+    <item>
+      <title>ZTE «прокачала» ультратонкий мобильный 5G-роутер F50 Pro с поддержкой Wi-Fi 6</title>
+      <link>https://4pda.to/2026/12/14/464388/zte_prokachala_ultratonkij_mobilnyj_5g_router_f50_pro_s_podderzhkoj_wi_fi_6/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464388/zte_prokachala_ultratonkij_mobilnyj_5g_router_f50_pro_s_podderzhkoj_wi_fi_6/</guid>
+      <pubDate>Mon, 14 Dec 2026 09:30:00 +0000</pubDate>
+      <description><![CDATA[ZTE выпустила новую версию мобильного 5G-роутера F50 Pro. Компания увеличила дальность действия Wi-Fi и добавила несколько функций для защиты сети и более стабильного соединения в поездках, при этом устройство [...]]]></description>
+    </item>
+    <item>
+      <title>Хакер voices38 взломал Metaphor: ReFantazio — лучшую ролевую игру 2024 года</title>
+      <link>https://4pda.to/2026/12/14/464403/khaker_voices38_vzlomal_metaphor_refantazio_luchshuyu_rolevuyu_igru_2024_goda/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464403/khaker_voices38_vzlomal_metaphor_refantazio_luchshuyu_rolevuyu_igru_2024_goda/</guid>
+      <pubDate>Mon, 14 Dec 2026 09:21:05 +0000</pubDate>
+      <description><![CDATA[Хакер voices38 продолжает снимать щиты Denuvo с различных игр — на этот раз он взломал лучшую RPG 2024 года по версии The Game Awards.
+[youtube=yQPk4cVrU_w:640:360:::0]
+Речь идёт о Metaphor: ReFantazio [...]]]></description>
+    </item>
+    <item>
+      <title>Инсайд: Samsung исправит главный недостаток экрана Privacy Display</title>
+      <link>https://4pda.to/2026/12/14/464382/insajd_samsung_ispravit_glavnyj_nedostatok_ekrana_privacy_display/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464382/insajd_samsung_ispravit_glavnyj_nedostatok_ekrana_privacy_display/</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+      <description><![CDATA[Samsung готовит обновлённую
+версию технологии Privacy Display для грядущего
+флагмана Galaxy S27 Ultra. Она
+должна устранить недостатки первого поколения и сделать изображение более
+комфортным для просмотра [...]]]></description>
+    </item>
+    <item>
+      <title>Thermal Grizzly нашла практичный способ защитить видеокарты от оплавления</title>
+      <link>https://4pda.to/2026/12/14/464387/thermal_grizzly_nashla_praktichnyj_sposob_zaschitit_videokarty_ot_oplavleniya/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464387/thermal_grizzly_nashla_praktichnyj_sposob_zaschitit_videokarty_ot_oplavleniya/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 +0000</pubDate>
+      <description><![CDATA[Thermal Grizzly выпустила WireBalance — коннектор 12V-2x6&nbsp;для разъёмов питания видеокарт с защитой от перегрева. Он помогает равномерно распределять ток между контактами и автоматически отключает [...]]]></description>
+    </item>
+    <item>
+      <title>Смартфоны Samsung получили поддержку 5G в России</title>
+      <link>https://4pda.to/2026/12/14/464399/smartfony_samsung_poluchili_podderzhku_5g_v_rossii/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464399/smartfony_samsung_poluchili_podderzhku_5g_v_rossii/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:15:00 +0000</pubDate>
+      <description><![CDATA[Владельцы смартфонов Samsung в России постепенно начали получать доступ к мобильным сетям&nbsp;пятого поколения. Четвёрка крупнейших мобильных операторов страны договорилась с южнокорейским производителем [...]]]></description>
+    </item>
+    <item>
+      <title>Фитнес-трекер Nubia Watch Live 4 с дизайном смарт-часов оценили в $45</title>
+      <link>https://4pda.to/2026/12/14/464386/fitnes_treker_nubia_watch_live_4_s_dizajnom_smart_chasov_otsenili_v_45/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464386/fitnes_treker_nubia_watch_live_4_s_dizajnom_smart_chasov_otsenili_v_45/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <description><![CDATA[Бренд Nubia представил Watch Live 4 — устройство, которое выглядит как умные часы, но технически относится к фитнес-трекерам. Новинка получила нетипично крупный для своей категории экран, поддержку звонков [...]]]></description>
+    </item>
+    <item>
+      <title>realme показала смартфон 17 Ultra с флагманским дизайном и акцентом на мобильный гейминг</title>
+      <link>https://4pda.to/2026/12/14/464385/realme_pokazala_smartfon_17_ultra_s_flagmanskim_dizajnom_i_aktsentom_na_mobilnyj_gejming/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/14/464385/realme_pokazala_smartfon_17_ultra_s_flagmanskim_dizajnom_i_aktsentom_na_mobilnyj_gejming/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:30:00 +0000</pubDate>
+      <description><![CDATA[Компания realme раскрыла внешний вид смартфона 17 Ultra — первой модели с приставкой Ultra в
+номерной линейке бренда. Новинка объединит флагманскую внешность с
+элементами игровых устройств, включая интерактивную [...]]]></description>
     </item>
     <item>
       <title>French Organizations Are Chipping in to Build a Jira and Confluence Alternative</title>
@@ -364,72 +492,6 @@ sudo pacman -S gnome-tweaks</code></pre><p>Once installed, open Tweaks and go to
       <pubDate>Sat, 12 Dec 2026 12:14:00 +0000</pubDate>
       <description><![CDATA[open source watches banner]]></description>
       <category>List 📋</category>
-    </item>
-    <item>
-      <title>На 15 минут короче: как новый путепровод изменит поездки по Минску (видео)</title>
-      <link>https://auto.onliner.by/go/1279430</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/12/otkryli-puteprovod</guid>
-      <pubDate>Sat, 12 Dec 2026 12:09:35 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/12/otkryli-puteprovod"><img alt="" src="https://content.onliner.by/news/thumbnail/3e2eaf53259a2b9f301083dec41efb2d.jpg" /></a></p><p>Сегодня в Минске открыли новый путепровод, который соединяет улицы Колесникова и Тимирязева. Его строительство началось в марте этого года и заняло около 10 месяцев. Ожидается, что новая дорога поможет перераспределить транспортные потоки, разгрузить МКАД и улучшить сообщение между Фрунзенским и Центральным районами.</p><p><a href="https://auto.onliner.by/2026/12/12/otkryli-puteprovod">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Белоруска уверяет, что с ее счета по ошибке списали 52 тысячи рублей. Что ответили в банке (обновлено)</title>
-      <link>https://money.onliner.by/go/358859</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/12/zhenshhina-utverzhdaet</guid>
-      <pubDate>Sat, 12 Dec 2026 11:28:00 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/12/zhenshhina-utverzhdaet"><img alt="" src="https://content.onliner.by/news/thumbnail/81cac2394ad002c12f4df202794c30f4.jpg" /></a></p><p>Не самую приятную историю в преддверии новогодних праздников <a href="https://www.threads.com/@s_vasek.by/post/DgkAaUviNyp?xmt=AQG0hJxzrgFjmyVEn-3GAyjSkHEAFxrULsQedcDf0QgcBg">рассказала</a> клиентка «Приорбанка» в Threads. По словам женщины, с ее счета списали деньги в счет погашения чужого долга, причем сумма задолженности превышает 52 тысячи рублей. За два дня публикация белоруски собрала 88 тысяч просмотров. На ситуацию отреагировал и сам банк.</p><p><a href="https://money.onliner.by/2026/12/12/zhenshhina-utverzhdaet">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Mercedes и Renault столкнулись под Могилевом. Троих человек доставили в больницу</title>
-      <link>https://auto.onliner.by/go/1279449</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/12/mercedes-i-renault-stolknulis-pod-mogilevom-troix-chelovek-dostavili-v-bolnicu</guid>
-      <pubDate>Sat, 12 Dec 2026 10:48:30 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/12/mercedes-i-renault-stolknulis-pod-mogilevom-troix-chelovek-dostavili-v-bolnicu"><img alt="" src="https://content.onliner.by/news/thumbnail/5a0f3c68d74c382ddb6fb45cdddbc745.jpg" /></a></p><p>Сегодня в Могилевском районе вблизи развязки трасс Р96 и М8 произошла авария. Столкнулись Mercedes и Renault, которые двигались во встречных направлениях, сообщает ГАИ.</p><p><a href="https://auto.onliner.by/2026/12/12/mercedes-i-renault-stolknulis-pod-mogilevom-troix-chelovek-dostavili-v-bolnicu">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>В Беларуси утвердили бюджет на 2027 год. На что выделят больше денег?</title>
-      <link>https://money.onliner.by/go/359874</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/12/v-belarusi-utverdili-byudzhet</guid>
-      <pubDate>Sat, 12 Dec 2026 09:04:10 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/12/v-belarusi-utverdili-byudzhet"><img alt="" src="https://content.onliner.by/news/thumbnail/061005ba77664792dca13bb946ae36f0.jpg" /></a></p><p>Александр Лукашенко 11 декабря подписал три закона, касающиеся финансов страны в следующем году. Речь идет о республиканском бюджете, бюджете Фонда социальной защиты населения и изменениях в Налоговый кодекс.</p><p><a href="https://money.onliner.by/2026/12/12/v-belarusi-utverdili-byudzhet">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Взрывы осветили небо над поселком. В Сербии эвакуируют жителей после ЧП на заводе (видео, обновлено)</title>
-      <link>https://realt.onliner.by/go/1147709</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/12/vzryvy-osvetili-nebo-nad</guid>
-      <pubDate>Sat, 12 Dec 2026 08:55:45 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/12/vzryvy-osvetili-nebo-nad"><img alt="" src="https://content.onliner.by/news/thumbnail/b7fcb8b29875973a3dff169fdfe717ce.jpg" /></a></p><p>В сербском поселке Барич, расположенном недалеко от Белграда, утром 12 декабря произошла серия взрывов на оборонном предприятии «Прва Искра». Пострадали не только здания завода, но и жилые дома в его окрестностях. Власти начали эвакуацию местных жителей.</p><p><a href="https://realt.onliner.by/2026/12/12/vzryvy-osvetili-nebo-nad">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>МАЗ съехал в кювет, а в его полуприцеп врезалась Audi</title>
-      <link>https://auto.onliner.by/go/1279439</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/12/maz-sexal-v-kyuvet-a-v-ego-polupricep-vrezalas-audi</guid>
-      <pubDate>Sat, 12 Dec 2026 08:38:08 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/12/maz-sexal-v-kyuvet-a-v-ego-polupricep-vrezalas-audi"><img alt="" src="https://content.onliner.by/news/thumbnail/512571a216a63efb6a4b241d83a05ae7.jpg" /></a></p><p>Вчера вечером на трассе М8 вблизи деревни Шилов Угол в Могилевском районе столкнулись грузовик и легковушка, сообщает ГАИ.</p><p><a href="https://auto.onliner.by/2026/12/12/maz-sexal-v-kyuvet-a-v-ego-polupricep-vrezalas-audi">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Умерла старейшая жительница планеты. Ей было 117 лет</title>
-      <link>https://people.onliner.by/go/1351166</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/12/umerla-starejshaya-zhitelnica</guid>
-      <pubDate>Sat, 12 Dec 2026 06:52:30 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/12/umerla-starejshaya-zhitelnica"><img alt="" src="https://content.onliner.by/news/thumbnail/ce362ff5e92d7d706a438e43cfdb601c.png" /></a></p><p>Две мировые войны, пандемия испанского гриппа и коронавирус, которым она переболела в 110 лет. Все это пережила британка Этель Катерхэм, до недавнего времени считавшаяся самым пожилым человеком на планете. Женщина умерла в возрасте 117 лет и 111 дней, <a href="https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752">сообщает</a> Sky News.</p><p><a href="https://people.onliner.by/2026/12/12/umerla-starejshaya-zhitelnica">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>SuperPoD OS: openEuler's Attempt to Treat a Rack of Servers as a Single Computer</title>
-      <link>https://feed.itsfoss.com/link/24361/17567858/superpod-os-openeuler</link>
-      <guid isPermaLink="false">6b18eb7771c73800014b0632</guid>
-      <pubDate>Fri, 11 Dec 2026 10:14:24 +0000</pubDate>
-      <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/SuperPoD-OS.webp" /></figure>
-<p>The short version: openEuler is changing the kernel and the software around it so that many tightly linked servers can share memory and behave like one big machine. </p><p>It targets companies running large AI agent and inference workloads on specialized datacenter-level hardware. If you run Linux on a laptop or in a homelab, well, this SuperPoD OS is not for you. Still, it's worth knowing where things are going in the industry.</p><p>Last week, I wrote about <a href="https://itsfoss.com/news/openeuler-as-agentic-os/">openEuler calling itself an "agentic OS"</a>. Some of you told me that piece leaned too hard on jargon and never explained what any of it actually does. That's fair. So this time I'm taking one part of the plan, the SuperPoD OS, and breaking it down properly.</p><p>The core idea here is simple. An operating system has always assumed one machine, one kernel, one pool of RAM. openEuler wants the OS to stretch across dozens of machines (servers), so a program on one machine can read and write memory sitting on another.</p><figure class="kg-card kg-image-card"><img alt="SuperPoD OS: Three layer architecture" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/openEuler_SuperPoD_Affinity_EN_html_9be5b47a.png" width="1600" /></figure><h2 id="what-is-a-superpod-anyway">What is a SuperPoD, anyway?</h2><figure class="kg-card kg-image-card"><img alt="SuperPodOS" class="kg-image" height="480" src="https://itsfoss.com/content/images/2026/12/superpod-os-scematic.png" width="1200" /></figure><p>SuperPoD is a term popularized by Huawei for a large cluster of AI accelerator servers wired together with a very fast interconnect. An interconnect here means a direct hardware link between machines, a lot more faster than regular networking. This specialized version is called UnifiedBus. </p><p>Why go to this trouble? Because AI agents. An agent works on long tasks, keeps a lot of data around, and constantly passes small bits of information between parallel workers. When that data lives on another machine, every round trip costs time, and that negatively impacts the performance.</p><p>openEuler is addressing this with SuperPoD OS. openEuler is a popular enterprise Linux in China. Consider them equivalent to Red Hat Enterprise Linux. They are leading the innovation on the operating system side, specially on the AI front. SuperPoD is part of that effort.</p><figure class="kg-card kg-embed-card"></figure><h2 id="sending-messages-vs-reaching-into-shared-memory">Sending messages vs reaching into shared memory</h2><p>Here's the actual problem openEuler is trying to solve. Today, when one server needs data from another, it uses what's called message semantics. Think of asking a colleague in another building for a document. You write a request, it gets packaged, shipped, unpacked, copied into their system, and then they confirm receipt.</p><p><a href="https://www.openeuler.org/en/blog/20261015-Agentic%20Scaling%20with%20openEuler/20261015-Agentic%20Scaling%20with%20openEuler.html">openEuler's own description</a> counts at least eight steps for this, with data converted between formats along the way. That's true even over fast links like RDMA (a technology that lets one machine write into another's memory with less CPU involvement).</p><p>Memory semantics is the alternative here. Now imagine your colleague's filing cabinet is in your room. You just open the drawer. That analogy is hypothetical, of course. </p><p>In technical terms, all the memory across the cluster gets one shared set of addresses (a unified address space), and a program reads or writes remote memory with the same kind of instruction it uses for local memory. openEuler says that this way eight steps are reduced to three: find the address, read or write, compute.</p><p>The biggest gains come for small messages. Think in this manner. With postal mail, the fixed cost of an envelope and stamp matters most when you're sending a single sticky note. Agent workloads are full of "sticky notes" like cache lookups, routing decisions, workers checking in with each other. </p><p>openEuler says calls between machines over memory semantics drop to hundreds of nanoseconds. </p><figure class="kg-card kg-image-card"><img alt="Message semantics" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/openEuler_SuperPoD_Affinity_EN_html_d44eb074.png" width="1600" /></figure><p>This is also why openEuler argues fast hardware alone isn't enough. If the OS still treats each server as a separate box talking over a network, it will keep on using most of the old overhead anyway, even on the faster hardware.</p><h2 id="so-is-this-an-os-change-or-just-bundled-tooling">So is this an OS change, or just bundled tooling?</h2><p>This came up in the comments last time and the honest answer is both.</p><p>Some of it really is operating system work. Making memory across machines addressable as one space is kernel territory and o is fault handling. openEuler says a memory error on one machine no longer causes a kernel panic (a full system crash) on other machines sharing that memory. </p><p>There's scheduler work too, built on <a href="https://docs.kernel.org/scheduler/sched-eevdf.html">EEVDF</a>, the default Linux CPU scheduler since kernel 6.6, tuned so tasks receiving remote data get CPU time quickly.</p><p>Other parts are software that ships with the distro rather than changes to the OS itself. The shared KV cache pool, the fast sandbox startup, and the UMDK communication library are services and libraries running on top. </p><p>Keep in mind that this idea isn't new. Projects like <a href="https://mosix.cs.huji.ac.il/">MOSIX</a> and <a href="https://openssi.net/">OpenSSI</a> tried to make clusters look like one machine decades ago, and mainline Linux has been adding CXL memory pooling support for a few years. </p><p>What's different now is hardware fast enough to make it practical and openEuler packaging it as a distro feature instead of a research project.</p><h2 id="two-examples-that-make-it-concrete">Two examples that make it concrete</h2><p><strong>KV cache.</strong> When an AI model works through a long conversation or document, it keeps a working memory of everything it has already processed. That's the KV cache. Rebuilding it from scratch is expensive, so keeping and reusing it makes responses faster and cheaper to serve.</p><p>For long agent tasks, that cache can outgrow a single server. openEuler's design spreads it across a shared memory pool of up to 300 TB, supports more than 1,000 KV cache instances, and claims rolling upgrades in under 2 minutes without interrupting service. The people who benefit are the ones running inference services. As an end user of some AI product, you'd at most notice snappier replies.</p><p><strong>Sandboxes.</strong> AI agents often write and run their own code. You don't want that code touching the host, so it runs in a sandbox, a throwaway isolated environment similar to a lightweight container. A platform running thousands of agents creates and destroys these constantly.</p><p>openEuler reported 100,000 sandboxes starting in 10 seconds, with each one created in under 50 ms. Part of the trick here is lazy image loading, which pulls in only the parts of a sandbox image that are actually needed. </p><p>Because sandbox snapshots sit in shared memory, rolling an agent back to a saved state takes seconds across the whole cluster instead of a restore on each machine. You can see the improvements now.</p><h2 id="what-the-numbers-do-and-dont-tell-you">What the numbers do and don't tell you</h2><p>Every figure in this article comes from openEuler's own presentation at <a href="https://www.openeuler.org/en/interaction/summit-list/summit2026/">openEuler Summit 2026</a> in Beijing. None have been independently tested yet.</p><p>Some stats also lack a clear baseline. The community claims 38% lower communication latency, 40% better stability, and 20% higher inference throughput, but doesn't say compared to what, or how "stability" was measured. I'd read these as the direction openEuler is heading.</p><p>There's at least one production user here, JD.com, the Chinese e-commerce company, presented how it runs advertising workloads on an openEuler-based SuperPoD at the summit. So some of these stats do come from real-world usage.</p><h2 id="what-this-means-for-you">What this means for you</h2><p>If you use Linux on a desktop, laptop, or homelab server, this doesn't affect you. The whole point depends on SuperPoD hardware you almost certainly don't have. </p><p>If you work on AI infrastructure, it's definitely worth watching. It's open source and already shipping: openEuler 24.03 LTS SP3 in December 2025 was the first release with SuperPoD OS support, and 24.03 LTS SP5 arrived in November 2026. </p><p>The catch, and there is one, is vendor lock-in (being tied to one supplier's hardware and software), since much of this is built around Huawei's interconnect.</p><p>You can still see the trend, though. The OS is slowly shifting from managing one box to managing a pool of hardware. If ideas like these make it into the mainline kernel, the benefits would eventually trickle down to everyone in one form or another.</p><p>I mean, homelabbers also deploy clusters of Raspberry Pis. There is no limit to human creativity.</p>
-<img height="1" src="https://feed.itsfoss.com/link/24361/17567858.gif" width="1" />]]></description>
-      <category>News</category>
     </item>
   </channel>
 </rss>
