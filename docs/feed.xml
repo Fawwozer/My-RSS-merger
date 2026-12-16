@@ -5,7 +5,7 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Wed, 16 Dec 2026 16:44:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:46:48 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
     <item>
@@ -23,6 +23,42 @@
       <pubDate>Tue, 15 Dec 2026 12:39:56 +0000</pubDate>
       <description><![CDATA[a laptop screen is showing a screenshot of the slack 2026.13 release]]></description>
       <category>News</category>
+    </item>
+    <item>
+      <title>Инсайды #3999: Infinix NOTE 70 Pro, Samsung Galaxy Tab Active6 и HUAWEI nova 17</title>
+      <link>https://4pda.to/2026/12/16/464497/insajdy_3999_infinix_note_70_pro_samsung_galaxy_tab_active6_i_huawei_nova_17/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/16/464497/insajdy_3999_infinix_note_70_pro_samsung_galaxy_tab_active6_i_huawei_nova_17/</guid>
+      <pubDate>Wed, 16 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[В этом выпуске Инсайдов: Infinix NOTE 70 Pro получит ещё не представленный процессор; Samsung Galaxy Tab Active6 сохранит физические кнопки навигации; HUAWEI nova 17 оснастят рекордным для бренда аккумулятором.
+Infinix [...]]]></description>
+    </item>
+    <item>
+      <title>Обзор Apple iPhone 18 Pro Max: искусство продавать знакомое</title>
+      <link>https://4pda.to/2026/12/16/464527/obzor_apple_iphone_18_pro_max_iskusstvo_prodavat_znakomoe/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/16/464527/obzor_apple_iphone_18_pro_max_iskusstvo_prodavat_znakomoe/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:00 +0000</pubDate>
+      <description><![CDATA[До двадцатилетия iPhone остался год, но пропускать сезон продаж Apple не собиралась. Разбираемся, чем хорош iPhone 18 Pro Max, за что просят дополнительные деньги и кому стоит придержать кошелёк до следующей [...]]]></description>
+    </item>
+    <item>
+      <title>Клиент Xbox переписали на Rust — и снизили время загрузки в шесть раз</title>
+      <link>https://4pda.to/2026/12/16/464516/klient_xbox_perepisali_na_rust_i_snizili_vremya_zagruzki_v_shest_raz/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/16/464516/klient_xbox_perepisali_na_rust_i_snizili_vremya_zagruzki_v_shest_raz/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[Microsoft взялась за оптимизацию своего игрового клиента для Windows. Ради повышения быстродействия разработчики даже сменили язык программирования: экспериментальная версия приложения Xbox написана на [...]]]></description>
+    </item>
+    <item>
+      <title>Характеристики Motorola Razr Flex 27 подтверждены надёжным источником</title>
+      <link>https://4pda.to/2026/12/16/464528/kharakteristiki_motorola_razr_flex_27_podtverzhdeny_nadyozhnym_istochnikom/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/16/464528/kharakteristiki_motorola_razr_flex_27_podtverzhdeny_nadyozhnym_istochnikom/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:50:00 +0000</pubDate>
+      <description><![CDATA[Надёжный немецкий инсайдер Роланд Квандт опубликовал большую подборку рендеров и подробные характеристики будущего складного смартфона Motorola Razr Flex 27. Модель будет выделяться новомодным форматом [...]]]></description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra создала клон Dead Space с впечатляющей графикой всего за 45 минут [ВИДЕО]</title>
+      <link>https://4pda.to/2026/12/16/464518/gpt_6_3_astra_sozdala_klon_dead_space_s_vpechatlyayuschej_grafikoj_vsego_za_45_minut_video/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/16/464518/gpt_6_3_astra_sozdala_klon_dead_space_s_vpechatlyayuschej_grafikoj_vsego_za_45_minut_video/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:30:00 +0000</pubDate>
+      <description><![CDATA[Пока игровые студии тратят годы на производство красивых и технологичных игр&nbsp;энтузиаст Коста Андреадис под ником TokenGremlin решил поручить разработку искусственному интеллекту. Пользователю хватило [...]]]></description>
     </item>
     <item>
       <title>«Остался в кабинете один». В соцсетях обсуждают видео со школьником на карнизе 3-го этажа</title>
@@ -90,7 +126,7 @@
       <category>Авто</category>
     </item>
     <item>
-      <title>Закупку полуприцепа на 182 тысячи рублей отменили после проверки прокуратуры</title>
+      <title>В Минской области отменили незаконную госзакупку на 182 тысячи. Нарушения нашли в документации</title>
       <link>https://money.onliner.by/go/360413</link>
       <guid isPermaLink="false">https://money.onliner.by/2026/12/16/zakupku-polupricepa-na-182-tysyachi-rublej-otmenili-posle-proverki-prokuratury</guid>
       <pubDate>Wed, 16 Dec 2026 14:24:52 +0000</pubDate>
@@ -373,15 +409,6 @@
       <category>Технологии</category>
     </item>
     <item>
-      <title>Покупатели нашли пальто Burberry за $2000 в Costco — рядом со штанами за $ 9,99</title>
-      <link>https://money.onliner.by/go/360379</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/16/pokupateli-nashli-palto-burberry-za-2000-dollarov-v-costco-ryadom-so-shtanami-za-999</guid>
-      <pubDate>Wed, 16 Dec 2026 09:38:21 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/16/pokupateli-nashli-palto-burberry-za-2000-dollarov-v-costco-ryadom-so-shtanami-za-999"><img alt="" src="https://content.onliner.by/news/thumbnail/b12eb296e04ca1a3cacedd24611d603a.jpg" /></a></p><p>В калифорнийском Costco покупательница случайно наткнулась на тренч-пальто Burberry за 1999,99 доллара — оно висело на одном стенде с флисовыми штанами, которые продавались по $9,99. Фото находки ушло в Reddit и собрало массу реакций: от удивления до шуток.
-</p><p><a href="https://money.onliner.by/2026/12/16/pokupateli-nashli-palto-burberry-za-2000-dollarov-v-costco-ryadom-so-shtanami-za-999">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
       <title>Комфорт в подарок: пять роботов-помощников на все случаи жизни</title>
       <link>https://4pda.to/2026/12/16/463826/komfort_v_podarok_pyat_robotov_pomoschnikov_na_vse_sluchai_zhizni/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/16/463826/komfort_v_podarok_pyat_robotov_pomoschnikov_na_vse_sluchai_zhizni/</guid>
@@ -417,41 +444,6 @@
       <guid isPermaLink="false">https://4pda.to/2026/12/16/464489/dizajn_smartfona_hmd_solo_2_s_led_indikatorom_raskryt_do_prezentatsii/</guid>
       <pubDate>Wed, 16 Dec 2026 07:50:00 +0000</pubDate>
       <description><![CDATA[HMD готовит к выпуску новый смартфон Solo 2, одной из особенностей которого станет уже подзабытый другими брендами&nbsp;светодиодный индикатор уведомлений. На слитых в сеть изображениях можно заочно оценить [...]]]></description>
-    </item>
-    <item>
-      <title>OWC представила кардридер Atlas Dual с USB 4 и скоростью до 1980 МБ/с</title>
-      <link>https://4pda.to/2026/12/16/464490/owc_predstavila_kardrider_atlas_dual_s_usb_4_i_skorostyu_do_1980_mb_s/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/16/464490/owc_predstavila_kardrider_atlas_dual_s_usb_4_i_skorostyu_do_1980_mb_s/</guid>
-      <pubDate>Wed, 16 Dec 2026 07:40:00 +0000</pubDate>
-      <description><![CDATA[Компания OWC выпустила Atlas
-Dual — компактный кардридер для одновременной работы с двумя типами карт
-памяти. Устройство ориентировано на профессиональных фотографов и
-других специалистов, которым приходится [...]]]></description>
-    </item>
-    <item>
-      <title>Suno обновила модели для генерации музыки: вокал стал чётче, а управление — точнее</title>
-      <link>https://4pda.to/2026/12/16/464488/suno_obnovila_modeli_dlya_generatsii_muzyki_vokal_stal_chyotche_a_upravlenie_tochnee/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/16/464488/suno_obnovila_modeli_dlya_generatsii_muzyki_vokal_stal_chyotche_a_upravlenie_tochnee/</guid>
-      <pubDate>Wed, 16 Dec 2026 07:30:00 +0000</pubDate>
-      <description><![CDATA[Компания Suno выпустила
-обновления моделей генерации музыки v6.1 и v6.1-wild. Разработчики
-сосредоточились на качестве звучания и более точном выполнении пользовательских
-запросов. Изменения основаны в [...]]]></description>
-    </item>
-    <item>
-      <title>Инсайд: «новые» GeForce RTX 3070 Ti получат очень старые видеочипы</title>
-      <link>https://4pda.to/2026/12/16/464487/insajd_novye_geforce_rtx_3070_ti_poluchat_ochen_starye_videochipy/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/16/464487/insajd_novye_geforce_rtx_3070_ti_poluchat_ochen_starye_videochipy/</guid>
-      <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-      <description><![CDATA[На рынок возвращаются видеокарты GeForce
-RTX 3070 Ti — но, похоже, что часть новых экземпляров может оказаться не такой «свежей», как ожидалось. Если верить недавнему слуху, некоторые производители решили [...]]]></description>
-    </item>
-    <item>
-      <title>Honor анонсировала «планшетофон» Pad X10 Note с 7,5-дюймовым экраном</title>
-      <link>https://4pda.to/2026/12/16/464484/honor_anonsirovala_planshetofon_pad_x10_note_s_7_5_dyujmovym_ekranom/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/16/464484/honor_anonsirovala_planshetofon_pad_x10_note_s_7_5_dyujmovym_ekranom/</guid>
-      <pubDate>Wed, 16 Dec 2026 06:30:00 +0000</pubDate>
-      <description><![CDATA[Компания Honor открыла предзаказы на Pad X10 Note — планшет, который по форме корпуса и дизайну в большей степени напоминает смартфон. Производитель уже раскрыл часть характеристик устройства, а инсайдеры [...]]]></description>
     </item>
     <item>
       <title>Oracle's VirtualBox Has Gone Quiet: 4 Commits in November and a 22-Year Developer Gone</title>
