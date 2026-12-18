@@ -5,22 +5,333 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Fri, 18 Dec 2026 04:07:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:02:45 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
+    <item>
+      <title>Velocitty is the Best New App in Linux Mint 27</title>
+      <link>https://feed.itsfoss.com/link/24361/17572143/velocitty-terminal</link>
+      <guid isPermaLink="false">6b0d2afd82845000011d7575</guid>
+      <pubDate>Fri, 18 Dec 2026 06:02:00 +0000</pubDate>
+      <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/linux-mint-new-terminal-1-.png" /></figure>
+<p>For years, Linux Mint has shipped GNOME Terminal as its default. <a href="https://itsfoss.com/news/linux-mint-27-features/" rel="noreferrer">Linux Mint 27</a> changes that with Velocitty, a terminal the Mint team built in-house after dropping an earlier attempt to fork GNOME's Ptyxis.</p><p>I've been using it for the past couple of days and thought of sharing my experience with you.</p><p>The best features are not the Ghostty-style looks. They're small practical touches: tabs that turn red when you have admin rights, tabs you can save and reopen like bookmarks, and copying a command with its output in one click.</p><p>You can <a href="https://www.youtube.com/watch?v=tPs70U3w8Qg">watch it in the video format on YouTube</a>, or read along to see its features.</p><figure class="kg-card kg-embed-card"></figure><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.youtube.com/@itsfoss">Subscribe to It's FOSS YouTube Channel</a></div><h2 id="root-and-ssh-tabs">Root and SSH Tabs</h2><p>If you are working on tabs and start using sudo with a command, the tab color will be changed to red. This is a quick indication that the current terminal has root privileges, and you should pay more attention in this tab.</p><p>Also, when a tab is connected via SSH, the terminal tab title takes a blue color. And it disappears when the connection is terminated. So this helps you identify that the command is being run on a remote server.</p><p>These are small accessibility features, that can really help you out of trouble at times.</p><figure class="kg-card kg-video-card kg-width-regular">
+            <div class="kg-video-container">
+                <video height="1080" loop="" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" preload="metadata" src="https://itsfoss.com/content/media/2026/12/sudo-and-ssh-colors.mp4" width="1920"></video>
+                <div class="kg-video-overlay">
+                    <button class="kg-video-large-play-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="kg-video-player-container kg-video-hide">
+                    <div class="kg-video-player">
+                        <button class="kg-video-play-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-pause-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="3" y="1"></rect>
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="14" y="1"></rect>
+                            </svg>
+                        </button>
+                        <span class="kg-video-current-time">0:00</span>
+                        <div class="kg-video-time">
+                            /<span class="kg-video-duration">0:29</span>
+                        </div>
+                        <input class="kg-video-seek-slider" max="100" type="range" value="0" />
+                        <button class="kg-video-playback-rate">1&times;</button>
+                        <button class="kg-video-unmute-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-mute-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"></path>
+                            </svg>
+                        </button>
+                        <input class="kg-video-volume-slider" max="100" type="range" value="100" />
+                    </div>
+                </div>
+            </div>
+            
+        </figure><h2 id="customize-tabs">Customize Tabs</h2><p>Tabs support some level of customization. Right-click on a tab, either on the top bar or in the overview, and you get a small menu with a few options.</p><p>You can give the tab a name, which helps when you want to find and organize tabs later.</p><div class="kg-card kg-callout-card kg-callout-card-blue"><div class="kg-callout-emoji">&#128203;</div><div class="kg-callout-text">The naming of tabs is not just an organizing feature, but part of a broader tab customization.</div></div><p>There's also a field for a command to run in that tab. You can pick a color for the tab from 9 options, and there's a <em>Startup Tab</em> toggle that opens the tab whenever you launch a new terminal window.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty tab right-click menu with name, command, color and Startup Tab options" class="kg-image" height="928" src="https://itsfoss.com/content/images/2026/11/velocitty-customize-tab-menu.webp" width="1644" /><figcaption><span style="white-space: pre-wrap;">Custom Tab Setting</span></figcaption></figure><p>Here, I've set up a tab that runs screenfetch and turned on its Startup Tab toggle right from the same menu.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Startup Tab toggle turned on in the Velocitty tab menu" class="kg-image" height="928" src="https://itsfoss.com/content/images/2026/11/velocitty-startup-tab-from-menu.webp" width="1644" /><figcaption><span style="white-space: pre-wrap;">Startup Tab in Custom Tabs setting</span></figcaption></figure><p>This brings us to the next feature, Custom Tabs.</p><h2 id="custom-tabs">Custom Tabs</h2><p>As soon as you customize a tab, a new button appears on the top-left, right after the New Tab button. It sort of looks like a browser bookmark button, and it opens the Custom Tabs view.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Custom Tabs button next to the New Tab button in Velocitty" class="kg-image" height="928" src="https://itsfoss.com/content/images/2026/11/velocitty-custom-tabs-button.webp" width="1644" /><figcaption><span style="white-space: pre-wrap;">Custom Tabs Button</span></figcaption></figure><p>This view lists all your customized tabs, with a few options to manage them. The checkmark next to each entry tells you whether that tab is open at the moment. If there's no checkmark, that tab isn't open.</p><p>To open a custom tab, enable its checkmark and press the Open button at the bottom.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty Custom Tabs view with checkmarks, Startup Tab toggles and Open button" class="kg-image" height="928" src="https://itsfoss.com/content/images/2026/11/velocitty-custom-tabs-view.webp" width="1644" /><figcaption><span style="white-space: pre-wrap;">Custom Tabs view and settings</span></figcaption></figure><p>For example, I created a custom tab named htop that runs the <code>htop</code> command, with a color of my choice. Now I can open it any time without typing the command. You can do the same for disk usage commands, Docker commands, and so on, so you don't have to dig through history or retype them.</p><p>Each entry in the Custom Tabs view also has a Startup Tab toggle. Turn it on, and that tab opens every time you launch the terminal.</p><figure class="kg-card kg-video-card kg-width-regular kg-card-hascaption">
+            <div class="kg-video-container">
+                <video height="1080" loop="" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" preload="metadata" src="https://itsfoss.com/content/media/2026/11/velocitty-08-startup-tab-on-launch.mp4" width="1920"></video>
+                <div class="kg-video-overlay">
+                    <button class="kg-video-large-play-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="kg-video-player-container kg-video-hide">
+                    <div class="kg-video-player">
+                        <button class="kg-video-play-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-pause-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="3" y="1"></rect>
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="14" y="1"></rect>
+                            </svg>
+                        </button>
+                        <span class="kg-video-current-time">0:00</span>
+                        <div class="kg-video-time">
+                            /<span class="kg-video-duration">0:17</span>
+                        </div>
+                        <input class="kg-video-seek-slider" max="100" type="range" value="0" />
+                        <button class="kg-video-playback-rate">1&times;</button>
+                        <button class="kg-video-unmute-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-mute-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"></path>
+                            </svg>
+                        </button>
+                        <input class="kg-video-volume-slider" max="100" type="range" value="100" />
+                    </div>
+                </div>
+            </div>
+            <figcaption><p><span style="white-space: pre-wrap;">Open Custom Tab</span></p></figcaption>
+        </figure><p>To test this, I created some custom tabs. Then toggled all three to start up. Now, whenever I open the terminal, all three tabs are open and ready to use.</p><figure class="kg-card kg-video-card kg-width-regular kg-card-hascaption">
+            <div class="kg-video-container">
+                <video height="1080" loop="" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" preload="metadata" src="https://itsfoss.com/content/media/2026/11/velocitty-09-three-startup-tabs.mp4" width="1920"></video>
+                <div class="kg-video-overlay">
+                    <button class="kg-video-large-play-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="kg-video-player-container kg-video-hide">
+                    <div class="kg-video-player">
+                        <button class="kg-video-play-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-pause-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="3" y="1"></rect>
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="14" y="1"></rect>
+                            </svg>
+                        </button>
+                        <span class="kg-video-current-time">0:00</span>
+                        <div class="kg-video-time">
+                            /<span class="kg-video-duration">0:24</span>
+                        </div>
+                        <input class="kg-video-seek-slider" max="100" type="range" value="0" />
+                        <button class="kg-video-playback-rate">1&times;</button>
+                        <button class="kg-video-unmute-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-mute-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"></path>
+                            </svg>
+                        </button>
+                        <input class="kg-video-volume-slider" max="100" type="range" value="100" />
+                    </div>
+                </div>
+            </div>
+            <figcaption><p><span style="white-space: pre-wrap;">Open Custom Tabs on Startup</span></p></figcaption>
+        </figure><h2 id="copy-last-output">Copy Last Output</h2><p>After you run a command, right-click in the terminal and select <em>Copy Last Output</em>.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Copy Last Output option in the Velocitty right-click menu" class="kg-image" height="952" src="https://itsfoss.com/content/images/2026/11/velocitty-copy-last-output-menu.webp" width="1690" /><figcaption><span style="white-space: pre-wrap;">Copy Last Output from the right-click context menu</span></figcaption></figure><p>This copies the prompt, the command and its output to your clipboard. You can paste it later, say, for documentation purposes or to share an error.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Copied prompt, command and output pasted into a text editor" class="kg-image" height="952" src="https://itsfoss.com/content/images/2026/11/velocitty-copy-last-output-pasted.webp" width="1690" /><figcaption><span style="white-space: pre-wrap;">Paste the last output with the prompt and input</span></figcaption></figure><h2 id="shorten-the-prompt">Shorten the Prompt</h2><p>Velocitty gives you a direct option to control how much of the directory path appears in the prompt itself. This is handy when you're deep inside a nested directory structure.</p><p>Go to <em>Shell -&gt; Prompt -&gt; Shorten Paths</em> to adjust it. Don't Shorten shows the entire path in the prompt. Last Three Folders shows the current directory and its two parent directories, Last Two Folders shows the current directory and its parent, and Last Folder shows only the current directory.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Prompt Shorten Paths options in Velocitty shell preferences" class="kg-image" height="934" src="https://itsfoss.com/content/images/2026/11/velocitty-shorten-prompt-options.webp" width="1672" /><figcaption><span style="white-space: pre-wrap;">Shorten Prompt Path</span></figcaption></figure><p>The change applies to new tabs, so open a new one to see it in action. Here's the prompt in a new tab with Last Three Folders selected. And you don't have to touch any shell configuration files for this.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty prompt showing only the last three folders" class="kg-image" height="934" src="https://itsfoss.com/content/images/2026/11/velocitty-shortened-prompt.webp" width="1672" /><figcaption><span style="white-space: pre-wrap;">Prompt shows last three folder</span></figcaption></figure><div class="kg-card kg-callout-card kg-callout-card-green"><div class="kg-callout-emoji">&#128161;</div><div class="kg-callout-text">Prompt in the current tab won't be updated.</div></div><h2 id="tabs-and-overview">Tabs and Overview</h2><p>You get a new tab button on the top-left of the window. Click it, and new tabs open along the top bar.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="New Tab button on the top-left and tab overview button with tab count on the top-right of Velocitty" class="kg-image" height="934" src="https://itsfoss.com/content/images/2026/11/velocitty-new-tab-and-overview-buttons-2.webp" width="1640" /><figcaption><span style="white-space: pre-wrap;">Tabs and Overview</span></figcaption></figure><p>On the top-right, there's a button with a number on it. That number tells you how many tabs are open right now, and clicking it opens the tab overview. The overview has its own New Tab button at the bottom too, so you can add tabs from there as well.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty tab overview showing three open tabs and a New Tab button" class="kg-image" height="934" src="https://itsfoss.com/content/images/2026/11/velocitty-tab-overview-2.webp" width="1640" /><figcaption><span style="white-space: pre-wrap;">Tabs overview mode</span></figcaption></figure><h2 id="tabs-arrangement">Tabs Arrangement</h2><p>Tabs in Velocitty behave like tabs in a web browser. You can click and drag a tab on the top bar to move it to another position.</p><figure class="kg-card kg-video-card kg-width-regular kg-card-hascaption">
+            <div class="kg-video-container">
+                <video height="1080" loop="" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" preload="metadata" src="https://itsfoss.com/content/media/2026/11/velocitty-02-drag-tabs-on-top-bar-2.mp4" width="1920"></video>
+                <div class="kg-video-overlay">
+                    <button class="kg-video-large-play-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="kg-video-player-container kg-video-hide">
+                    <div class="kg-video-player">
+                        <button class="kg-video-play-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-pause-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="3" y="1"></rect>
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="14" y="1"></rect>
+                            </svg>
+                        </button>
+                        <span class="kg-video-current-time">0:00</span>
+                        <div class="kg-video-time">
+                            /<span class="kg-video-duration">0:14</span>
+                        </div>
+                        <input class="kg-video-seek-slider" max="100" type="range" value="0" />
+                        <button class="kg-video-playback-rate">1&times;</button>
+                        <button class="kg-video-unmute-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-mute-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"></path>
+                            </svg>
+                        </button>
+                        <input class="kg-video-volume-slider" max="100" type="range" value="100" />
+                    </div>
+                </div>
+            </div>
+            <figcaption><p><span style="white-space: pre-wrap;">Arranging tabs</span></p></figcaption>
+        </figure><p>If you drag a tab outside the window, that tab becomes a new window of its own.</p><figure class="kg-card kg-video-card kg-width-regular kg-card-hascaption">
+            <div class="kg-video-container">
+                <video height="1080" loop="" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" preload="metadata" src="https://itsfoss.com/content/media/2026/11/velocitty-03-detach-tab-to-new-window.mp4" width="1920"></video>
+                <div class="kg-video-overlay">
+                    <button class="kg-video-large-play-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="kg-video-player-container kg-video-hide">
+                    <div class="kg-video-player">
+                        <button class="kg-video-play-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-pause-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="3" y="1"></rect>
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="14" y="1"></rect>
+                            </svg>
+                        </button>
+                        <span class="kg-video-current-time">0:00</span>
+                        <div class="kg-video-time">
+                            /<span class="kg-video-duration">0:14</span>
+                        </div>
+                        <input class="kg-video-seek-slider" max="100" type="range" value="0" />
+                        <button class="kg-video-playback-rate">1&times;</button>
+                        <button class="kg-video-unmute-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-mute-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"></path>
+                            </svg>
+                        </button>
+                        <input class="kg-video-volume-slider" max="100" type="range" value="100" />
+                    </div>
+                </div>
+            </div>
+            <figcaption><p><span style="white-space: pre-wrap;">Detach Tabs</span></p></figcaption>
+        </figure><p>The same arrangement works in the tab overview. You can drag tabs around to reorder them, or drop one outside the window to detach it into a new window.</p><figure class="kg-card kg-video-card kg-width-regular kg-card-hascaption">
+            <div class="kg-video-container">
+                <video height="1080" loop="" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" preload="metadata" src="https://itsfoss.com/content/media/2026/11/velocitty-04-arrange-tabs-in-overview.mp4" width="1920"></video>
+                <div class="kg-video-overlay">
+                    <button class="kg-video-large-play-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="kg-video-player-container kg-video-hide">
+                    <div class="kg-video-player">
+                        <button class="kg-video-play-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-pause-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="3" y="1"></rect>
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="14" y="1"></rect>
+                            </svg>
+                        </button>
+                        <span class="kg-video-current-time">0:00</span>
+                        <div class="kg-video-time">
+                            /<span class="kg-video-duration">0:21</span>
+                        </div>
+                        <input class="kg-video-seek-slider" max="100" type="range" value="0" />
+                        <button class="kg-video-playback-rate">1&times;</button>
+                        <button class="kg-video-unmute-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-mute-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"></path>
+                            </svg>
+                        </button>
+                        <input class="kg-video-volume-slider" max="100" type="range" value="100" />
+                    </div>
+                </div>
+            </div>
+            <figcaption><p><span style="white-space: pre-wrap;">Arrange and Detach tabs in overview mode</span></p></figcaption>
+        </figure><h2 id="access-the-settings">Access the Settings</h2><p>To open the settings, click the menu button on the top-right of the window and go to Preferences. The Preferences window has four sections: Appearance, Windows and Tabs, Scrolling and Shell.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty main menu with the Preferences option" class="kg-image" height="968" src="https://itsfoss.com/content/images/2026/11/velocitty-open-preferences.webp" width="1566" /><figcaption><span style="white-space: pre-wrap;">Access the Preferences</span></figcaption></figure><h2 id="change-terminal-color-schemes">Change Terminal Color Schemes</h2><p>On the Appearance tab of the Preferences window, you get several preset color schemes for the terminal.</p><p>This works much like Ptyxis. You select one, and the whole terminal window switches to that color scheme right away.</p><figure class="kg-card kg-video-card kg-width-regular kg-card-hascaption">
+            <div class="kg-video-container">
+                <video height="1080" loop="" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" preload="metadata" src="https://itsfoss.com/content/media/2026/11/velocitty-11-color-schemes.mp4" width="1920"></video>
+                <div class="kg-video-overlay">
+                    <button class="kg-video-large-play-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="kg-video-player-container kg-video-hide">
+                    <div class="kg-video-player">
+                        <button class="kg-video-play-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-pause-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="3" y="1"></rect>
+                                <rect height="22" rx="1.5" ry="1.5" width="7" x="14" y="1"></rect>
+                            </svg>
+                        </button>
+                        <span class="kg-video-current-time">0:00</span>
+                        <div class="kg-video-time">
+                            /<span class="kg-video-duration">0:26</span>
+                        </div>
+                        <input class="kg-video-seek-slider" max="100" type="range" value="0" />
+                        <button class="kg-video-playback-rate">1&times;</button>
+                        <button class="kg-video-unmute-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"></path>
+                            </svg>
+                        </button>
+                        <button class="kg-video-mute-icon kg-video-hide">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"></path>
+                            </svg>
+                        </button>
+                        <input class="kg-video-volume-slider" max="100" type="range" value="100" />
+                    </div>
+                </div>
+            </div>
+            <figcaption><p><span style="white-space: pre-wrap;">Color Scheme Changes</span></p></figcaption>
+        </figure><h2 id="text-appearance-changes">Text Appearance Changes</h2><p>The same Appearance tab lets you change the terminal font. Under Text, first disable the Use System Font option.</p><p>Now, select a font from the font picker. Of course, the font you want has to be installed on your system first. Here, I switched to JetBrains Mono.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Use System Font disabled and JetBrains Mono selected in Velocitty preferences" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-change-font.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Text Appearance Changes</span></figcaption></figure><p>There are other related settings like Line Spacing and Column Spacing too. To be honest, the defaults look fine to me, so I left them alone.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Line Spacing and Column Spacing options in Velocitty preferences" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-line-column-spacing.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Line and Column Spacing</span></figcaption></figure><h2 id="window-settings">Window Settings</h2><p>By default, a Velocitty window is 96x28 (columns x rows). Under Windows and Tabs, you can change this so new terminal windows open with a different size. I usually set it to 120x30, because that gives me a comfortable, readable size.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Columns and Rows settings for new Velocitty windows" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-window-size.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Window size settings</span></figcaption></figure><p>The more interesting option here is Shorten Paths (many other terminals have something similar). It decides how much of your current location appears in the window title bar.</p><p>By default, the title bar shows only the folder you're currently in, that is, the last folder in the path. You can change it to show the last two or last three folders instead. I set it to Don't Shorten, so the title bar shows the full path.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Window Shorten Paths set to Don't Shorten, showing the full path in the Velocitty title bar" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-title-bar-full-path.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Shorten Paths in Window Title Bar</span></figcaption></figure><p>The idea is simple. You don't need the same information in two places, and the title bar is mostly empty anyway. Showing the full path there frees you to trim the path in the prompt, where space actually matters (covered earlier).</p><p>The same option is available for tabs as well.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Tab Shorten Paths options in Velocitty preferences" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-tab-shorten-paths.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Shorten Path in Tab Titlebar</span></figcaption></figure><p>One small drawback is with renamed tabs. If you rename a tab, its name shows up on both the tab and the window title, and the directory details are gone.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Renamed tab name shown in both the tab and the Velocitty title bar" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-renamed-tab.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Tab name replaces the path name in window and tab titles</span></figcaption></figure><p>Still, since renaming is part of tab customization, and you won't need to rename a tab in most ordinary cases, this is a nice feature to have.</p><h2 id="scrollback-settings">Scrollback Settings</h2><p>Scrollback lines are one of the first things I change in any terminal. I have enough RAM that unlimited scrollback doesn't worry me, but I still set it to 10000 lines. If I need to go further back than that, I use a <a href="https://itsfoss.com/less-command/" rel="noreferrer">pager</a> and other utilities, not the terminal scrollback.</p><p>In Velocitty, this setting is under <em>Scrolling -&gt; Limit the number of printed lines</em>. Turn it on and set the number of lines you want. Leave the toggle off if you want unlimited scrollback.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Limit the number of printed lines set to 10000 in Velocitty scrolling settings" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-scrollback-limit.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Scrollback settings</span></figcaption></figure><h2 id="change-the-shell">Change the Shell</h2><p>With Velocitty, you can decide which shell new terminals launch. By default, it uses the system default shell, which is Bash on Linux Mint. You'll find this setting under <em>Shell -&gt; Shell</em>.</p><p>Velocitty detects the <a href="https://itsfoss.com/shells-linux/" rel="noreferrer">shells installed on your system</a>. For example, I have <a href="https://itsfoss.com/zsh-ubuntu/" rel="noreferrer">ZSH</a> installed, so Velocitty picks it up and lists it alongside bash and dash.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty shell dropdown listing System Default, bash, dash and zsh" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-change-shell.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Changing the shell</span></figcaption></figure><p>Keep in mind that changing this doesn't change your system's login shell. It only affects new Velocitty sessions.</p><h2 id="startup-command">Startup Command</h2><p>While the Shell option sets the shell, the Startup Command option runs a command in every new terminal you open.</p><p>For example, as the placeholder in Velocitty suggests, I added <code>fastfetch; echo;</code> to the Startup Command field.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Startup Command field with fastfetch in Velocitty preferences" class="kg-image" height="964" src="https://itsfoss.com/content/images/2026/11/velocitty-startup-command-field.webp" width="1734" /><figcaption><span style="white-space: pre-wrap;">Adding a startup command</span></figcaption></figure><p>Now <a href="https://itsfoss.com/fine-control-fastfetch/" rel="noreferrer">fastfetch</a> runs each time I open a new terminal.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Fastfetch output in a new Velocitty terminal" class="kg-image" height="964" src="https://itsfoss.com/content/images/2026/11/velocitty-startup-command-result.webp" width="1734" /><figcaption><span style="white-space: pre-wrap;">Running fastfetch as startup command</span></figcaption></figure><h2 id="find-in-scrollback">Find in Scrollback</h2><p>Velocitty has a neat find feature built in that searches through the scrollback lines. Just press <code>Ctrl+Shift+F</code> to bring up the find bar.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty find bar with a highlighted search match" class="kg-image" height="952" src="https://itsfoss.com/content/images/2026/11/velocitty-find-bar.webp" width="1690" /><figcaption><span style="white-space: pre-wrap;">Scrollback Search</span></figcaption></figure><p>The settings gear at the end of the find bar has some interesting options. You can turn on Case Sensitive search, Whole Word search, Wrap Around and Regular Expression. For example, I enabled Case Sensitive and Whole Word together and then searched for a word.</p><p>The up and down buttons let you move between the results. Nothing brand new here, but it's something every terminal emulator needs.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty find options: Case Sensitive, Whole Word, Wrap Around, Regular Expression" class="kg-image" height="952" src="https://itsfoss.com/content/images/2026/11/velocitty-find-options.webp" width="1716" /><figcaption><span style="white-space: pre-wrap;">Scrollback Search Options</span></figcaption></figure><h2 id="wrapping-up">Wrapping Up</h2><p>During my time with Velocitty, I found it a well-balanced terminal, and it makes sense as the default terminal for Linux Mint. You get all the necessary features baked in and easy to reach.</p><p>The Preferences window is refreshingly simple. Everything a regular terminal user would want to change has an option there, and it doesn't complicate things, just like Linux Mint. </p><p>As a <a href="https://itsfoss.com/ghostty-terminal-features/" rel="noreferrer">Ghostty</a> user, I don't see myself switching to Velocitty. But Linux Mint users are going to enjoy the new features when Velocitty comes as the default terminal.</p>
+<img height="1" src="https://feed.itsfoss.com/link/24361/17572143.gif" width="1" />]]></description>
+      <category>Terminal Tools</category>
+    </item>
     <item>
       <title>Вышла Linux Mint 27: новый установщик, Wayland и приложения собственной разработки</title>
       <link>https://4pda.to/2026/12/17/464569/vyshla_linux_mint_27_novyj_ustanovschik_wayland_i_prilozheniya_sobstvennoj_razrabotki/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/17/464569/vyshla_linux_mint_27_novyj_ustanovschik_wayland_i_prilozheniya_sobstvennoj_razrabotki/</guid>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
       <description><![CDATA[Разработчики Linux Mint выпустили финальную версию дистрибутива Linux Mint 27 под кодовым названием Adrien. Система основана на Ubuntu 26.04 LTS, использует ядро Linux 7.0 и будет получать обновления до [...]]]></description>
-    </item>
-    <item>
-      <title>Онлайн-библиотека Anna&amp;#039;s Archive объявила о прекращении работы</title>
-      <link>https://4pda.to/2026/12/17/464572/onlajn_biblioteka_anna_039_s_archive_obyavila_o_prekraschenii_raboty/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464572/onlajn_biblioteka_anna_039_s_archive_obyavila_o_prekraschenii_raboty/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:20:00 +0000</pubDate>
-      <description><![CDATA[Одна из крупнейших теневых библиотек интернета&nbsp;Anna’s Archive объявила о прекращении работы. Администрация сообщила, что потеряла доступ к серверам и хранящимся на них данным, поэтому продолжать работу [...]]]></description>
     </item>
     <item>
       <title>This New OS Isn't Based on Linux, and You Can Try It in Your Browser</title>
@@ -39,31 +350,352 @@
       <category>News</category>
     </item>
     <item>
-      <title>Какой робот-пылесос выбрать в 2027 году? Топ-10 по заказам в Каталоге Onlíner</title>
-      <link>https://realt.onliner.by/go/1148760</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/18/roboty-pylesosy-top10</guid>
-      <pubDate>Fri, 18 Dec 2026 04:00:46 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/18/roboty-pylesosy-top10"><img alt="" src="https://content.onliner.by/news/thumbnail/b4ff1639e4cdd74f31aa2680374cfeda.jpg" /></a></p><p>Роботы-пылесосы прочно вошли в нашу жизнь, и вопрос, стоит ли покупать такой, возникает все реже. Есть простые модели для поддерживающей уборки и флагманы с док-станцией, которая сама обслуживает робота. Но что из этого выбрать? Собрали топ-10 моделей, которые белорусы чаще всего покупали в Каталоге, и коротко рассказали о каждой. Сохраняйте подборку, чтобы при выборе ориентироваться на то, что покупают другие.
-</p><p><a href="https://realt.onliner.by/2026/12/18/roboty-pylesosy-top10">Читать далее…</a></p>]]></description>
+      <title>Лукашенко поручил разобраться с ценами на жилье в Минске</title>
+      <link>https://realt.onliner.by/go/1148974</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/18/lukashenko-poruchil-razobratsya-s-cenami-na-zhile-v-minske</guid>
+      <pubDate>Fri, 18 Dec 2026 11:23:33 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/18/lukashenko-poruchil-razobratsya-s-cenami-na-zhile-v-minske"><img alt="" src="https://content.onliner.by/news/thumbnail/2f43d1249a0a253b3fbafa992cbacc24.jpg" /></a></p><p>Александр Лукашенко заявил, что недовольство стоимостью квадратного метра жилья растет, особенно в Минске и районных центрах. Этот вопрос планируют отдельно изучить и обсудить. Об этом президент сказал сегодня на заседании Всебелорусского народного собрания, пишет <a href="https://belta.by/president/view/lukashenko-poobeschal-rassmotret-vopros-stoimosti-zhiljja-v-minske-i-ne-tolko-816272-2026/" target="_blank">БЕЛТА</a>.
+</p><p><a href="https://realt.onliner.by/2026/12/18/lukashenko-poruchil-razobratsya-s-cenami-na-zhile-v-minske">Читать далее…</a></p>]]></description>
       <category>Недвижимость</category>
     </item>
     <item>
-      <title>Поскользнулись в столовой или упали на удаленке? Разбираемся, когда положена компенсация</title>
-      <link>https://money.onliner.by/go/233467</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/18/vernulas-bez-kisti</guid>
-      <pubDate>Fri, 18 Dec 2026 04:00:31 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/18/vernulas-bez-kisti"><img alt="" src="https://content.onliner.by/news/thumbnail/d13cd6823067071126d1f4ce9b115989.jpg" /></a></p><p>Большинство людей уверены, что производственная травма — это только то, что может случиться на рабочем месте. На практике все сложнее: травмой могут признать происшествие по дороге на работу, в столовой, в командировке или даже дома. Разбираемся, что делать пострадавшему, как правильно действовать сразу после инцидента и как избежать ошибок, которые могут стоить выплат.
-</p><p><a href="https://money.onliner.by/2026/12/18/vernulas-bez-kisti">Читать далее…</a></p>]]></description>
+      <title>Минчанку наказали за опоздание на работу на семь минут. Она пошла в суд и выиграла</title>
+      <link>https://money.onliner.by/go/361287</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/18/minchanku-nakazali-za</guid>
+      <pubDate>Fri, 18 Dec 2026 11:20:20 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/18/minchanku-nakazali-za"><img alt="" src="https://content.onliner.by/news/thumbnail/43014e2c1802bb3048d7006c582db27d.jpg" /></a></p><p>В январе 2026 года сотрудница одного из минских акционерных обществ опоздала на работу на семь минут. Наниматель объявил ей замечание, которое женщина оспорила в суде.</p><p><a href="https://money.onliner.by/2026/12/18/minchanku-nakazali-za">Читать далее…</a></p>]]></description>
       <category>Кошелек</category>
     </item>
     <item>
-      <title>Стивену Спилбергу — 80. Рейтинг всех фильмов режиссера по версии читателей Onlíner</title>
-      <link>https://people.onliner.by/go/1352355</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/18/luchshie-filmy-stivena-spilberga</guid>
-      <pubDate>Fri, 18 Dec 2026 04:00:21 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/18/luchshie-filmy-stivena-spilberga"><img alt="" src="https://content.onliner.by/news/thumbnail/558e713281cc73927fdbad4bda253e4e.jpg" /></a></p><p>Стивен Спилберг — один из тех режиссеров, чье имя давно стало синонимом большого голливудского кино. Он подарил нам Индиану Джонса, заставил бояться воды после «Челюстей», сделал инопланетян трогательными и не раз доказал, что умеет одинаково уверенно работать с блокбастерами и серьезными историческими драмами. В его фильмографии хватает и безусловных шедевров, и картин, о которых сегодня вспоминают не так охотно. Но мы решили не мелочиться и не выделять избранное: к сегодняшнему 80-летнему юбилею культового режиссера предлагаем совместно расставить по местам абсолютно все его полнометражные игровые фильмы. Если о каких-то из них вы, может быть, даже не слышали, берите на заметку для вечернего просмотра.
-</p><p><a href="https://people.onliner.by/2026/12/18/luchshie-filmy-stivena-spilberga">Читать далее…</a></p>]]></description>
+      <title>«Случай признали страховым». Подробности расследования смерти рабочего в Мяделе</title>
+      <link>https://people.onliner.by/go/1352622</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/18/podrobnosti-rassledovanie-smerti-rabochego-v-myadele</guid>
+      <pubDate>Fri, 18 Dec 2026 11:20:12 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/18/podrobnosti-rassledovanie-smerti-rabochego-v-myadele"><img alt="" src="https://content.onliner.by/news/thumbnail/f479e2d8122f3d156eb85e9e1fe2144c.jpg" /></a></p><p>В начале ноября мы <a href="https://people.onliner.by/2026/11/06/padenie-s-vysoty" target="_blank">рассказывали</a> историю Александра — мужчина умер в больнице после получения травмы на работе. Такой версией поделилась в соцсетях его сестра Наталья. По ее словам, он упал с высоты, но в скорую помощь коллеги не позвонили, а привезли его на вокзал и оставили там одного. Позже брата забрала сама Наталья с мужем, они поехали в больницу в Поставах, однако спасти мужчину не удалось. Узнали, как продвигается расследование.
+</p><p><a href="https://people.onliner.by/2026/12/18/podrobnosti-rassledovanie-smerti-rabochego-v-myadele">Читать далее…</a></p>]]></description>
       <category>Люди</category>
+    </item>
+    <item>
+      <title>На трассе из Минска в Гродно запустили быстрые станции для электромобилей</title>
+      <link>https://auto.onliner.by/go/1280237</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/18/bystrye-stancii-dlya-elektrokarov</guid>
+      <pubDate>Fri, 18 Dec 2026 11:05:47 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/18/bystrye-stancii-dlya-elektrokarov"><img alt="" src="https://content.onliner.by/news/thumbnail/9a86eab2eefa2b498323698dfe9f319b.jpg" /></a></p><p>На трассе М6 между Минском и Гродно появилась новая площадка для быстрой зарядки электромобилей от сети Zaryadka. Недалеко от Ракова установили две станции мощностью 120 и 160 кВт с шестью коннекторами — одновременно заряжаться смогут до четырех машин. Проверить доступность и тарифы можно в приложении.</p><p><a href="https://auto.onliner.by/2026/12/18/bystrye-stancii-dlya-elektrokarov">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Обзор Tineco Floor One i6 Stretch Plus: хватит мыть пол руками</title>
+      <link>https://4pda.to/2026/12/18/463874/obzor_tineco_floor_one_i6_stretch_plus_khvatit_myt_pol_rukami/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/463874/obzor_tineco_floor_one_i6_stretch_plus_khvatit_myt_pol_rukami/</guid>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+      <description><![CDATA[Умная швабра — штука полезная: сама подаёт воду, оттирает пол вращающимся валиком и собирает грязь в отдельный бак. Но у продвинутых моделей количество новых функций пропорционально увеличивает цену. А [...]]]></description>
+    </item>
+    <item>
+      <title>Снесли башню, разбирают этажи. Что происходит в Пищаловском замке?</title>
+      <link>https://realt.onliner.by/go/1148978</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/18/snesli-bashnyu-v-pishhalovskom-zamke</guid>
+      <pubDate>Fri, 18 Dec 2026 10:53:01 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/18/snesli-bashnyu-v-pishhalovskom-zamke"><img alt="" src="https://content.onliner.by/news/thumbnail/b4b5594018f68a64b71d8d3ec8f84ff1.jpg" /></a></p><p>ЧП, которое произошло в эту среду, до сих пор продолжают обсуждать минчане. В 200-летнем Пищаловском замке, поставленном на реконструкцию в 2026 году, произошло обрушение кровли и перекрытий сразу четырех этажей. Под завалами остались люди. Двоих строителей, выполнявших работы в подвале, удалось обнаружить в первый же день. О судьбе еще двоих человек, которые, предположительно, оказались под завалами, пока не сообщается.
+</p><p><a href="https://realt.onliner.by/2026/12/18/snesli-bashnyu-v-pishhalovskom-zamke">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Инсайдер: Apple выпустит две почти одинаковых версии iPhone 18</title>
+      <link>https://4pda.to/2026/12/18/464624/insajder_apple_vypustit_dve_pochti_odinakovykh_versii_iphone_18/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464624/insajder_apple_vypustit_dve_pochti_odinakovykh_versii_iphone_18/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:45:00 +0000</pubDate>
+      <description><![CDATA[Apple, по слухам, готовит к
+выходу два смартфона — iPhone 18 и iPhone 18e, которые окажутся практически
+идентичными по конструкции и основным компонентам. В соцсети X уже появились снимки макетов и предположительные [...]]]></description>
+    </item>
+    <item>
+      <title>Землю ждет самая длинная ночь в году. Вот когда начнет светлеть</title>
+      <link>https://tech.onliner.by/go/806215</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/18/samaya-dlinnaya-noch-goda-uzhe-blizko-kogda-nastupit-zimnee-solncestoyanie</guid>
+      <pubDate>Fri, 18 Dec 2026 10:39:13 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/18/samaya-dlinnaya-noch-goda-uzhe-blizko-kogda-nastupit-zimnee-solncestoyanie"><img alt="" src="https://content.onliner.by/news/thumbnail/f3e1dbb45eee43cebf9a40950b591d69.jpg" /></a></p><p><p>В понедельник, 21 декабря, жители Северного полушария встретят зимнее солнцестояние — самый короткий световой день и самую длинную ночь в году. С этого момента Солнце начнет постепенно подниматься выше над горизонтом, а продолжительность дня будет увеличиваться вплоть до июньского солнцестояния.</p><p><a href="https://tech.onliner.by/2026/12/18/samaya-dlinnaya-noch-goda-uzhe-blizko-kogda-nastupit-zimnee-solncestoyanie">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Новый мобильный чип AMD Medusa Point обошёл флагманский Intel Core в бенчмарке</title>
+      <link>https://4pda.to/2026/12/18/464623/novyj_mobilnyj_chip_amd_medusa_point_oboshyol_flagmanskij_intel_core_v_benchmarke/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464623/novyj_mobilnyj_chip_amd_medusa_point_oboshyol_flagmanskij_intel_core_v_benchmarke/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+      <description><![CDATA[В базе данных Geekbench появились результаты тестирования ещё не анонсированного мобильного процессора AMD семейства Medusa Point.
+Инженерный образец продемонстрировал высокую многопоточную производительность, [...]]]></description>
+    </item>
+    <item>
+      <title>Epic Games Store отдаёт хитовую «выживалку» My Time at Sandrock бесплатно и навсегда</title>
+      <link>https://4pda.to/2026/12/18/464635/epic_games_store_otdayot_khitovuyu_vyzhivalku_my_time_at_sandrock_besplatno_i_navsegda/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464635/epic_games_store_otdayot_khitovuyu_vyzhivalku_my_time_at_sandrock_besplatno_i_navsegda/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:15:00 +0000</pubDate>
+      <description><![CDATA[В Epic Games Store набирает обороты серия бесплатных раздач в преддверии Нового года. Вторым секретным подарком стал популярный «выживач»&nbsp;My Time at Sandrock.
+[youtube=IIQZflk78BM:640:360:::0]
+My [...]]]></description>
+    </item>
+    <item>
+      <title>Некорректная маркировка и опасный состав: из оборота изъяли более трех тонн омывайки</title>
+      <link>https://auto.onliner.by/go/1280230</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/18/nekorrektnaya-markirovka</guid>
+      <pubDate>Fri, 18 Dec 2026 10:10:27 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/18/nekorrektnaya-markirovka"><img alt="" src="https://content.onliner.by/news/thumbnail/a967232e84666b272e3ad0565cd36a20.jpg" /></a></p><p>Сотрудники ОБЭП выявили и изъяли из незаконного оборота больше трех тонн стеклоомывающей жидкости. Она была некорректно маркирована и не соответствует санитарно-эпидемиологическим и гигиеническим требованиям. Такая жидкость может навредить здоровью водителей и пассажиров, в том числе несовершеннолетних.</p><p><a href="https://auto.onliner.by/2026/12/18/nekorrektnaya-markirovka">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Новая профессия. В Китае одинокие матери начали нанимать «общих пап» для воспитания детей</title>
+      <link>https://money.onliner.by/go/361234</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/18/novaya-professiya-v-kitae-odinokie-materi-nachali-nanimat-obshhix-pap-dlya-vospitaniya-detej</guid>
+      <pubDate>Fri, 18 Dec 2026 10:03:41 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/18/novaya-professiya-v-kitae-odinokie-materi-nachali-nanimat-obshhix-pap-dlya-vospitaniya-detej"><img alt="" src="https://content.onliner.by/news/thumbnail/250e9fbac1e3cb0bc233cb866412177c.jpg" /></a></p><p>В Китае набирает популярность необычная услуга «общих пап»: обеспеченные одинокие матери нанимают мужчин, чтобы обеспечить своим детям позитивный пример мужского поведения вне традиционной семьи, <a href="https://www.scmp.com/news/people-culture/trending-china/article/3377863/china-single-mums-hire-shared-dads-male-role-models-sparking-fatherhood-debate" target="_blank">сообщает</a> издание South China Morning Post.</p><p><a href="https://money.onliner.by/2026/12/18/novaya-professiya-v-kitae-odinokie-materi-nachali-nanimat-obshhix-pap-dlya-vospitaniya-detej">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>В Беларуси сняли триллер с Тилем Швайгером — он уже идет в кино</title>
+      <link>https://people.onliner.by/go/1352677</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/18/bochka</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:27 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/18/bochka"><img alt="" src="https://content.onliner.by/news/thumbnail/720f17046d1b2d1c01f0b3dc69487a4d.jpg" /></a></p><p><p dir="ltr">На большие экраны вышел триллер «Бочка». Герои в нем разговаривают на английском, место действия — глубинка США, но съемки полностью проходили в Беларуси под руководством местной команды. Премьера картины в кинотеатре «Москва» прошла достаточно скромно, будто бы даже не в соответствии с реальным историческим достижением для белорусского кино: впервые к нам в страну прилетел сниматься культовый актер голливудского масштаба. Речь о звезде «Достучаться до небес» и «Бесславных ублюдков» Тиле Швайгере, из-за визита которого два года назад <a href="https://people.onliner.by/2024/11/06/zametili-aktera-tilya-shvajgera" target="_blank">стояли на ушах соцсети</a>. Мы посмотрели фильм и поговорили с одним из его создателей о том, насколько сложно снимать Америку в Беларуси, гонорарах Швайгера и планах привезти других звезд к нам в гости (там есть интересные имена).<br /></p>
+</p><p><a href="https://people.onliner.by/2026/12/18/bochka">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>iPad mini 8 стал проще в ремонте, но получил аккумулятор меньшей ёмкости [ВИДЕО]</title>
+      <link>https://4pda.to/2026/12/18/464622/ipad_mini_8_stal_prosche_v_remonte_no_poluchil_akkumulyator_menshej_yomkosti_video/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464622/ipad_mini_8_stal_prosche_v_remonte_no_poluchil_akkumulyator_menshej_yomkosti_video/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+      <description><![CDATA[Специалисты iFixit разобрали
+новый iPad mini с OLED-экраном и обнаружили несколько заметных изменений во внутренней конструкции
+планшета. Устройство стало немного проще в обслуживании по сравнению с
+предшественником, [...]]]></description>
+    </item>
+    <item>
+      <title>Зарплаты выше 3000 рублей и 67 тысяч новых авто на дорогах. Турчин подвел итоги года</title>
+      <link>https://money.onliner.by/go/361261</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/18/itogi-goda-turchin</guid>
+      <pubDate>Fri, 18 Dec 2026 09:58:25 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/18/itogi-goda-turchin"><img alt="" src="https://content.onliner.by/news/thumbnail/90db50959c10e225280f89e45cdd1e71.jpg" /></a></p><p>Во второй день Всебелорусского народного собрания премьер-министр Александр Турчин <a href="https://belta.by/economics/view/pravitelstvo-ozhidaet-umenshenija-vneshnego-gosdolga-belarusi-po-itogam-goda-na-22-816224-2026/" target="_blank">выступил</a> с отчетом о работе экономики в 2026 году. По его оценке, несмотря на санкции, сложности с логистикой и замедление мировой экономики, страна завершает год с неплохими результатами: выросли ВВП и экспорт, увеличились зарплаты, сократился внешний госдолг. А белорусы за год купили как никогда много новых автомобилей.
+</p><p><a href="https://money.onliner.by/2026/12/18/itogi-goda-turchin">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Lenovo выпустила бюджетный монитор L24-4r с частотой 165 Гц</title>
+      <link>https://4pda.to/2026/12/18/464620/lenovo_vypustila_byudzhetnyj_monitor_l24_4r_s_chastotoj_165_gts/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464620/lenovo_vypustila_byudzhetnyj_monitor_l24_4r_s_chastotoj_165_gts/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:30:00 +0000</pubDate>
+      <description><![CDATA[В ассортименте компании Lenovo
+появился новый недорогой монитор — модель
+L24-4r. Новинка ориентирована на офисную работу, но благодаря высокой частоте обновления подходит и для гейминга.
+Монитор оснащён [...]]]></description>
+    </item>
+    <item>
+      <title>В Steam началась большая зимняя распродажа с крупными скидками</title>
+      <link>https://4pda.to/2026/12/18/464632/v_steam_nachalas_bolshaya_zimnyaya_rasprodazha_s_krupnymi_skidkami/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464632/v_steam_nachalas_bolshaya_zimnyaya_rasprodazha_s_krupnymi_skidkami/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:15:00 +0000</pubDate>
+      <description><![CDATA[Steam никогда не подводит с расписанием распродаж — в сервисе Valve началась большая зимняя акция со скидками&nbsp;на большую часть каталога, включая новинки.
+Распродажа продлится включительно до [...]]]></description>
+    </item>
+    <item>
+      <title>Вифлеемская звезда оказалась выдумкой? Ученый проверил библейскую историю</title>
+      <link>https://tech.onliner.by/go/806203</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/18/vifleemskaya-zvezda-okazalas-vydumkoj-uchenyj-proveril-biblejskuyu-istoriyu</guid>
+      <pubDate>Fri, 18 Dec 2026 09:10:44 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/18/vifleemskaya-zvezda-okazalas-vydumkoj-uchenyj-proveril-biblejskuyu-istoriyu"><img alt="" src="https://content.onliner.by/news/thumbnail/cee470f3117145d3ca164977292ba80d.jpg" /></a></p><p><p>Звезда, которая упоминалась в первой книге Нового Завета, вряд ли могла существовать как реальный астрономический объект. К такому выводу пришел физик Массачусетского технологического института Аарон Эдер. Он <a href="https://www.nature.com/articles/s40494-026-03127-w" target="_blank">проверил</a>, способны ли известные типы небесных тел повторить описанный в Библии маршрут. Исследователь смоделировал более 529 миллионов возможных орбит, рассмотрел движение объектов вокруг Земли и сценарии их сближения с планетой. Ни один вариант не воспроизвел нужную последовательность движений.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/18/vifleemskaya-zvezda-okazalas-vydumkoj-uchenyj-proveril-biblejskuyu-istoriyu">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>В формате «заезжай и живи». Арендного жилья будут строить все больше</title>
+      <link>https://realt.onliner.by/go/1148916</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/18/arendnogo-zhilya-budet-bolshe</guid>
+      <pubDate>Fri, 18 Dec 2026 09:05:34 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/18/arendnogo-zhilya-budet-bolshe"><img alt="" src="https://content.onliner.by/news/thumbnail/0835b6c8ea987b76b0be2b02c6f9924e.jpg" /></a></p><p>Хорошие новости для тех, кто понимает, что в ближайшее время не сможет купить/построить жилье, но и не готов снимать «квадраты» по рынку. Государственного арендного жилья будет становиться все больше, причем не только в столице, но и по всей стране.
+</p><p><a href="https://realt.onliner.by/2026/12/18/arendnogo-zhilya-budet-bolshe">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>«В шоке от комментариев». Женщина с коляской и тремя тюбингами позади стала звездой соцсетей (видео)</title>
+      <link>https://people.onliner.by/go/1352771</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/18/zhenshhina-s-kolyaskoj-i-tremya-tyubingami-pozadi-stala-zvezdoj-socsetej</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:43 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/18/zhenshhina-s-kolyaskoj-i-tremya-tyubingami-pozadi-stala-zvezdoj-socsetej"><img alt="" src="https://content.onliner.by/news/thumbnail/8bc6e811228225bbf54d1144375b14cf.jpg" /></a></p><p><p dir="ltr">В Солигорске сняли необычную зимнюю прогулку: женщина толкает перед собой детскую коляску, а позади нее по снегу едут сразу три сцепленных тюбинга с детьми. Ролик опубликовал блогер @arthur_batya. Видео набрало уже больше пяти миллионов просмотров, более 490 тысяч лайков и свыше 11 тысяч комментариев. Сама героиня видео тоже вышла на связь и прокомментировала ажиотаж.<br /></p>
+</p><p><a href="https://people.onliner.by/2026/12/18/zhenshhina-s-kolyaskoj-i-tremya-tyubingami-pozadi-stala-zvezdoj-socsetej">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Рассекречен Samsung Galaxy XCover8 Pro Scan: смартфон с лазерным сканером и сменной батареей</title>
+      <link>https://4pda.to/2026/12/18/464618/rassekrechen_samsung_galaxy_xcover8_pro_scan_smartfon_s_lazernym_skanerom_i_smennoj_batareej/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464618/rassekrechen_samsung_galaxy_xcover8_pro_scan_smartfon_s_lazernym_skanerom_i_smennoj_batareej/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <description><![CDATA[В сети появились промоизображения Samsung Galaxy XCover8 Pro Scan — защищённого смартфона, способного заменить сразу несколько рабочих инструментов. Он сможет считывать штрихкоды и товарные метки, выдерживать [...]]]></description>
+    </item>
+    <item>
+      <title>До +12. Этот снег обречен. Сможем ли до Нового года раздобыть новый? (видео)</title>
+      <link>https://people.onliner.by/go/1352601</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/18/do-12-2</guid>
+      <pubDate>Fri, 18 Dec 2026 08:46:18 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/18/do-12-2"><img alt="" src="https://content.onliner.by/news/thumbnail/1d3c3bd293a5f7bcb8f0d744cc2e6893.jpg" /></a></p><p>Брестская область уже частично промотала снег, который мы копили по крупице. Ночей не доедали. И это лысое пятно расползается на северо-восток. Сможем вернуть потраченное до Нового года или 27-й не наступит? <a href="https://pogoda.by/observation/flmaps" target="_blank">Белгидромет</a> жесток, но справедлив: до праздников этот снег не доживет.
+</p><p><a href="https://people.onliner.by/2026/12/18/do-12-2">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Почти треть опрошенных белорусов столкнулась с выгоранием. Чего они ждут от 2027-го?</title>
+      <link>https://money.onliner.by/go/361223</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/18/dozhit-do-otpuska-belorusy</guid>
+      <pubDate>Fri, 18 Dec 2026 08:45:58 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/18/dozhit-do-otpuska-belorusy"><img alt="" src="https://content.onliner.by/news/thumbnail/6c7086e64837907803f9dec88cfb66c1.jpg" /></a></p><p>Похоже, в следующем году работодателям придется побороться за своих сотрудников. Сразу 42% участников новогоднего опроса rabota.by намерены искать новую работу в 2027-м, еще 26% не исключают такой возможности. А вот точно хотят остаться на нынешнем месте всего 7% опрошенных. Разбираемся, каким для белорусов выдался рабочий год и чего они ждут от следующего.</p><p><a href="https://money.onliner.by/2026/12/18/dozhit-do-otpuska-belorusy">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>«Непущуны» или уступчивые водители — кого на дорогах больше? Опрос (видео)</title>
+      <link>https://auto.onliner.by/go/1280223</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/18/nepushhuny-ili-ustupchivye-voditeli-kogo-na-dorogax-bolshe-opros</guid>
+      <pubDate>Fri, 18 Dec 2026 08:36:47 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/18/nepushhuny-ili-ustupchivye-voditeli-kogo-na-dorogax-bolshe-opros"><img alt="" src="https://content.onliner.by/news/thumbnail/47bc1fe714ce8d35f1d31f57cc396b31.jpg" /></a></p><p>На нашем форуме разгорелось обсуждение: правда ли, что белорусы, увидев чужой поворотник, сразу уступают место в своей полосе? Или, наоборот, включают принципиальных «непущунов»? А начались споры с видео ниже: на нем Chevrolet из Минска перестроился перед автором ролика и начал тормозить (вероятно, из-за того, что замедлялись машины перед ним). <em>«Подрезал на Лобанка», </em>— гласит описание записи. Другие пользователи форума начали ерничать:<em> «Ого, какой триллер от регика».</em>
+</p><p><a href="https://auto.onliner.by/2026/12/18/nepushhuny-ili-ustupchivye-voditeli-kogo-na-dorogax-bolshe-opros">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Тонкий мини-ПК Colorful получил мощный чип Ryzen и видеокарту Radeon RX 9060 XT</title>
+      <link>https://4pda.to/2026/12/18/464617/tonkij_mini_pk_colorful_poluchil_moschnyj_chip_ryzen_i_videokartu_radeon_rx_9060_xt/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464617/tonkij_mini_pk_colorful_poluchil_moschnyj_chip_ryzen_i_videokartu_radeon_rx_9060_xt/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+      <description><![CDATA[Colorful анонсировала компактный компьютер Colorfire M1, в корпусе которого объёмом 8,8 л разместились 12-ядерный процессор AMD Ryzen и дискретная видеокарта Radeon с 16 ГБ видеопамяти. Новинка также получит [...]]]></description>
+    </item>
+    <item>
+      <title>На продажу выставлена старая мельница, превращенная в дом с сауной и джакузи</title>
+      <link>https://realt.onliner.by/go/1148902</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/18/mill-2</guid>
+      <pubDate>Fri, 18 Dec 2026 08:18:34 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/18/mill-2"><img alt="" src="https://content.onliner.by/news/thumbnail/380f5690fe6a856d7cc4ad26913e3da7.jpg" /></a></p><p>В английском графстве Стаффордшир выставили на продажу бывшую ветряную мельницу возрастом более 200 лет, которую после длительного запустения переоборудовали в необычный жилой дом. Объект с четырьмя спальнями, сауной и джакузи оценивается примерно в $1,22 млн, <a href="https://www.thesun.co.uk/money/41420860/windmill-home-market/" target="_blank">сообщает</a> The Sun.</p><p><a href="https://realt.onliner.by/2026/12/18/mill-2">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Оперативная память продолжит дорожать: об этом предупреждает Micron</title>
+      <link>https://tech.onliner.by/go/806196</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/18/operativnaya-pamyat-prodolzhit-dorozhat-ob-etom-preduprezhdaet-micron</guid>
+      <pubDate>Fri, 18 Dec 2026 08:05:22 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/18/operativnaya-pamyat-prodolzhit-dorozhat-ob-etom-preduprezhdaet-micron"><img alt="" src="https://content.onliner.by/news/thumbnail/bb302888cc1659ba1f432a07577a08e1.jpg" /></a></p><p><p>Американская компания Micron Technology уже распродала весь объем высокоскоростной памяти HBM, который планирует выпустить в 2027 году, — цены и объемы поставок были согласованы с заказчиками. Между тем спрос на память для ИИ-инфраструктуры растет быстрее, чем производители успевают наращивать выпуск.</p><p><a href="https://tech.onliner.by/2026/12/18/operativnaya-pamyat-prodolzhit-dorozhat-ob-etom-preduprezhdaet-micron">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>OnePlus представила 140-ваттное зарядное устройство SuperVOOC с тремя портами</title>
+      <link>https://4pda.to/2026/12/18/464619/oneplus_predstavila_140_vattnoe_zaryadnoe_ustrojstvo_supervooc_s_tremya_portami/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464619/oneplus_predstavila_140_vattnoe_zaryadnoe_ustrojstvo_supervooc_s_tremya_portami/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <description><![CDATA[Вслед за новыми смартфонами OnePlus презентовала блок питания SuperVOOC Flash Charger. Аксессуар, рассчитанный на
+одновременную зарядку нескольких устройств, подходит не только для фирменной техники, но [...]]]></description>
+    </item>
+    <item>
+      <title>Белорусский рубль обыграл всех. Свежие курсы валют (обновлено)</title>
+      <link>https://money.onliner.by/go/361215</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/18/dollar-reshil-podeshevet</guid>
+      <pubDate>Fri, 18 Dec 2026 07:36:38 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/18/dollar-reshil-podeshevet"><img alt="" src="https://content.onliner.by/news/thumbnail/442098df79d8ca7c2173c504e7e9be1c.jpg" /></a></p><p>Белорусский рубль решил красиво завершить рабочую неделю. По итогам пятничных торгов наша валюта укрепилась сразу ко всей корзине. Тем временем биткоин за последние сутки подешевел, сейчас находится вблизи отметки $44 843.
+</p><p><a href="https://money.onliner.by/2026/12/18/dollar-reshil-podeshevet">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>FSP анонсировала новые блоки питания со встроенным ИБП</title>
+      <link>https://4pda.to/2026/12/18/464616/fsp_anonsirovala_novye_bloki_pitaniya_so_vstroennym_ibp/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464616/fsp_anonsirovala_novye_bloki_pitaniya_so_vstroennym_ibp/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:30:00 +0000</pubDate>
+      <description><![CDATA[Компания FSP Group представила десктопные блоки питания EnerXCube 450-M и 550-M.Ключевой особенностью новинок стало совмещение основной «профессии» с функцией ИБП на случай внезапного отключения электричества.
+В [...]]]></description>
+    </item>
+    <item>
+      <title>Студент из США cмог раскрыть загадку файлов Эпштейна</title>
+      <link>https://tech.onliner.by/go/806185</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/18/student-iz-ssha-cmog-raskryt-zagadku-fajlov-epshtejna</guid>
+      <pubDate>Fri, 18 Dec 2026 07:19:57 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/18/student-iz-ssha-cmog-raskryt-zagadku-fajlov-epshtejna"><img alt="" src="https://content.onliner.by/news/thumbnail/cbb0ab76a86442f6a660e42d564043bd.jpg" /></a></p><p><p>ИИ восстановил более сотни страниц из архива Эпштейна, которые не смогли собрать следователи ФБР. С такой задачей <a href="https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/" target="_blank">справился</a> 20-летний студент Стэнфорда Тейс Саймониан, использовавший новую модель ChatGPT Astra 6.3. Из 109 страниц с фрагментами уничтоженных документов он получил 182 восстановленных изображения. </p><p><a href="https://tech.onliner.by/2026/12/18/student-iz-ssha-cmog-raskryt-zagadku-fajlov-epshtejna">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>На площади Бангалор новая схема движения. Вместо кольца сделают два Y-образных перекрестка</title>
+      <link>https://auto.onliner.by/go/1280216</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/18/novaya-sxema-dvizheniya-2</guid>
+      <pubDate>Fri, 18 Dec 2026 07:09:51 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/18/novaya-sxema-dvizheniya-2"><img alt="" src="https://content.onliner.by/news/thumbnail/248d94ce9276c1293f0da35c48a67e7b.png" /></a></p><p>В ночь с 19 на 20 декабря на площади Бангалор в Минске серьезно изменится схема движения, сообщает ГАИ Минска. Причина — работы по обустройству третьей линии метро. </p><p><a href="https://auto.onliner.by/2026/12/18/novaya-sxema-dvizheniya-2">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Philips представила 4K-монитор Evnia с матрицей QD-OLED нового поколения</title>
+      <link>https://4pda.to/2026/12/18/464615/philips_predstavila_4k_monitor_evnia_s_matritsej_qd_oled_novogo_pokoleniya/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464615/philips_predstavila_4k_monitor_evnia_s_matritsej_qd_oled_novogo_pokoleniya/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+      <description><![CDATA[Philips расширила линейку
+игровых мониторов Evnia новой моделью 32M4N6801Z. Устройство сочетает высокую
+частоту обновления с точной цветопередачей и расширенным набором геймерских функций.
+Основой [...]]]></description>
+    </item>
+    <item>
+      <title>В Гомеле 18-летний парень травмировал 7-летнюю девочку на батуте. Суд решил, что виноват парк</title>
+      <link>https://people.onliner.by/go/1352605</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/18/na-batute</guid>
+      <pubDate>Fri, 18 Dec 2026 06:51:51 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/18/na-batute"><img alt="" src="https://content.onliner.by/news/thumbnail/c595ce54ca26f38d4e8fa42a40714db5.jpg" /></a></p><p><p dir="ltr">В Гомеле семилетняя девочка пострадала в парке семейного отдыха: во время игры в бассейне с поролоновыми кубиками на нее прыгнул 18-летний парень. Ребенок получил легкие телесные повреждения, в том числе травмы зубов. Мать обратилась в суд и потребовала 15 тысяч рублей компенсации морального вреда. В итоге с парка взыскали 7000 рублей, <a href="https://court.gov.by/ru/gomeljskij/oblastnoj/sud/press_sluzhba/soobscheniya/press_sluzhbi/c741d5f5e38547f6.html" target="_blank">сообщили</a> в суде Центрального района Гомеля.<br /></p>
+</p><p><a href="https://people.onliner.by/2026/12/18/na-batute">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Хотела взять корзинку, а в итоге попала к хирургам. Могилевчанка отсудила у магазина 5000 рублей</title>
+      <link>https://money.onliner.by/go/361197</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/18/xotela-vzyat-korzinku</guid>
+      <pubDate>Fri, 18 Dec 2026 06:50:22 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/18/xotela-vzyat-korzinku"><img alt="" src="https://content.onliner.by/news/thumbnail/f62d472285d6d950551c950c31853012.jpg" /></a></p><p>В 6500 рублей обойдется одному из могилевских магазинов, казалось бы, мелочь — слишком высокая стопка корзин для покупок. Из-за нее одна из посетительниц получила серьезную травму, а разбирательство дошло до апелляционной инстанции.</p><p><a href="https://money.onliner.by/2026/12/18/xotela-vzyat-korzinku">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Энтузиаст исправил проблему драйвера NVIDIA, «убивающую» SSD</title>
+      <link>https://4pda.to/2026/12/18/464614/entuziast_ispravil_problemu_drajvera_nvidia_ubivayuschuyu_ssd/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464614/entuziast_ispravil_problemu_drajvera_nvidia_ubivayuschuyu_ssd/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0000</pubDate>
+      <description><![CDATA[Установка последних версий драйвера GeForce превратилась для геймеров в своего рода лотерею. Хотя бы частично исправить ситуацию взялся разработчик под ником Exostenza: созданная им утилита ограничивает [...]]]></description>
+    </item>
+    <item>
+      <title>Исследователи назвали главное математическое открытие года</title>
+      <link>https://tech.onliner.by/go/806177</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/18/issledovateli-nazvali-glavnoe-matematicheskoe-otkrytie-goda</guid>
+      <pubDate>Fri, 18 Dec 2026 06:13:05 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/18/issledovateli-nazvali-glavnoe-matematicheskoe-otkrytie-goda"><img alt="" src="https://content.onliner.by/news/thumbnail/389874f358da727f4280f78396939deb.jpg" /></a></p><p><p>Главным научным прорывом года было названо влияние искусственного интеллекта на математические исследования. К такому выводу <a href="https://www.science.org/content/article/breakthrough-2026?referrer=https%3A%2F%2Fsnob.ru%2F" target="_blank">пришли</a> эксперты журнала Science. По их словам, одним из ключевых событий стало заявление Anthropic от 20 ноября: штатный математик компании Левент Альпеге представил решение гипотезы Римана — задачи о распределении простых чисел, которая оставалась нерешенной 167 лет.</p><p><a href="https://tech.onliner.by/2026/12/18/issledovateli-nazvali-glavnoe-matematicheskoe-otkrytie-goda">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Rogbid выпустила фитнес-браслет с ЭКГ и крошечным OLED-экраном</title>
+      <link>https://4pda.to/2026/12/18/464613/rogbid_vypustila_fitnes_braslet_s_ekg_i_kroshechnym_oled_ekranom/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464613/rogbid_vypustila_fitnes_braslet_s_ekg_i_kroshechnym_oled_ekranom/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+      <description><![CDATA[Rogbid представила фитнес-трекер Loop Y, который при весе всего 26 граммов получил функцию ЭКГ, миниатюрный OLED-экран и набор датчиков для отслеживания базовых медицинских показателей. Производитель обещает [...]]]></description>
+    </item>
+    <item>
+      <title>Lenovo анонсировала игровой планшет Erazer Y800 со 165-герцевым экраном и двумя SIM</title>
+      <link>https://4pda.to/2026/12/18/464612/lenovo_anonsirovala_igrovoj_planshet_erazer_y800_so_165_gertsevym_ekranom_i_dvumya_sim/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464612/lenovo_anonsirovala_igrovoj_planshet_erazer_y800_so_165_gertsevym_ekranom_i_dvumya_sim/</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:00 +0000</pubDate>
+      <description><![CDATA[Lenovo объявила о готовящемся выпуске компактного планшета Erazer Y800. Устройство получит экран с частотой обновления 165 Гц, поддержку мобильных сетей 5G и возможность совершать обычные телефонные звонки.
+Lenovo [...]]]></description>
+    </item>
+    <item>
+      <title>Премиальный «кастом» iPhone 18 Pro с кожей крокодила оценили в 709 000 рублей</title>
+      <link>https://4pda.to/2026/12/18/464611/premialnyj_kastom_iphone_18_pro_s_kozhej_krokodila_otsenili_v_709_000_rublej/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464611/premialnyj_kastom_iphone_18_pro_s_kozhej_krokodila_otsenili_v_709_000_rublej/</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <description><![CDATA[Caviar представила коллекцию Challenge, в которую вошли четыре дизайнерские версии iPhone 18 Pro и Pro Max. Смартфоны получили отделку из кожи крокодила, необычные расцветки и металлическое покрытие, на [...]]]></description>
+    </item>
+    <item>
+      <title>Инсайд: Samsung Galaxy Z TriFold 2 изменит пропорции, но не способ складывания</title>
+      <link>https://4pda.to/2026/12/18/464610/insajd_samsung_galaxy_z_trifold_2_izmenit_proportsii_no_ne_sposob_skladyvaniya/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464610/insajd_samsung_galaxy_z_trifold_2_izmenit_proportsii_no_ne_sposob_skladyvaniya/</guid>
+      <pubDate>Fri, 18 Dec 2026 04:30:00 +0000</pubDate>
+      <description><![CDATA[По данным The Elec, компания&nbsp;Samsung продолжает экспериментировать с конструкцией смартфонов, складывающихся втрое. Следующий Galaxy Z TriFold станет шире и тоньше, хотя от одной необычной идеи разработчики [...]]]></description>
+    </item>
+    <item>
+      <title>PELADN анонсировала мини-ПК с процессором от Steam Deck</title>
+      <link>https://4pda.to/2026/12/18/464607/peladn_anonsirovala_mini_pk_s_protsessorom_ot_steam_deck/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/18/464607/peladn_anonsirovala_mini_pk_s_protsessorom_ot_steam_deck/</guid>
+      <pubDate>Fri, 18 Dec 2026 03:30:00 +0000</pubDate>
+      <description><![CDATA[Процессор, разработанный для портативной консоли Steam Deck, добрался и до сегмента десктопов. Компания PELADN анонсировала компактный компьютер WO7 с чипом AMD Ryzen 5 7525U, который сохранил архитектуру [...]]]></description>
     </item>
     <item>
       <title>Инсайды #4000: HUAWEI nova 17 SE, vivo X500s и Lenovo Legion 7n</title>
@@ -116,44 +748,11 @@ HUAWEI [...]]]></description>
       <description><![CDATA[Поклонники Mass Effect продолжают бороться за будущее любимой серии, но надежд на возрождение BioWare становится всё меньше. Сооснователь студии Трент Остер рассказал, как продвигаются переговоры о государственной [...]]]></description>
     </item>
     <item>
-      <title>TikTok оштрафовали почти на 2 миллиарда евро. Соцсеть должна отказаться от бесконечной ленты</title>
-      <link>https://tech.onliner.by/go/806114</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/17/tiktok-oshtrafovali-pochti-na-2</guid>
-      <pubDate>Thu, 17 Dec 2026 15:50:28 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/17/tiktok-oshtrafovali-pochti-na-2"><img alt="" src="https://content.onliner.by/news/thumbnail/7fd6ad0311bd9a8f847f3c66176cb5f9.jpg" /></a></p><p>Еврокомиссия оштрафовала TikTok на 1,9 млрд евро за функции, которые, по мнению регулятора, вызывают зависимость у пользователей. Теперь соцсети предстоит серьезно пересмотреть устройство приложения, сообщает Politico.</p><p><a href="https://tech.onliner.by/2026/12/17/tiktok-oshtrafovali-pochti-na-2">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
       <title>Обзор TCL 75X11L: суперквантовый флагман</title>
       <link>https://4pda.to/2026/12/17/464513/obzor_tcl_75x11l_superkvantovyj_flagman/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/17/464513/obzor_tcl_75x11l_superkvantovyj_flagman/</guid>
       <pubDate>Thu, 17 Dec 2026 15:30:00 +0000</pubDate>
       <description><![CDATA[Контроль светового потока в телевизорах — одна из ключевых задач для разработчиков. Но что мы видим сейчас? В одном экране 2000 зон локального затемнения, в другом 5000, а в третьем вообще более 10 000 [...]]]></description>
-    </item>
-    <item>
-      <title>Spotify погасил долги перед налоговой. Блокировки не будет</title>
-      <link>https://tech.onliner.by/go/806105</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/17/spotify-pogasil-dolgi-pered-nalogovoj-blokirovki-ne-budet</guid>
-      <pubDate>Thu, 17 Dec 2026 15:29:23 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/17/spotify-pogasil-dolgi-pered-nalogovoj-blokirovki-ne-budet"><img alt="" src="https://content.onliner.by/news/thumbnail/04c875467be0964b6cbff1ea074fc2c5.png" /></a></p><p>Хорошие новости для белорусских пользователей Spotify: музыкальный стриминговый сервис погасил задолженность по НДС перед бюджетом нашей страны. Об этом сообщили в Министерстве по налогам и сборам.</p><p><a href="https://tech.onliner.by/2026/12/17/spotify-pogasil-dolgi-pered-nalogovoj-blokirovki-ne-budet">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>Поехали на дискотеку: пьяный мужчина передал ключи от авто подростку. Все закончилось трагедией</title>
-      <link>https://auto.onliner.by/go/1280185</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/17/peredal-klyuchi-podrostku</guid>
-      <pubDate>Thu, 17 Dec 2026 15:26:23 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/17/peredal-klyuchi-podrostku"><img alt="" src="https://content.onliner.by/news/thumbnail/c6d50cac2d0437db81b0ab661d37e1e5.jpg" /></a></p><p>В июне молодой человек во дворе дома встретил отца своего бывшего одноклассника. Мужчина был пьяный и не понимал, что перед ним стоит знакомый его сына. У подростка не было водительских прав, но он попросил «покататься» на автомобиле. Мужчина согласился и отдал ему ключи от машины жены, которая была на отдыхе за границей. </p><p><a href="https://auto.onliner.by/2026/12/17/peredal-klyuchi-podrostku">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Ученые назвали самую важную пищевую привычку, которую не соблюдает 99% людей в мире</title>
-      <link>https://tech.onliner.by/go/806095</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/17/99-lyudej-pitaetsya-nepravilno</guid>
-      <pubDate>Thu, 17 Dec 2026 15:15:19 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/17/99-lyudej-pitaetsya-nepravilno"><img alt="" src="https://content.onliner.by/news/thumbnail/1952ad75ce32bf34a802d9f8830ad082.jpg" /></a></p><p><p dir="ltr">Международная группа из более чем 1500 медицинских исследователей провели «всеобъемлющий» <a href="https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(26)00254-9/fulltext" target="_blank">анализ</a> пищевых привычек людей из 204 стран и территорий за несколько десятилетий. Они выяснили, что менее 1% взрослых во всем мире съедают даже относительно скромные 345 граммов фруктов в день — количество, которое может существенно снизить риск развития неинфекционных заболеваний. Исследователи настоятельно призывают всех нас есть больше фруктов.<br /></p>
-</p><p><a href="https://tech.onliner.by/2026/12/17/99-lyudej-pitaetsya-nepravilno">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
     </item>
     <item>
       <title>Samsung Galaxy S27 получит специальную версию процессора Snapdragon</title>
@@ -165,15 +764,6 @@ HUAWEI [...]]]></description>
 тактовой [...]]]></description>
     </item>
     <item>
-      <title>Это рентген-снимок знакомого вам существа. Догадаетесь какого?</title>
-      <link>https://tech.onliner.by/go/806084</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/17/rentgen</guid>
-      <pubDate>Thu, 17 Dec 2026 14:32:41 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/17/rentgen"><img alt="" src="https://content.onliner.by/news/thumbnail/d70286ac863223412f0c22c74a3b9846.jpg" /></a></p><p>Пользовательница Threads опубликовала в соцсети фотографию знакомого всем существа. У фото есть подпись, которая не оставляет места тайне, однако мы предлагаем вам угадать, кто изображен на снимке (ответ есть под спойлером, если будет сложно). В комментариях ветки, набравшей более 358 тыс. просмотров, пользователи делятся другими подобными снимками.
-</p><p><a href="https://tech.onliner.by/2026/12/17/rentgen">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
       <title>Для полноценного поиска в Google теперь требуется аккаунт</title>
       <link>https://4pda.to/2026/12/17/464560/dlya_polnotsennogo_poiska_v_google_teper_trebuetsya_akkaunt/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/17/464560/dlya_polnotsennogo_poiska_v_google_teper_trebuetsya_akkaunt/</guid>
@@ -182,169 +772,6 @@ HUAWEI [...]]]></description>
 вошедшие в учётную запись, теперь могут просматривать только первые три
 страницы результатов поиска. О новом ограничении сообщили в сети, однако сама
 компания пока никак не комментировала [...]]]></description>
-    </item>
-    <item>
-      <title>Honor и ARRI создадут лабораторию для развития мобильной киносъёмки</title>
-      <link>https://4pda.to/2026/12/17/464581/honor_i_arri_sozdadut_laboratoriyu_dlya_razvitiya_mobilnoj_kinosyomki/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464581/honor_i_arri_sozdadut_laboratoriyu_dlya_razvitiya_mobilnoj_kinosyomki/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:15:00 +0000</pubDate>
-      <description><![CDATA[Honor и немецкий производитель кинокамер и оборудования&nbsp;для съёмок ARRI расширяют сотрудничество. Компании представили совместную исследовательскую лабораторию, которая займётся развитием технологий [...]]]></description>
-    </item>
-    <item>
-      <title>Конфеты с шампанским и коктейль с пряником. Топ-12 новинок перед Новым годом</title>
-      <link>https://money.onliner.by/go/361106</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/17/ktejl-s-pryanikom-top-12-novinok-pered-novym-godom</guid>
-      <pubDate>Thu, 17 Dec 2026 14:08:13 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/17/ktejl-s-pryanikom-top-12-novinok-pered-novym-godom"><img alt="" src="https://content.onliner.by/news/thumbnail/f031b0ebdde60e951afd7316231a90e7.jpg" /></a></p><p>Перед Новым годом у белорусских производителей много новинок, в том числе праздничных — конфеты со вкусом шампанского и коктейлей, молочный коктейль с пряничными нотками, мясные деликатесы. Собрали продукты, которые недавно появились в продаже.
-</p><p><a href="https://money.onliner.by/2026/12/17/ktejl-s-pryanikom-top-12-novinok-pered-novym-godom">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>На продажу выставлена целая улица. Обещают доход в $235 тысяч в год</title>
-      <link>https://realt.onliner.by/go/1148748</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/17/na-prodazhu-vystavlena-3</guid>
-      <pubDate>Thu, 17 Dec 2026 14:07:45 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/17/na-prodazhu-vystavlena-3"><img alt="" src="https://content.onliner.by/news/thumbnail/6dc556df5bf9d4a87225cff6878ffaef.jpg" /></a></p><p>Редкий лот появился на рынке недвижимости в британском Восточном Сассексе. Инвесторам предлагают приобрести сразу всю улицу, состоящую из 10 отдельных домов. Торги должны состояться уже через несколько дней, <a href="Редкий лот появился на рынке недвижимости в британском Восточном Сассексе. Инвесторам предлагают приобрести сразу всю улицу, состоящую из 10 отдельных домов. Торги должны состояться уже через несколько дней, пишет The Sun. Речь идет о застройке на Windmill Close неподалеку от центра городка Истборн. Девять домов уже сданы в аренду, а один пока остается свободным. Общая стоимость лота оценивается в $3,6–3,75 млн. По данным аукционного дома Clive Emson, нынешний арендный доход составляет $177 тыс.. Если найти арендаторов для последнего пустующего дома, потенциальная выручка может вырасти до $236 тыс. Комплекс занимает участок площадью 0,43 га и включает в общей сложности 30 спален и 10 ванных комнат. Все дома построены по схожей схеме: это отдельно стоящие двухэтажные здания с тремя спальнями, передним и задним садами, а также общей парковкой. Дополнительным преимуществом считается расположение. Объект находится рядом с транспортными маршрутами, связывающими Истборн с Брайтоном, Гастингсом и другими городами южного побережья Англии. Эксперты рынка считают, что для инвестора это может быть интересный объект с уже работающим денежным потоком. При этом потенциал заключается не столько в реконструкции территории, сколько в постепенном повышении доходности существующего жилья. По словам представителя агентства Walton Cooper Саймона Кокса, снос домов ради нового строительства вряд ли имеет экономический смысл. Как он отметил, пока существующие здания приносят доход, начинать проект с их уничтожения означало бы создавать убытки еще до начала застройки." target="_blank">пишет</a> The Sun.</p><p><a href="https://realt.onliner.by/2026/12/17/na-prodazhu-vystavlena-3">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>«Нечто захватывающее». Астрономы зафиксировали неожиданный радиосигнал от соседей по галактике</title>
-      <link>https://tech.onliner.by/go/806073</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/17/astronomy-zafiksirovali-neozhidannyj-radiosignal</guid>
-      <pubDate>Thu, 17 Dec 2026 14:05:47 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/17/astronomy-zafiksirovali-neozhidannyj-radiosignal"><img alt="" src="https://content.onliner.by/news/thumbnail/468e7d0316c6f68941e93c9e51dbd3d2.jpg" /></a></p><p><p dir="ltr">Ученые обнаружили любопытный сигнал от очень близкой к нам звезды GJ 725A. Это красный карлик, расположенный всего в 11,5 светового год от Земли. Вокруг него обращается как минимум одна планета, и теперь ученые <a href="https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html" target="_blank">подтверждают</a>, что это самое низкочастотное обнаружение звездной системы за пределами нашей.<br /></p>
-</p><p><a href="https://tech.onliner.by/2026/12/17/astronomy-zafiksirovali-neozhidannyj-radiosignal">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>Названы системные требования ремейка Persona 4 Revival. Они удивляют</title>
-      <link>https://4pda.to/2026/12/17/464580/nazvany_sistemnye_trebovaniya_remejka_persona_4_revival_oni_udivlyayut/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464580/nazvany_sistemnye_trebovaniya_remejka_persona_4_revival_oni_udivlyayut/</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-      <description><![CDATA[В своё время для знакомства с Persona 4 хватало возможностей PlayStation 2, а вот её осовремененная версия оказалась весьма требовательна к железу. Atlus обновила страничку Persona 4 Revival в Steam, так [...]]]></description>
-    </item>
-    <item>
-      <title>Минувшим летом в Вязьме за «аморальное поведение» убили белоруса</title>
-      <link>https://people.onliner.by/go/1352470</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/17/minuvshim-letom-v-vyazme-za-amoralnoe-povedenie-ubili-belorusa</guid>
-      <pubDate>Thu, 17 Dec 2026 13:41:08 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/17/minuvshim-letom-v-vyazme-za-amoralnoe-povedenie-ubili-belorusa"><img alt="" src="https://content.onliner.by/news/thumbnail/8182009886d4e220959a16241651097c.jpg" /></a></p><p>Минувшим летом в Вязьме убили гражданина Беларуси. На днях Вяземский районный суд Смоленской области <a href="https://vyazma.sml.sudrf.ru/modules.php?name=press_dep&amp;op=1&amp;did=147" target="_blank">вынес приговор</a> 48-летнему местному жителю.</p><p><a href="https://people.onliner.by/2026/12/17/minuvshim-letom-v-vyazme-za-amoralnoe-povedenie-ubili-belorusa">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>OnePlus Turbo 7 Pro получил мощную начинку и уникальный чехол-кулер в комплекте</title>
-      <link>https://4pda.to/2026/12/17/464585/oneplus_turbo_7_pro_poluchil_moschnuyu_nachinku_i_unikalnyj_chekhol_kuler_v_komplekte/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464585/oneplus_turbo_7_pro_poluchil_moschnuyu_nachinku_i_unikalnyj_chekhol_kuler_v_komplekte/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:20:00 +0000</pubDate>
-      <description><![CDATA[OnePlus представила новую серию смартфонов Turbo 7, рассчитанных на любителей мобильных игр и тех, кому важна автономность. Старшая модель Turbo 7 Pro получила мощный процессор и уникальный аксессуар для [...]]]></description>
-    </item>
-    <item>
-      <title>Marathon ждёт масштабная перезагрузка. Игра станет условно-бесплатной</title>
-      <link>https://4pda.to/2026/12/17/464577/marathon_zhdyot_masshtabnaya_perezagruzka_igra_stanet_uslovno_besplatnoj/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464577/marathon_zhdyot_masshtabnaya_perezagruzka_igra_stanet_uslovno_besplatnoj/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:15:00 +0000</pubDate>
-      <description><![CDATA[Похоже, эксперимент с бесплатной неделей в Marathon дал Bungie пищу для ума. Студия решила больше не ограничиваться временными акциями и готовит отдельное издание шутера, за знакомство с которым не придётся [...]]]></description>
-    </item>
-    <item>
-      <title>Праздник к нам приедет! Общественный транспорт Минска украсили к Новому году</title>
-      <link>https://auto.onliner.by/go/1280126</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/17/prazdnik-k-nam-priedet</guid>
-      <pubDate>Thu, 17 Dec 2026 13:07:23 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/17/prazdnik-k-nam-priedet"><img alt="" src="https://content.onliner.by/news/thumbnail/17c7ce3745a4b67d00f689621c9ac8b2.jpg" /></a></p><p>Шестой час утра, транспортный парк №1 в Минске. Автобусы и электробусы готовятся выходить на маршруты: чистые, нарядные, праздничные. На этой неделе одновременно с главной елкой страны новогодняя иллюминация зажглась и на общественном транспорте.
-</p><p><a href="https://auto.onliner.by/2026/12/17/prazdnik-k-nam-priedet">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>«Можно решить в уме за 30 секунд». Сложная на вид задачка заинтересовала юзеров соцсети</title>
-      <link>https://tech.onliner.by/go/806058</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/17/slozhnaya-na-vid-zadachka</guid>
-      <pubDate>Thu, 17 Dec 2026 13:02:41 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/17/slozhnaya-na-vid-zadachka"><img alt="" src="https://content.onliner.by/news/thumbnail/38a03fc66a9f7aaeb92d1b28ddfb9b1b.jpg" /></a></p><p><p dir="ltr">Репетитор по математике <a href="https://www.threads.com/@math_mastery5/post/DhAqqZqk7JI" target="_blank">предложила</a> пользователям Threads размять мозги и решить на первый взгляд непростую задачку со степенями. Однако, как уверяет автор поста, уравнение «можно решить в уме за тридцать секунд», несмотря на то, что выглядит оно грозно. А вы справитесь?<br /></p>
-</p><p><a href="https://tech.onliner.by/2026/12/17/slozhnaya-na-vid-zadachka">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>GIGABYTE показала тонкий ноутбук AORUS Master с неанонсированным чипом Intel</title>
-      <link>https://4pda.to/2026/12/17/464576/gigabyte_pokazala_tonkij_noutbuk_aorus_master_s_neanonsirovannym_chipom_intel/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464576/gigabyte_pokazala_tonkij_noutbuk_aorus_master_s_neanonsirovannym_chipom_intel/</guid>
-      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
-      <description><![CDATA[GIGABYTE опубликовала короткий тизер нового игрового ноутбука в линейке AORUS Master. Компания обещает тонкий корпус без компромиссов в плане производительности, а внутри у него будут ещё не вышедшие процессоры [...]]]></description>
-    </item>
-    <item>
-      <title>На следующей неделе будут большие выходные. Напоминаем, сколько их в 2027-м</title>
-      <link>https://money.onliner.by/go/361090</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/17/na-sleduyushhej-nedele-budut-bolshie-vyxodnye-napominaem-skolko-ix-v-2027-m</guid>
-      <pubDate>Thu, 17 Dec 2026 12:53:51 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/17/na-sleduyushhej-nedele-budut-bolshie-vyxodnye-napominaem-skolko-ix-v-2027-m"><img alt="" src="https://content.onliner.by/news/thumbnail/60204c04590cacbca2a76903b862fb11.jpg" /></a></p><p>Наконец, дождались: с 25 по 27 декабря белорусов ждут большие выходные. Никаких отработок и переносов при этом не будет.
-</p><p><a href="https://money.onliner.by/2026/12/17/na-sleduyushhej-nedele-budut-bolshie-vyxodnye-napominaem-skolko-ix-v-2027-m">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Vivo V80 FE получил три камеры Zeiss по 50 Мп и аккумулятор на 7000 мАч</title>
-      <link>https://4pda.to/2026/12/17/464566/vivo_v80_fe_poluchil_tri_kamery_zeiss_po_50_mp_i_akkumulyator_na_7000_mach/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464566/vivo_v80_fe_poluchil_tri_kamery_zeiss_po_50_mp_i_akkumulyator_na_7000_mach/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:45:00 +0000</pubDate>
-      <description><![CDATA[Бренд vivo расширил линейку
-смартфонов V80 моделью FE с акцентом на фотосъёмку и автономность. Смартфон
-оснащён тремя 50-мегапиксельными камерами с настройками Zeiss, а за питание
-отвечает аккумулятор [...]]]></description>
-    </item>
-    <item>
-      <title>Тактическая игра Marvel&amp;#039;s Midnight Suns от авторов XCOM лишилась Denuvo</title>
-      <link>https://4pda.to/2026/12/17/464579/takticheskaya_igra_marvel_039_s_midnight_suns_ot_avtorov_xcom_lishilas_denuvo/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464579/takticheskaya_igra_marvel_039_s_midnight_suns_ot_avtorov_xcom_lishilas_denuvo/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:30:00 +0000</pubDate>
-      <description><![CDATA[2022 год&nbsp;выдался не самым удачным для Firaxis Games: её эксперимент с супергероями Marvel собрал неплохие оценки прессы и геймеров, но не оправдал коммерческих ожиданий. Теперь же у Marvel's Midnight [...]]]></description>
-    </item>
-    <item>
-      <title>«На красный да в лоб». Странное поведение на дороге продемонстрировал водитель (видео)</title>
-      <link>https://auto.onliner.by/go/1280154</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/17/na-krasnyj-da-v-lob</guid>
-      <pubDate>Thu, 17 Dec 2026 12:17:18 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/17/na-krasnyj-da-v-lob"><img alt="" src="https://content.onliner.by/news/thumbnail/b9daa526fb782da94c5afa8a6993471d.png" /></a></p><p>Иногда можно объяснить, почему водитель поступает так, а не иначе: есть видимые причины, но порой сложно понять мотивы такого поведения. Такая ситуация случилась с одним из пользователей нашего форума.</p><p><a href="https://auto.onliner.by/2026/12/17/na-krasnyj-da-v-lob">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Можно ли украшать подъезд гирляндами? Ответили в Министерстве ЖКХ</title>
-      <link>https://realt.onliner.by/go/1148765</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/17/mozhno-li-ukrashat-podezd-girlyandami-otvetili-v-ministerstve-zhkx</guid>
-      <pubDate>Thu, 17 Dec 2026 12:16:59 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/17/mozhno-li-ukrashat-podezd-girlyandami-otvetili-v-ministerstve-zhkx"><img alt="" src="https://content.onliner.by/news/thumbnail/d374c1e7aeaf4bec34c2fa1450e088b0.jpg" /></a></p><p><p dir="ltr">В Министерстве жилищно-коммунального хозяйства <a href="https://t.me/c/1939968939/919" target="_blank">объяснили</a>, можно ли декорировать подъезды гирляндами к Новому году и не нарваться при этом на проблемы и даже штраф. Как уточнили в ведомстве, прямого запрета на праздничное оформление подъездов в законодательстве нет, а сами по себе украшения на окнах нарушением не считаются. Тем не менее кое-какие правила соблюдать все-таки придется.<br /></p>
-</p><p><a href="https://realt.onliner.by/2026/12/17/mozhno-li-ukrashat-podezd-girlyandami-otvetili-v-ministerstve-zhkx">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>«Одной стрелочки не хватает». Водитель обратил внимание на противоречие на перекрестке</title>
-      <link>https://auto.onliner.by/go/1280157</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/17/strelochki-ne-xvataet</guid>
-      <pubDate>Thu, 17 Dec 2026 12:11:07 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/17/strelochki-ne-xvataet"><img alt="" src="https://content.onliner.by/news/thumbnail/3a60e54dd1b31b34c512ecf3faf1e6fb.jpg" /></a></p><p>Поворот с улицы Орловской на улицу Лили Карастояновой в Минске. Весь этот район сейчас переживает масштабные стройки: с одной стороны метро, с другой — застраивается «Северный Берег». Движение идет, но кое-где возникают трудности.</p><p><a href="https://auto.onliner.by/2026/12/17/strelochki-ne-xvataet">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>LG анонсировала сверхъяркий 45-дюймовый изогнутый игровой OLED-монитор</title>
-      <link>https://4pda.to/2026/12/17/464574/lg_anonsirovala_sverkhyarkij_45_dyujmovyj_izognutyj_igrovoj_oled_monitor/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464574/lg_anonsirovala_sverkhyarkij_45_dyujmovyj_izognutyj_igrovoj_oled_monitor/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:10:00 +0000</pubDate>
-      <description><![CDATA[На предстоящей выставке CES 2027 компания LG покажет следующее поколение игрового монитора UltraGear evo GX9 (45GX950C) с изогнутым OLED-экраном. Новинка получит встроенного ИИ-помощника, способного анализировать [...]]]></description>
-    </item>
-    <item>
-      <title>«Мстители: Доктор Дум» стал худшим фильмом Marvel</title>
-      <link>https://tech.onliner.by/go/806020</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/17/mstiteli-doktor-dum-stal-samym-xudshim-filmom-marvel</guid>
-      <pubDate>Thu, 17 Dec 2026 12:07:03 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/17/mstiteli-doktor-dum-stal-samym-xudshim-filmom-marvel"><img alt="" src="https://content.onliner.by/news/thumbnail/ac7e3a97aff6d37e7ebbac4e643fb6c2.jpg" /></a></p><p><p dir="ltr">Рейтинг фильма «Мстители: Доктор Дум» на портале Rotten Tomatoes, основанный на двух сотнях рецензий, <a href="https://www.rottentomatoes.com/m/avengers_doomsday" target="_blank">опустился</a> до 44%. Согласно <a href="https://editorial.rottentomatoes.com/guide/all-marvel-cinematic-universe-movies-ranked/" target="_blank">данным</a> агрегатора отзывов, это наихудший показатель среди всех 39 картин киновселенной Marvel. Примерно на таком же уровне оценили ленты «Человек-муравей и Оса: Квантомания» (2023) и «Капитан Америка: Новый мир» (2025).<br /></p>
-</p><p><a href="https://tech.onliner.by/2026/12/17/mstiteli-doktor-dum-stal-samym-xudshim-filmom-marvel">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>Squadron 42 наконец выходит — эпохальный долгострой получил дату релиза [ВИДЕО]</title>
-      <link>https://4pda.to/2026/12/17/464573/squadron_42_nakonets_vykhodit_epokhalnyj_dolgostroj_poluchil_datu_reliza_video/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464573/squadron_42_nakonets_vykhodit_epokhalnyj_dolgostroj_poluchil_datu_reliza_video/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <description><![CDATA[Годы идут, а Star Citizen всё ещё в разработке, как и её одиночный спин-офф Squadron 42. Впрочем, последний наконец-то обзавёлся твёрдой и чёткой датой релиза.
-[youtube=D2PJzlonUYw:640:360:::0]
-Cloud [...]]]></description>
     </item>
     <item>
       <title>FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes</title>
@@ -376,97 +803,6 @@ Cloud [...]]]></description>
 <p>Apart from the Plus membership, here are a few more ways you can help:</p><ul><li>Make a one-time donation on <a href="https://ko-fi.com/itsfoss">Ko-fi</a>.</li><li>Get the Pro version of <a href="https://tuxdle.com">Tuxdle</a> (fun daily Linux puzzle games to start your day and test your knowledge).</li><li>Buy something you actually need from our <a href="https://itsfoss.com/deals/">deals page</a>. Some offers were negotiated just for It's FOSS readers, and we earn a small commission at no extra cost to you.</li></ul><p>There are <a href="https://itsfoss.com/support-us/">more ways to help</a>, and many of them don't cost anything. Any help is much appreciated.</p><p>Merry Christmas (we're already past mid-December, so it's time to get festive) and thank you for your continued support.</p><h2 id="%F0%9F%93%B0-linux-news-this-week">&#128240; Linux News this week</h2><p><a href="https://itsfoss.com/news/linux-mint-27-features/">Linux Mint 27</a> should be released any time now. It may already be out by the time you read this newsletter. There should be an upgrade path from Mint 22 to 27, and I'll share it in a separate tutorial soon.</p><p><a href="https://ref.wisprflow.ai/its-foss-linux">Wispr Flow</a> is perhaps the biggest and most popular AI speech-to-text tool, and it's now <a href="https://ref.wisprflow.ai/its-foss-linux">available on Linux</a>. It's NOT open source, but it's still good to see big brands bringing their software to Linux. This way, fewer people will complain, "But Linux doesn't have the application I use on Windows."</p><p>Remember <a href="https://itsfoss.com/pond-early-preview/">Pond</a>, the beautiful new distro? It has launched <a href="https://itsfoss.com/news/vaur-aur-alternative/">VAUR, an AI-vetted AUR replacement</a>. Lately, the AUR has been hit hard by attackers pushing malicious packages. VAUR can be used on other Arch-based distros, too.</p><p>Erich Eickmeyer, technical lead for Ubuntu Studio and Edubuntu, has left Ubuntu <a href="https://itsfoss.com/news/ubuntu-studio-edubuntu-project-lead-leaves/">after a dispute</a> over how the code of conduct was enforced.</p><p>Encrypted Tuta Drive <a href="https://itsfoss.com/news/tuta-drive-public-beta/">has moved from closed to public beta</a> for paid Legend and Unlimited subscribers. Files can be shared by link, with optional passwords, expiry dates, or revocation, and Tuta Mail can attach Drive files to emails.</p><p>OpenFreeMap maintainer Zsolt Ero says a $1,000 one-time GitHub Sponsors donation <a href="https://itsfoss.com/news/github-sponsors-one-time-donation-bug/">reached him as $60</a>. He estimates that about $5,400 in one-time sponsorships was kept as fees.</p><p>Some other news in brief. &#9202;&#65039;</p><ul><li><a href="https://itsfoss.com/news/superpod-os-openeuler/">SuperPoD OS</a>, an open source project from openEuler, lets machines share memory for large AI jobs.</li><li>VirtualBox development is slowing, and <a href="https://itsfoss.com/news/virtualbox-development-slowdown/">two key developers appear to have left</a>.</li><li>Organizations <a href="https://itsfoss.com/news/collabora-office-desktop-enterprise/">can now buy paid enterprise support</a> for Collabora Office for Desktop on Linux, Windows, and macOS.</li><li><a href="https://itsfoss.com/news/slax-2026-13-release/">Slax 2026.13</a> lets you encrypt the changes saved to a USB stick, including files, apps, settings, and saved states.</li></ul><h2 id="%F0%9F%A7%A0-what-we%E2%80%99re-thinking-about">&#129504; What We&rsquo;re Thinking About</h2><p>A <a href="https://itsfoss.com/news/french-organizations-jira-confluence-alternative/">coalition of French organizations</a> is building a European alternative to Jira and Confluence, and 12 organizations have signed to co-fund it. Digital Soverignity movement in full swing.</p><h2 id="%F0%9F%A7%AE-linux-tips-tutorials-and-learnings">&#129518; Linux Tips, Tutorials, and Learnings</h2><p>Your mouse cursor is the thing you look at most, yet many Linux users never change it. We have <a href="https://itsfoss.com/cursor-themes-linux/">rounded up cursor themes</a> that range from minimal to playful, including Pok&eacute;mon and Splatoon 3.</p><p>Christmas is almost here so why not give your Linux system a festive makeover? From falling snowflakes to Christams tree in the terminal, <a href="https://itsfoss.com/christmas-linux-wallpaper/">here are several tweaks you can use</a>.</p><p>And if you use ssh to log into several servers, you should <a href="https://linuxhandbook.com/ssh-config-file/">utilize the config feature of ssh</a>. It saves a lot of time that goes in looking for the host details and typing them on your own.</p><h2 id="%F0%9F%91%B7-homelab-and-hardware-corner">&#128119; Homelab and Hardware Corner</h2><p>The <a href="https://itsfoss.com/terramaster-d4-321-review/">TerraMaster D4-321</a> works on Linux without drivers or setup, running at full 10Gbps. It is a 4-bay USB enclosure for SATA drives, and each drive shows up as a separate disk since there is no RAID.</p><p>Source? I tested it myself! &#129299;</p><p>Keeping heart rate, sleep, location, and notification data away from a company <a href="https://itsfoss.com/open-source-smartwatches/">is the appeal of open source smartwatches</a>. The cost is effort, since many need firmware flashing, missing features, or DIY assembly.</p><h2 id="%E2%9C%A8-apps-and-projects-highlights">&#10024; Apps and Projects Highlights</h2><p><a href="https://itsfoss.com/rubyos/">RubyOS</a>, a hobby operating system with its own desktop and network stack, runs in a browser or as a virtual machine.</p><p>Portable Markdown is <a href="https://itsfoss.com/news/portable-markdown-document-format/">an early 0.1 draft</a> that aims to give plain-text Markdown files the same layout on every computer.</p><h2 id="%F0%9F%93%BD%EF%B8%8F-videos-for-you">&#128253;&#65039; Videos for You</h2><p>An old video, explaining a classic confusion that still baffles new Ubuntu/Debian users: what's the <a href="https://www.youtube.com/watch?v=tNT9Hm8fpOA">difference between apt update and apt upgrade</a>.</p><figure class="kg-card kg-embed-card"></figure><div class="kg-card kg-button-card kg-align-center"><a class="kg-btn kg-btn-accent" href="https://www.youtube.com/@itsfoss">Subscribe to It's FOSS YouTube Channel</a></div><h2 id="%F0%9F%92%A1-quick-handy-tip">&#128161; Quick Handy Tip</h2><figure class="kg-card kg-image-card"><img alt="cursor size gnome tip" class="kg-image" height="723" src="https://itsfoss.com/content/images/2026/12/cursor_size_gnome.png" width="1157" /></figure><p>If you find the mouse cursor too small to spot easily, GNOME lets you increase its size from the <em>Settings</em> app.</p><p>Go to <strong>Settings &rarr; Accessibility &rarr; Seeing &rarr; Cursor Size</strong> and choose a size that works for you. You can preview the change right away, so keep adjusting until the cursor is comfortable to see without getting in your way.</p><div class="kg-card kg-callout-card kg-callout-card-blue"><div class="kg-callout-emoji">&#128203;</div><div class="kg-callout-text">Shape the future of It's FOSS with your feedback. Please <a href="https://opnform.com/forms/its-foss-reader-survey-2026-ovihq1" rel="noreferrer">take the annual survey</a> and let me know what we should do more in 2027.</div></div><h2 id="%F0%9F%8E%8B-fun-in-the-fossverse">&#127883; Fun in the FOSSverse</h2><p>Play <a href="https://itsfoss.com/quiz/christmas/">Christmas-themed quizzes and puzzles</a>.</p><p>Little did Greg, the second in command of Linux kernel project, or even other people know. &#129335;&zwj;&#9794;&#65039;&#128039;</p><figure class="kg-card kg-image-card"><img alt="" class="kg-image" height="1592" src="https://itsfoss.com/content/images/2026/12/meme818.jpg" width="1440" /></figure><h2 id="%F0%9F%93%86-trivia-bit">&#128198; <strong>Trivia Bit</strong></h2><p>What if your longest-lasting backup didn't need a computer? Kodak <a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/">is returnin</a>g to <a href="https://www.britannica.com/technology/microfilm">microfilm</a> production, with new film designed to preserve records for up to 500 years.</p><p>The products will be available worldwide in 2027, offering an offline alternative to digital archives.</p><p><strong><em>Keep on supporting It's FOSS!</em></strong> &#128516;</p>
 <img height="1" src="https://feed.itsfoss.com/link/24361/17571689.gif" width="1" />]]></description>
       <category>Newsletter ✉️</category>
-    </item>
-    <item>
-      <title>Ковры по рублю? Что происходит у «Витебских ковров» перед ярмаркой</title>
-      <link>https://money.onliner.by/go/360605</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/17/kovry-po-rublyu-chto-proisxodit-u-vitebskix-kovrov-pered-yarmarkoj</guid>
-      <pubDate>Thu, 17 Dec 2026 11:42:31 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/17/kovry-po-rublyu-chto-proisxodit-u-vitebskix-kovrov-pered-yarmarkoj"><img alt="" src="https://content.onliner.by/news/thumbnail/a24b6f4d79fe31c21232f958980dd7ac.jpg" /></a></p><p>Ярмарка «Витебских ковров» формально стартует 18 декабря, но люди уже приходят за покупками. Мы посмотрели, что происходит на третьем этаже «Першага Гандлевага» и что пишут в соцсетях.
-</p><p><a href="https://money.onliner.by/2026/12/17/kovry-po-rublyu-chto-proisxodit-u-vitebskix-kovrov-pered-yarmarkoj">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>В Беларуси меняют правила содержания отловленных животных. Вот что нужно знать</title>
-      <link>https://people.onliner.by/go/1352341</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/17/v-belarusi-menyayut-pravila-soderzhaniya-otlovlennyx-zhivotnyx-vot-chto-nuzhno-znat</guid>
-      <pubDate>Thu, 17 Dec 2026 11:30:06 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/17/v-belarusi-menyayut-pravila-soderzhaniya-otlovlennyx-zhivotnyx-vot-chto-nuzhno-znat"><img alt="" src="https://content.onliner.by/news/thumbnail/704fdd57e5e51b5d446f59f4f417c71d.jpg" /></a></p><p>
-В Беларуси планируют изменить сроки содержания отловленных собак и кошек в пунктах временного содержания. Животных с регистрационными жетонами или чипами смогут держать там до 30 дней, а тех, у кого нет средств идентификации, — не менее 30 дней.
-</p><p><a href="https://people.onliner.by/2026/12/17/v-belarusi-menyayut-pravila-soderzhaniya-otlovlennyx-zhivotnyx-vot-chto-nuzhno-znat">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>В Гомеле девушка исчезла из гостиничного номера, пока мужчина был в душе. Ее судили</title>
-      <link>https://money.onliner.by/go/360969</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/17/v-gomele-devushka-ischezla-iz-gostinichnogo-nomera-poka-muzhchina-byl-v-dushe-ee-sudili</guid>
-      <pubDate>Thu, 17 Dec 2026 11:12:34 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/17/v-gomele-devushka-ischezla-iz-gostinichnogo-nomera-poka-muzhchina-byl-v-dushe-ee-sudili"><img alt="" src="https://content.onliner.by/news/thumbnail/79bf3206c5eea2f1872366daec8d1c1d.jpg" /></a></p><p>В Гомеле 22-летняя девушка и ее знакомый обманули россиянина на 12 тысяч российских рублей (чуть больше 450 белорусских). Мужчина рассчитывал на интимную встречу, но остался один в гостиничном номере.
-</p><p><a href="https://money.onliner.by/2026/12/17/v-gomele-devushka-ischezla-iz-gostinichnogo-nomera-poka-muzhchina-byl-v-dushe-ee-sudili">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Ноутбуки GIGABYTE: как не потеряться в модельном ряду?</title>
-      <link>https://4pda.to/2026/12/17/463796/noutbuki_gigabyte_kak_ne_poteryatsya_v_modelnom_ryadu/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/463796/noutbuki_gigabyte_kak_ne_poteryatsya_v_modelnom_ryadu/</guid>
-      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
-      <description><![CDATA[У GIGABYTE сейчас несколько игровых семейств, и с первого взгляда различия между ними не всегда очевидны. RTX 5070 можно встретить и в GAMING, и в AERO, RTX 5080 — и в GAMING PRO, и в AORUS. Но ноутбуки [...]]]></description>
-    </item>
-    <item>
-      <title>REDMI рассказала, насколько живучим будет смартфон Note 18 Pro</title>
-      <link>https://4pda.to/2026/12/17/464553/redmi_rasskazala_naskolko_zhivuchim_budet_smartfon_note_18_pro/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464553/redmi_rasskazala_naskolko_zhivuchim_budet_smartfon_note_18_pro/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:50:00 +0000</pubDate>
-      <description><![CDATA[REDMI продолжает раскрывать особенности смартфонов Note 18 Pro в преддверии презентации. На этот раз компания рассказала, насколько хорошо будущие новинки защищены от воды и падений. Судя по заявленным [...]]]></description>
-    </item>
-    <item>
-      <title>EA стала частью Savvy Entertainment — большой арабской медиакомпании</title>
-      <link>https://4pda.to/2026/12/17/464567/ea_stala_chastyu_savvy_entertainment_bolshoj_arabskoj_mediakompanii/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464567/ea_stala_chastyu_savvy_entertainment_bolshoj_arabskoj_mediakompanii/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:40:00 +0000</pubDate>
-      <description><![CDATA[После покупки корпорации EA инвестиционным фондом Саудовской Аравии по сети поползли слухи, что легендарного издателя ждёт большая реформа. Инсайды оказались правдой.
-Государственный инвестиционный [...]]]></description>
-    </item>
-    <item>
-      <title>Samsung добавит в Galaxy Watch новую «антишпионскую» функцию</title>
-      <link>https://4pda.to/2026/12/17/464555/samsung_dobavit_v_galaxy_watch_novuyu_antishpionskuyu_funktsiyu/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464555/samsung_dobavit_v_galaxy_watch_novuyu_antishpionskuyu_funktsiyu/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
-      <description><![CDATA[Samsung разрабатывает новый
-инструмент для умных часов Galaxy Watch. Он позволит не просто
-сбрасывать настройки до заводских значений, а надёжно избавляться от хранящихся в
-памяти данных, чтобы их нельзя [...]]]></description>
-    </item>
-    <item>
-      <title>RTX 50 заполонили геймерские ПК быстрее, чем любые другие видеокарты за 10 лет</title>
-      <link>https://4pda.to/2026/12/17/464564/rtx_50_zapolonili_gejmerskie_pk_bystree_chem_lyubye_drugie_videokarty_za_10_let/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464564/rtx_50_zapolonili_gejmerskie_pk_bystree_chem_lyubye_drugie_videokarty_za_10_let/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:45:00 +0000</pubDate>
-      <description><![CDATA[Быстрое устаревание железа и постоянная необходимость обновлять аппаратную часть — главная головная боль ПК-геймеров. Однако после релиза видеокарт NVIDIA RTX 50 публика, судя по всему, дождалась самого [...]]]></description>
-    </item>
-    <item>
-      <title>Дизайн Honor Power 3 с двумя «фарами» на тыльной панели раскрыт до анонса</title>
-      <link>https://4pda.to/2026/12/17/464550/dizajn_honor_power_3_s_dvumya_farami_na_tylnoj_paneli_raskryt_do_anonsa/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464550/dizajn_honor_power_3_s_dvumya_farami_na_tylnoj_paneli_raskryt_do_anonsa/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:30:00 +0000</pubDate>
-      <description><![CDATA[Honor показала первые официальные изображения смартфона Power 3 и объявила дату начала предзаказов. Ключевой особенностью дизайна гаджета стал двойной модуль вспышки, похожий на автомобильные фары. Но [...]]]></description>
-    </item>
-    <item>
-      <title>8BitDo представила клавиатуру Retro 68HE в стилистике Nintendo GameCube</title>
-      <link>https://4pda.to/2026/12/17/464552/8bitdo_predstavila_klaviaturu_retro_68he_v_stilistike_nintendo_gamecube/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/17/464552/8bitdo_predstavila_klaviaturu_retro_68he_v_stilistike_nintendo_gamecube/</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[Компания 8BitDo расширила
-линейку фирменных игровых клавиатур моделью Retro 68HE, дизайн которой вдохновлён ретроконсоли Nintendo GameCube. Новинка получила металлический
-корпус, магнитные переключатели [...]]]></description>
-    </item>
-    <item>
-      <title>Oracle's VirtualBox Has Gone Quiet: 4 Commits in November and a 22-Year Developer Gone</title>
-      <link>https://feed.itsfoss.com/link/24361/17570242/virtualbox-development-slowdown</link>
-      <guid isPermaLink="false">6b20de759df7850001721c85</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:33 +0000</pubDate>
-      <description><![CDATA[virtualbox logo is shown here disappearing slowly]]></description>
-      <category>News</category>
     </item>
   </channel>
 </rss>
