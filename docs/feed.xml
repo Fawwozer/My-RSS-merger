@@ -5,7 +5,7 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Sat, 19 Dec 2026 11:32:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:34:55 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
     <item>
@@ -348,6 +348,76 @@
         </figure><h2 id="text-appearance-changes">Text Appearance Changes</h2><p>The same Appearance tab lets you change the terminal font. Under Text, first disable the Use System Font option.</p><p>Now, select a font from the font picker. Of course, the font you want has to be installed on your system first. Here, I switched to JetBrains Mono.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Use System Font disabled and JetBrains Mono selected in Velocitty preferences" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-change-font.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Text Appearance Changes</span></figcaption></figure><p>There are other related settings like Line Spacing and Column Spacing too. To be honest, the defaults look fine to me, so I left them alone.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Line Spacing and Column Spacing options in Velocitty preferences" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-line-column-spacing.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Line and Column Spacing</span></figcaption></figure><h2 id="window-settings">Window Settings</h2><p>By default, a Velocitty window is 96x28 (columns x rows). Under Windows and Tabs, you can change this so new terminal windows open with a different size. I usually set it to 120x30, because that gives me a comfortable, readable size.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Columns and Rows settings for new Velocitty windows" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-window-size.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Window size settings</span></figcaption></figure><p>The more interesting option here is Shorten Paths (many other terminals have something similar). It decides how much of your current location appears in the window title bar.</p><p>By default, the title bar shows only the folder you're currently in, that is, the last folder in the path. You can change it to show the last two or last three folders instead. I set it to Don't Shorten, so the title bar shows the full path.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Window Shorten Paths set to Don't Shorten, showing the full path in the Velocitty title bar" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-title-bar-full-path.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Shorten Paths in Window Title Bar</span></figcaption></figure><p>The idea is simple. You don't need the same information in two places, and the title bar is mostly empty anyway. Showing the full path there frees you to trim the path in the prompt, where space actually matters (covered earlier).</p><p>The same option is available for tabs as well.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Tab Shorten Paths options in Velocitty preferences" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-tab-shorten-paths.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Shorten Path in Tab Titlebar</span></figcaption></figure><p>One small drawback is with renamed tabs. If you rename a tab, its name shows up on both the tab and the window title, and the directory details are gone.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Renamed tab name shown in both the tab and the Velocitty title bar" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-renamed-tab.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Tab name replaces the path name in window and tab titles</span></figcaption></figure><p>Still, since renaming is part of tab customization, and you won't need to rename a tab in most ordinary cases, this is a nice feature to have.</p><h2 id="scrollback-settings">Scrollback Settings</h2><p>Scrollback lines are one of the first things I change in any terminal. I have enough RAM that unlimited scrollback doesn't worry me, but I still set it to 10000 lines. If I need to go further back than that, I use a <a href="https://itsfoss.com/less-command/" rel="noreferrer">pager</a> and other utilities, not the terminal scrollback.</p><p>In Velocitty, this setting is under <em>Scrolling -&gt; Limit the number of printed lines</em>. Turn it on and set the number of lines you want. Leave the toggle off if you want unlimited scrollback.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Limit the number of printed lines set to 10000 in Velocitty scrolling settings" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-scrollback-limit.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Scrollback settings</span></figcaption></figure><h2 id="change-the-shell">Change the Shell</h2><p>With Velocitty, you can decide which shell new terminals launch. By default, it uses the system default shell, which is Bash on Linux Mint. You'll find this setting under <em>Shell -&gt; Shell</em>.</p><p>Velocitty detects the <a href="https://itsfoss.com/shells-linux/" rel="noreferrer">shells installed on your system</a>. For example, I have <a href="https://itsfoss.com/zsh-ubuntu/" rel="noreferrer">ZSH</a> installed, so Velocitty picks it up and lists it alongside bash and dash.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty shell dropdown listing System Default, bash, dash and zsh" class="kg-image" height="962" src="https://itsfoss.com/content/images/2026/11/velocitty-change-shell.webp" width="1568" /><figcaption><span style="white-space: pre-wrap;">Changing the shell</span></figcaption></figure><p>Keep in mind that changing this doesn't change your system's login shell. It only affects new Velocitty sessions.</p><h2 id="startup-command">Startup Command</h2><p>While the Shell option sets the shell, the Startup Command option runs a command in every new terminal you open.</p><p>For example, as the placeholder in Velocitty suggests, I added <code>fastfetch; echo;</code> to the Startup Command field.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Startup Command field with fastfetch in Velocitty preferences" class="kg-image" height="964" src="https://itsfoss.com/content/images/2026/11/velocitty-startup-command-field.webp" width="1734" /><figcaption><span style="white-space: pre-wrap;">Adding a startup command</span></figcaption></figure><p>Now <a href="https://itsfoss.com/fine-control-fastfetch/" rel="noreferrer">fastfetch</a> runs each time I open a new terminal.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Fastfetch output in a new Velocitty terminal" class="kg-image" height="964" src="https://itsfoss.com/content/images/2026/11/velocitty-startup-command-result.webp" width="1734" /><figcaption><span style="white-space: pre-wrap;">Running fastfetch as startup command</span></figcaption></figure><h2 id="find-in-scrollback">Find in Scrollback</h2><p>Velocitty has a neat find feature built in that searches through the scrollback lines. Just press <code>Ctrl+Shift+F</code> to bring up the find bar.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty find bar with a highlighted search match" class="kg-image" height="952" src="https://itsfoss.com/content/images/2026/11/velocitty-find-bar.webp" width="1690" /><figcaption><span style="white-space: pre-wrap;">Scrollback Search</span></figcaption></figure><p>The settings gear at the end of the find bar has some interesting options. You can turn on Case Sensitive search, Whole Word search, Wrap Around and Regular Expression. For example, I enabled Case Sensitive and Whole Word together and then searched for a word.</p><p>The up and down buttons let you move between the results. Nothing brand new here, but it's something every terminal emulator needs.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Velocitty find options: Case Sensitive, Whole Word, Wrap Around, Regular Expression" class="kg-image" height="952" src="https://itsfoss.com/content/images/2026/11/velocitty-find-options.webp" width="1716" /><figcaption><span style="white-space: pre-wrap;">Scrollback Search Options</span></figcaption></figure><h2 id="wrapping-up">Wrapping Up</h2><p>During my time with Velocitty, I found it a well-balanced terminal, and it makes sense as the default terminal for Linux Mint. You get all the necessary features baked in and easy to reach.</p><p>The Preferences window is refreshingly simple. Everything a regular terminal user would want to change has an option there, and it doesn't complicate things, just like Linux Mint. </p><p>As a <a href="https://itsfoss.com/ghostty-terminal-features/" rel="noreferrer">Ghostty</a> user, I don't see myself switching to Velocitty. But Linux Mint users are going to enjoy the new features when Velocitty comes as the default terminal.</p>
 <img height="1" src="https://feed.itsfoss.com/link/24361/17572143.gif" width="1" />]]></description>
       <category>Terminal Tools</category>
+    </item>
+    <item>
+      <title>На месте обрушения в Пищаловском замке продолжаются поиски людей (видео)</title>
+      <link>https://realt.onliner.by/go/1149165</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/19/na-meste-obrusheniya-chasti</guid>
+      <pubDate>Sat, 19 Dec 2026 16:05:36 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/19/na-meste-obrusheniya-chasti"><img alt="" src="https://content.onliner.by/news/thumbnail/e652cff0a6b536a93a7a48be2c659f1e.jpg" /></a></p><p>Спасатели продолжают разбирать завалы здания на улице Володарского в Минске. Как сообщили в МЧС, к поискам возможных пострадавших подключили кинологов республиканского отряда специального назначения «ЗУБР» с собакой, обученной искать погибших.</p><p><a href="https://realt.onliner.by/2026/12/19/na-meste-obrusheniya-chasti">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>«Кулаками по голове ударил, а потом в грудь». Новые подробности истории в школе Березино</title>
+      <link>https://people.onliner.by/go/1353083</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/19/kulakami-po-golove-udaril</guid>
+      <pubDate>Sat, 19 Dec 2026 15:20:03 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/19/kulakami-po-golove-udaril"><img alt="" src="https://content.onliner.by/news/thumbnail/d8dde973e244bd69c319cdaca0d8f08b.jpg" /></a></p><p>В начале декабря в соцсетях активно обсуждали историю нападения школьника на педагога в Березино. Тогда нам удалось поговорить с сыном пострадавшей женщины и получить комментарий милиции. Теперь о случившемся рассказали сама воспитательница и мама третьеклассника. Их комментарии <a href="https://t.me/minobl_uvd/83379">появились</a> в сюжете проекта «Тревожная кнопка», который опубликовала милиция Минской области.</p><p><a href="https://people.onliner.by/2026/12/19/kulakami-po-golove-udaril">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Sanwa выпустила устройство для оцифровки VHS-кассет</title>
+      <link>https://4pda.to/2026/12/19/464536/sanwa_vypustila_ustrojstvo_dlya_otsifrovki_vhs_kasset/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/19/464536/sanwa_vypustila_ustrojstvo_dlya_otsifrovki_vhs_kasset/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[Японская компания Sanwa Supply выпустила 400-MEDI055 — компактное устройство&nbsp;для оцифровки старых&nbsp;видеокассет&nbsp;без использования компьютера. Он подключается «тюльпанами» напрямую к видеомагнитофону [...]]]></description>
+    </item>
+    <item>
+      <title>«Смешарики», «Грозовой перевал» и легенды Сочи: какие книги стали чаще читать белорусы в 2026-м</title>
+      <link>https://people.onliner.by/go/1353062</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/19/kakie-knigi-stali-chashhe-chitat-belorusy-v-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 14:22:59 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/19/kakie-knigi-stali-chashhe-chitat-belorusy-v-2026"><img alt="" src="https://content.onliner.by/news/thumbnail/18285f952849daed1102d454233146ad.jpg" /></a></p><p><p>В Беларуси в 2026 году сильнее всего вырос интерес к книге Дмитрия Иванцова о Сочи. Она заняла первые места сразу в двух рейтингах «Яндекс Книг» — среди нон-фикшена и аудиокниг. Сервис изучил, какие произведения заметнее всего прибавили в аудитории за год.<br /></p>
+</p><p><a href="https://people.onliner.by/2026/12/19/kakie-knigi-stali-chashhe-chitat-belorusy-v-2026">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>В Минске откроется резиденция Деда Мороза</title>
+      <link>https://realt.onliner.by/go/1149158</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/19/v-minske-otkroetsya-rezidenciya</guid>
+      <pubDate>Sat, 19 Dec 2026 13:50:42 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/19/v-minske-otkroetsya-rezidenciya"><img alt="" src="https://content.onliner.by/news/thumbnail/33c21a4574a363d304e3fa573623eaab.jpg" /></a></p><p>У маленьких минчан появится возможность лично пообщаться с Дедом Морозом. С 24 декабря по 3 января его резиденция будет работать в парке имени Горького, <a href="https://minsknews.by/v-parke-im-m-gorkogo-s-24-dekabrya-nachinaet-rabotu-rezidencziya-deda-moroza/">сообщают</a> «Минск-Новости».</p><p><a href="https://realt.onliner.by/2026/12/19/v-minske-otkroetsya-rezidenciya">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Аэротакси Joby в разы ускорило перемещение по Дубаю</title>
+      <link>https://4pda.to/2026/12/19/464604/aerotaksi_joby_v_razy_uskorilo_peremeschenie_po_dubayu/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/19/464604/aerotaksi_joby_v_razy_uskorilo_peremeschenie_po_dubayu/</guid>
+      <pubDate>Sat, 19 Dec 2026 13:45:00 +0000</pubDate>
+      <description><![CDATA[Компания Joby Aviation провела первые полёты электрического аэротакси между аэропортом Дубая и районом Дубай Марина. Перелёт занял около 10 минут. Это первый случай, когда электрический летательный аппарат [...]]]></description>
+    </item>
+    <item>
+      <title>Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced</title>
+      <link>https://feed.itsfoss.com/link/24361/17572882/session-fold-token-swap</link>
+      <guid isPermaLink="false">6b24d1ce94def10001a0e7b8</guid>
+      <pubDate>Sat, 19 Dec 2026 13:12:26 +0000</pubDate>
+      <description><![CDATA[session and interfold token logos shown against a mixed white/green background]]></description>
+      <category>News</category>
+    </item>
+    <item>
+      <title>В Индии дикий слон убил четырех человек. Животное пытаются найти</title>
+      <link>https://people.onliner.by/go/1353050</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/19/v-indii-dikij-slon-ubil-chetyrex-chelovek-zhivotnoe-pytayutsya-najti</guid>
+      <pubDate>Sat, 19 Dec 2026 12:24:47 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/19/v-indii-dikij-slon-ubil-chetyrex-chelovek-zhivotnoe-pytayutsya-najti"><img alt="" src="https://content.onliner.by/news/thumbnail/64f70818b2dd9fe75f19464e8760c656.jpg" /></a></p><p>В индийском штате Карнатака в результате нападения дикого слона погибли четыре человека, еще двое получили тяжелые травмы. Об этом <a href="https://www.indiatoday.in/">сообщает</a> The Indian Express.</p><p><a href="https://people.onliner.by/2026/12/19/v-indii-dikij-slon-ubil-chetyrex-chelovek-zhivotnoe-pytayutsya-najti">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>В продаже появилась GeForce RTX 3070 Ti с чипами от RTX 3080 Ti</title>
+      <link>https://4pda.to/2026/12/19/464658/v_prodazhe_poyavilas_geforce_rtx_3070_ti_s_chipami_ot_rtx_3080_ti/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/19/464658/v_prodazhe_poyavilas_geforce_rtx_3070_ti_s_chipami_ot_rtx_3080_ti/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:15:00 +0000</pubDate>
+      <description><![CDATA[После череды слухов&nbsp;вышедшая в 2021 году видеокарта GeForce RTX 3070 Ti вернулась в продажу. Первые предложения уже появились в китайских магазинах. Интересно, что в адаптерах используются чипы&nbsp;от [...]]]></description>
     </item>
     <item>
       <title>Обновка без флагманского ценника: гаджеты realme к Новому году</title>
@@ -693,84 +763,12 @@ Flip 3. В преддверии этого события производите
       <category>Авто</category>
     </item>
     <item>
-      <title>Авторы «Ведьмака 4» создают открытый мир в духе Red Dead Redemption 2</title>
-      <link>https://4pda.to/2026/12/18/464649/avtory_vedmaka_4_sozdayut_otkrytyj_mir_v_dukhe_red_dead_redemption_2/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/18/464649/avtory_vedmaka_4_sozdayut_otkrytyj_mir_v_dukhe_red_dead_redemption_2/</guid>
-      <pubDate>Fri, 18 Dec 2026 14:10:00 +0000</pubDate>
-      <description><![CDATA[В третьем «Ведьмаке» за пределами городов и деревень хватало занятий, правда, зачастую путешествия Геральта за пределами заданий сводились к зачистке очередных вопросительных знаков на карте. В новой части [...]]]></description>
-    </item>
-    <item>
       <title>Брестчанке придется выплатить почти миллион рублей из-за махинаций с зарплатами</title>
       <link>https://money.onliner.by/go/361319</link>
       <guid isPermaLink="false">https://money.onliner.by/2026/12/18/brestchanke-pridetsya-vyplatit</guid>
       <pubDate>Fri, 18 Dec 2026 14:05:28 +0000</pubDate>
       <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/18/brestchanke-pridetsya-vyplatit"><img alt="" src="https://content.onliner.by/news/thumbnail/e2b1e5d938fa13dec2db56fba9f5a6da.jpg" /></a></p><p>Четыре года «домашней химии», 18 тысяч рублей штрафа и более 965 тысяч рублей в счет возмещения ущерба — такой приговор вынесли жительнице Бреста, которая сначала работала главным бухгалтером фирмы, а затем стала ее директором. Подробности <a href="https://court.gov.by/ru/brestskij/oblastnoj/sud/press_sluzhba/soobscheniya/press_sluzhbi/f1031f8f88274b52.html">рассказали</a> в Брестском областном суде.</p><p><a href="https://money.onliner.by/2026/12/18/brestchanke-pridetsya-vyplatit">Читать далее…</a></p>]]></description>
       <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Учебное авто «затупило» на перекрестке, водитель за ним оказался в неприятной ситуации. Видео</title>
-      <link>https://auto.onliner.by/go/1280271</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/18/uchebnoe-avto-zatupilo-na-perekrestke-voditel-za-nim-okazalsya-v-nepriyatnoj-situacii-video</guid>
-      <pubDate>Fri, 18 Dec 2026 13:58:56 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/18/uchebnoe-avto-zatupilo-na-perekrestke-voditel-za-nim-okazalsya-v-nepriyatnoj-situacii-video"><img alt="" src="https://content.onliner.by/news/thumbnail/f8412274694e3398b441a00fa9a8599d.jpg" /></a></p><p>Это видео на обсуждение прислал наш читатель: учебное авто «зависло» на загруженном перекрестке, из-за этого автомобиль позади него оказался в неприятной и даже опасной ситуации. Мы отправили запись на комментарий автоинструктору Юрию Краснову — вот что он нам ответил.
-</p><p><a href="https://auto.onliner.by/2026/12/18/uchebnoe-avto-zatupilo-na-perekrestke-voditel-za-nim-okazalsya-v-nepriyatnoj-situacii-video">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Xiaomi выпустила холодильник на 513 литров с двумя системами охлаждения</title>
-      <link>https://4pda.to/2026/12/18/464637/xiaomi_vypustila_kholodilnik_na_513_litrov_s_dvumya_sistemami_okhlazhdeniya/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/18/464637/xiaomi_vypustila_kholodilnik_na_513_litrov_s_dvumya_sistemami_okhlazhdeniya/</guid>
-      <pubDate>Fri, 18 Dec 2026 13:50:00 +0000</pubDate>
-      <description><![CDATA[Xiaomi расширила линейку фирменной бытовой техники Mijia новой моделью холодильника объёмом 513 литров. Устройство получило вместительную конструкцию с четырьмя дверцами при глубине&nbsp;корпуса всего [...]]]></description>
-    </item>
-    <item>
-      <title>MSI показала OLED-мониторы с частотой до 750 Гц и диагональю до 49 дюймов</title>
-      <link>https://4pda.to/2026/12/18/464647/msi_pokazala_oled_monitory_s_chastotoj_do_750_gts_i_diagonalyu_do_49_dyujmov/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/18/464647/msi_pokazala_oled_monitory_s_chastotoj_do_750_gts_i_diagonalyu_do_49_dyujmov/</guid>
-      <pubDate>Fri, 18 Dec 2026 13:40:00 +0000</pubDate>
-      <description><![CDATA[MSI представила четыре игровых монитора с QD-OLED-панелями пятого поколения. Три модели получили режим Triple Mode с тремя сочетаниями разрешения и частоты обновления от 360 до 750 Гц, а самая большая [...]]]></description>
-    </item>
-    <item>
-      <title>Проблемы с давлением? Найден плод, который может вам помочь</title>
-      <link>https://tech.onliner.by/go/806249</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/18/vysokoe-davlenie-po-mneniyu-uchenyx-eta-yagoda-mozhet-privesti-ego-v-normu</guid>
-      <pubDate>Fri, 18 Dec 2026 13:35:29 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/18/vysokoe-davlenie-po-mneniyu-uchenyx-eta-yagoda-mozhet-privesti-ego-v-normu"><img alt="" src="https://content.onliner.by/news/thumbnail/644c13a7341a080fcdc14254b0d4f051.jpg" /></a></p><p><p>Ученые из Оклендского университета обнаружили возможную связь между употреблением фейхоа и снижением артериального давления. В шестимесячном <a href="https://www.sciencealert.com/a-little-known-fruit-may-help-lower-high-blood-pressure-clinical-trial-finds" target="_blank">исследовании</a> участвовали 97 человек с преддиабетом и избыточным весом или ожирением. Одна группа ежедневно принимала порошок из цельных плодов фейхоа, другая — плацебо.</p><p><a href="https://tech.onliner.by/2026/12/18/vysokoe-davlenie-po-mneniyu-uchenyx-eta-yagoda-mozhet-privesti-ego-v-normu">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>Мобильная Rainbow Six: Siege закрывается. Игра прожила меньше года</title>
-      <link>https://4pda.to/2026/12/18/464639/mobilnaya_rainbow_six_siege_zakryvaetsya_igra_prozhila_menshe_goda/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/18/464639/mobilnaya_rainbow_six_siege_zakryvaetsya_igra_prozhila_menshe_goda/</guid>
-      <pubDate>Fri, 18 Dec 2026 13:30:00 +0000</pubDate>
-      <description><![CDATA[На создание мобильной версии Rainbow Six Siege у Ubisoft ушло несколько лет, а вот на мировом рынке шутер не продержался и полных 12 месяцев. Уже 15 января 2027-го серверы Rainbow Six Mobile окончательно [...]]]></description>
-    </item>
-    <item>
-      <title>Директору Dana Mall вынесли приговор по делу о глыбе снега, упавшей с крыши ТЦ на девушку (обновлено)</title>
-      <link>https://people.onliner.by/go/1352853</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/18/direktoru-dana-mall-vynesli-prigovor</guid>
-      <pubDate>Fri, 18 Dec 2026 13:26:20 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/18/direktoru-dana-mall-vynesli-prigovor"><img alt="" src="https://content.onliner.by/news/thumbnail/de6814d25e561375dcdff08f6e08c9b5.jpg" /></a></p><p><p dir="ltr">В Минске вынесли приговор директору торгового центра Dana Mall. Его признали виновным в служебной халатности после того, как сброшенный с крыши снег тяжело травмировал несовершеннолетнюю девушку. Об этом <a href="https://prokuratura.gov.by/ru/media/novosti/nadzor-za-resheniyami-po-ugolovnym-i-grazhdanskim-delam/sluzhebnaya-khalatno18122026/" target="_blank">сообщили</a> в прокуратуре Первомайского района.<br /></p>
-</p><p><a href="https://people.onliner.by/2026/12/18/direktoru-dana-mall-vynesli-prigovor">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Рядом с парком Челюскинцев могут построить новые дома. Не поверите, где нашлось место</title>
-      <link>https://realt.onliner.by/go/1148975</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/18/ryadom-s-parkom-chelyuskincev-mogut-postroit-novye-doma-ne-poverite-gde-nashlos-mesto</guid>
-      <pubDate>Fri, 18 Dec 2026 13:06:21 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/18/ryadom-s-parkom-chelyuskincev-mogut-postroit-novye-doma-ne-poverite-gde-nashlos-mesto"><img alt="" src="https://content.onliner.by/news/thumbnail/989d16936e6bf694e37381ce9fd9b1fe.jpg" /></a></p><p>Жилые кварталы, окружающие бульвар Толбухина, давным-давно сформированы и обжиты. Кажется, что уместить что-то новое на этих территориях нереально. Но, оказывается, планы на трансформацию одного из участков есть. И произойти «прекрасное преображение» может за счет сноса старой, конца 70-х годов, постройки. Подробности рассказывает издание «Минский курьер».
-</p><p><a href="https://realt.onliner.by/2026/12/18/ryadom-s-parkom-chelyuskincev-mogut-postroit-novye-doma-ne-poverite-gde-nashlos-mesto">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>На МКАД пробка: в районе Карвата фура с легковушкой не поделили полосу</title>
-      <link>https://auto.onliner.by/go/1280265</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/18/na-mkad-probka-v-rajone-karvata-fura-s-legkovushkoj-ne-podelili-polosu</guid>
-      <pubDate>Fri, 18 Dec 2026 13:04:54 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/18/na-mkad-probka-v-rajone-karvata-fura-s-legkovushkoj-ne-podelili-polosu"><img alt="" src="https://content.onliner.by/news/thumbnail/2f8d22acfbec441366d74a69b46e78a7.jpg" /></a></p><p>Читатели сообщают об аварии на МКАД в районе ул. Карвата. Судя по видео с места происшествия, фура с легковушкой не поделили среднюю полосу. Из-за этого на внешнем кольце образовалась пробка, в том числе на съездах.
-</p><p><a href="https://auto.onliner.by/2026/12/18/na-mkad-probka-v-rajone-karvata-fura-s-legkovushkoj-ne-podelili-polosu">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
     </item>
     <item>
       <title>FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes</title>
