@@ -5,9 +5,17 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Thu, 24 Dec 2026 05:01:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:19:29 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
+    <item>
+      <title>FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff</title>
+      <link>https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52</link>
+      <guid isPermaLink="false">6b2b7a26f97c85000198a80c</guid>
+      <pubDate>Thu, 24 Dec 2026 12:08:00 +0000</pubDate>
+      <description><![CDATA[Merry Christmas]]></description>
+      <category>Newsletter ✉️</category>
+    </item>
     <item>
       <title>Linux Foundation's Year-End Sale Gives You Up to 75% Off Certification Bundles</title>
       <link>https://feed.itsfoss.com/link/24361/17575444/lf-holiday-deals-26</link>
@@ -106,30 +114,394 @@
       <category>News</category>
     </item>
     <item>
-      <title>Свой магазин на колесах. Посмотрели, как торгуют в белорусских деревнях</title>
-      <link>https://people.onliner.by/go/1352624</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/24/avtolavka-reportazh</guid>
-      <pubDate>Thu, 24 Dec 2026 04:00:42 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/24/avtolavka-reportazh"><img alt="" src="https://content.onliner.by/news/thumbnail/4061f9fc6bc8b877334b9f5dbc55d84c.jpg" /></a></p><p>В 8 утра Юра паркует автолавку у магазина в центре Орши. Тот еще закрыт, но через полтора часа загруженная машина отправится в небольшой город неподалеку. Там местные уже знают, где и когда ждать автолавку. Стационарные магазины в Дубровно есть, но покупателей все равно хватает, уверяют водитель и продавец. Вместе с <a href="https://belgaz.by/specpredlozheniya/akcii/new-rasprodazha-2026.html" target="_blank">«БелГАЗавтосервис»</a> отправляемся посмотреть, кто и зачем ждет «магазин на колесах».</p><p><a href="https://people.onliner.by/2026/12/24/avtolavka-reportazh">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
+      <title>Просрочка и некачественные товары. КГК проверил около 200 торговых точек в Минской области</title>
+      <link>https://money.onliner.by/go/362100</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/24/prosrochka-i</guid>
+      <pubDate>Thu, 24 Dec 2026 12:56:59 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/24/prosrochka-i"><img alt="" src="https://content.onliner.by/news/thumbnail/ac1b7cfde1511de558d825998550373a.jpg" /></a></p><p>Комитет госконтроля Минской области в этом году проанализировал работу около 200 торговых объектов. Нарушения обнаружили у 80% проверенных субъектов. Работу десяти торговых объектов пришлось приостановить до устранения нарушений.</p><p><a href="https://money.onliner.by/2026/12/24/prosrochka-i">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
     </item>
     <item>
-      <title>То, что мечтает найти под елкой каждый водитель. Большая подборка подарков</title>
-      <link>https://auto.onliner.by/go/734235</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/podarki</guid>
-      <pubDate>Thu, 24 Dec 2026 04:00:36 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/podarki"><img alt="" src="https://content.onliner.by/news/thumbnail/931f4c94c3525be3746146d071dff5da.jpg" /></a></p><p>Предлагаем провести длинные выходные с пользой — заняться выбором подарков для близких. Если у кого-то из них есть автомобиль, круг поисков идеального презента сужается. Все полезные аксессуары, гаджеты, автохимия и просто приятные мелочи для любимой «ласточки» — в нашей подборке.
-</p><p><a href="https://auto.onliner.by/2026/12/24/podarki">Читать далее…</a></p>]]></description>
+      <title>На трассе лежит фура: движение в сторону Могилева затруднено</title>
+      <link>https://auto.onliner.by/go/1281108</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/lezhit-fura</guid>
+      <pubDate>Thu, 24 Dec 2026 12:54:07 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/lezhit-fura"><img alt="" src="https://content.onliner.by/news/thumbnail/16000d43110b975453543f4e08e23b9f.jpg" /></a></p><p>На трассе М4 в Белыничском районе, рядом с деревней Светиловичи, случилось ДТП. Из-за аварии временно затруднено движение со стороны Минска в направлении Могилева.</p><p><a href="https://auto.onliner.by/2026/12/24/lezhit-fura">Читать далее…</a></p>]]></description>
       <category>Авто</category>
     </item>
     <item>
-      <title>Почему вам не дают 13-ю зарплату — и законно ли это</title>
-      <link>https://money.onliner.by/go/302310</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/24/chto-takoe-13-zarplata</guid>
-      <pubDate>Thu, 24 Dec 2026 04:00:00 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/24/chto-takoe-13-zarplata"><img alt="" src="https://content.onliner.by/news/thumbnail/6e35c33e5d24454f08864a6988089d9f.jpg" /></a></p><p>Тринадцатая зарплата звучит как приятный сюрприз к концу года, но ее получают не все, даже если в компании принято выплачивать такую премию. Кому она положена, как рассчитывается сумма и могут ли оставить без выплаты, если человек уволился до ее начисления? А что, если работодатель решил изменить правила в последний момент. Разбираемся с экспертами GRATA International Belarus: партнером, руководителем практик «Цифровое право», «Строительство и недвижимость» Максимом Лашкевичем и помощником юриста Дианой Арабина.
-</p><p><a href="https://money.onliner.by/2026/12/24/chto-takoe-13-zarplata">Читать далее…</a></p>]]></description>
+      <title>Режиссеры «Мстителей» ответили на критику фильма «Доктор Дум»</title>
+      <link>https://tech.onliner.by/go/807034</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/24/mstiteli-dlya-detej</guid>
+      <pubDate>Thu, 24 Dec 2026 12:33:47 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/24/mstiteli-dlya-detej"><img alt="" src="https://content.onliner.by/news/thumbnail/683983bada283cf394e4edaf716f121c.jpg" /></a></p><p><p dir="ltr">Крупнобюджетный фильм «Мстители: Доктор Дум» разгромили критики в своих рецензиях. По данным Rotten Tomatoes, картина <a href="https://tech.onliner.by/2026/12/17/mstiteli-doktor-dum-stal-samym-xudshim-filmom-marvel" target="_blank">стала</a> худшей среди всех фильмов Marvel. Впрочем, это не <a href="https://tech.onliner.by/2026/12/21/mstiteli-doktor-dum-sobrali-975-millionov-luchshe-v-istorii-startoval-tolko-final" target="_blank">помешало</a> ей заработать $975 миллионов лишь за первые выходные. Режиссеры «Мстителей» братья Руссо ответили на критику: по их словам, «люди иногда забывают, что это детские фильмы».<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/24/mstiteli-dlya-detej">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Кинотеатр без саундбара, или чем интересна новая серия телевизоров Toshiba Z680SE</title>
+      <link>https://4pda.to/2026/12/24/463862/kinoteatr_bez_saundbara_ili_chem_interesna_novaya_seriya_televizorov_toshiba_z680se/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/463862/kinoteatr_bez_saundbara_ili_chem_interesna_novaya_seriya_televizorov_toshiba_z680se/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:30:00 +0000</pubDate>
+      <description><![CDATA[У миллениалов Toshiba ассоциируется с беспрецедентным качеством 1990-х, в то время как почти десять лет телевизионная отрасль фирмы принадлежит китайской компании Hisense. И свежая линейка 4K-телевизоров [...]]]></description>
+    </item>
+    <item>
+      <title>OPPO A7 Ultra получил аккумулятор рекордной ёмкости в истории бренда</title>
+      <link>https://4pda.to/2026/12/24/464878/oppo_a7_ultra_poluchil_akkumulyator_rekordnoj_yomkosti_v_istorii_brenda/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464878/oppo_a7_ultra_poluchil_akkumulyator_rekordnoj_yomkosti_v_istorii_brenda/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:25:00 +0000</pubDate>
+      <description><![CDATA[OPPO представила новый смартфон среднего класса A7 Ultra. Главной его особенностью стал аккумулятор рекордной для устройств бренда ёмкости. Производитель также выделяет повышенную надёжность аппарата, [...]]]></description>
+    </item>
+    <item>
+      <title>Лобовое столкновение микроавтобуса с грузовиком в Гомеле, погиб человек (видео)</title>
+      <link>https://auto.onliner.by/go/1281089</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/lobovoe-stolknovenie-18</guid>
+      <pubDate>Thu, 24 Dec 2026 12:23:51 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/lobovoe-stolknovenie-18"><img alt="" src="https://content.onliner.by/news/thumbnail/31e7ffb409ff36875b374591f08e55ae.jpg" /></a></p><p>Сегодня около 13:35 на улице Барыкина в Гомеле произошло лобовое столкновение микроавтобуса Volkswagen и грузового DAF, сообщает ГАИ Гомельской области.</p><p><a href="https://auto.onliner.by/2026/12/24/lobovoe-stolknovenie-18">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Складной смартфон Motorola Razr X получил официальную дату премьеры</title>
+      <link>https://4pda.to/2026/12/24/464858/skladnoj_smartfon_motorola_razr_x_poluchil_ofitsialnuyu_datu_premery/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464858/skladnoj_smartfon_motorola_razr_x_poluchil_ofitsialnuyu_datu_premery/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:20:00 +0000</pubDate>
+      <description><![CDATA[В сети появился официальный
+тизер, посвящённый предстоящему смартфону Motorola Razr X. На тизере показана сама
+новинка, а также указана дата её презентации.&nbsp;
+Презентация Motorola Razr X состоится
+7 [...]]]></description>
+    </item>
+    <item>
+      <title>«Недорого и своими руками». Жильцы многоэтажки креативно украсили подъезд к Новому году</title>
+      <link>https://realt.onliner.by/go/1150338</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/24/zhilcy-mnogoetazhki-kreativno-ukrasili-podezd</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:43 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/24/zhilcy-mnogoetazhki-kreativno-ukrasili-podezd"><img alt="" src="https://content.onliner.by/news/thumbnail/02b04d03b27e2438a51f8faa8eab4d14.jpg" /></a></p><p>В прошлом году жители многоэтажки в Бресте решили <a href="https://realt.onliner.by/2025/12/19/ukrasili-podezd?ysclid=my1dvxjmzu144471914" target="_blank">сотворить</a> чудо своими руками — впервые за 4 года с момента заселения украсили подъезды новогодним декором. Результат их настолько порадовал, что в этом году они повторили свой креатив, тем самым создав новую традицию. Смотрим, какими получились места общего пользования на этот раз.
+</p><p><a href="https://realt.onliner.by/2026/12/24/zhilcy-mnogoetazhki-kreativno-ukrasili-podezd">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Как будет работать метро в новогодние праздники. График</title>
+      <link>https://people.onliner.by/go/1354145</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/24/kak-budet-rabotat-metro-v-novogodnie-prazdniki-grafik</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:34 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/24/kak-budet-rabotat-metro-v-novogodnie-prazdniki-grafik"><img alt="" src="https://content.onliner.by/news/thumbnail/3d873d5505622b6c63af41d8ccbc87e4.jpg" /></a></p><p>Минский метрополитен <a href="https://t.me/minskoemetro/19486" target="_blank">рассказал</a> о графике движения поездов в период новогодних и рождественских праздников. </p><p><a href="https://people.onliner.by/2026/12/24/kak-budet-rabotat-metro-v-novogodnie-prazdniki-grafik">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Автор BioShock: «Искусственный интеллект понятия не имеет, что такое веселье»</title>
+      <link>https://4pda.to/2026/12/24/464879/avtor_bioshock_iskusstvennyj_intellekt_ponyatiya_ne_imeet_chto_takoe_vesele/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464879/avtor_bioshock_iskusstvennyj_intellekt_ponyatiya_ne_imeet_chto_takoe_vesele/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[В игровой индустрии прямо сейчас идёт технологическая революция — разработчики массово внедряют нейросети в производственный процесс. Впрочем, автор BioShock относится к технологии весьма скептически.
+[youtube=R0MorBzHcgg:640:360:::0]
+В [...]]]></description>
+    </item>
+    <item>
+      <title>Для Geely Atlas и Geely Monjaro появилось мобильное приложение. Что оно умеет?</title>
+      <link>https://auto.onliner.by/go/1281069</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/app-geely</guid>
+      <pubDate>Thu, 24 Dec 2026 11:38:35 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/app-geely"><img alt="" src="https://content.onliner.by/news/thumbnail/49b91728da195410cae329dced51ce45.jpg" /></a></p><p>СЗАО «Белджи» запустило в Беларуси мобильное приложение Geely для моделей Geely Atlas и Geely Monjaro. Владельцы могут дистанционно запускать двигатель автомобиля, настраивать климат с подогревом, открывать и закрывать окна, люк и шторку, проверять двери и находить автомобиль на парковке.</p><p><a href="https://auto.onliner.by/2026/12/24/app-geely">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Более 345 тысяч рублей за три года. В Беларуси раскрыли крупную схему откатов</title>
+      <link>https://money.onliner.by/go/362063</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/24/bolee-345-tysyach-rublej-za-tr</guid>
+      <pubDate>Thu, 24 Dec 2026 11:31:31 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/24/bolee-345-tysyach-rublej-za-tr"><img alt="" src="https://content.onliner.by/news/thumbnail/524d96157771b077cfb783f5f3f79756.jpg" /></a></p><p>Трое должностных лиц предприятий, входящих в один из крупнейших строительно-энергетических холдингов Беларуси, подозреваются в получении взяток. За три года, по данным милиции, они получили более 345 тысяч рублей.</p><p><a href="https://money.onliner.by/2026/12/24/bolee-345-tysyach-rublej-za-tr">Читать далее…</a></p>]]></description>
       <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Руководители из Кремниевой долины принимают решения с помощью карт Таро</title>
+      <link>https://tech.onliner.by/go/807020</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/24/vedmy-v-kremnievoj-doline</guid>
+      <pubDate>Thu, 24 Dec 2026 11:26:32 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/24/vedmy-v-kremnievoj-doline"><img alt="" src="https://content.onliner.by/news/thumbnail/7dc626d4765a959eea90729355a4b723.jpg" /></a></p><p><p dir="ltr">Управленцы из OpenAI, Meta и других значимых технологических компаний нанимают ведьм, астрологов и эзотериков для консультаций по ведению бизнеса и оказания магических услуг, <a href="https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12" target="_blank">рассказывает</a> Business Insider. Сообщается, что многие топ-менеджеры, особенно в ИИ-компаниях, делают расклады астрологических карт перед принятием важных корпоративных решений, таких как запуск новой инициативы или назначение встречи.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/24/vedmy-v-kremnievoj-doline">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Наушники и часы Nothing можно купить со скидкой до 45%</title>
+      <link>https://4pda.to/2026/12/24/463924/naushniki_i_chasy_nothing_mozhno_kupit_so_skidkoj_do_45/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/463924/naushniki_i_chasy_nothing_mozhno_kupit_so_skidkoj_do_45/</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+      <description><![CDATA[Техника Nothing выделяется на фоне большинства конкурентов не только необычным дизайном, но и вниманием к деталям. Если давно присматривались к устройствам бренда, сейчас несколько моделей можно приобрести [...]]]></description>
+    </item>
+    <item>
+      <title>Новый фен Xiaomi получил мощный двигатель и специальный детский режим</title>
+      <link>https://4pda.to/2026/12/24/464852/novyj_fen_xiaomi_poluchil_moschnyj_dvigatel_i_spetsialnyj_detskij_rezhim/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464852/novyj_fen_xiaomi_poluchil_moschnyj_dvigatel_i_spetsialnyj_detskij_rezhim/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:50:00 +0000</pubDate>
+      <description><![CDATA[В каталоге бытовой техники Xiaomi появился новый фен Mijia High-Speed Water Ion Hair Dryer 2. По сравнению с предшественником новинка получила более мощный двигатель и обзавелась специальным детским режимом, [...]]]></description>
+    </item>
+    <item>
+      <title>Началось! На границе уже растут очереди перед новогодними праздниками (обновлено)</title>
+      <link>https://auto.onliner.by/go/1280944</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/rastut-ocheredi</guid>
+      <pubDate>Thu, 24 Dec 2026 10:48:42 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/rastut-ocheredi"><img alt="" src="https://content.onliner.by/news/thumbnail/7ec94154372f8ebf430deaf1370eba45.jpg" /></a></p><p>Перед праздниками поток машин через границу резко вырос. По легковому направлению количество оформленных автомобилей возросло на 25%. В самых загруженных пунктах пропуска — «Брест», «Берестовица», «Брузги» и «Каменный Лог» — за последние дни оформлено вдвое больше легковушек, сообщают таможенные органы.</p><p><a href="https://auto.onliner.by/2026/12/24/rastut-ocheredi">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>ДТП с маршруткой в Минске: двое пассажиров в больнице (видео)</title>
+      <link>https://auto.onliner.by/go/1281048</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/dva-passazhira-v-bolnice</guid>
+      <pubDate>Thu, 24 Dec 2026 10:42:56 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/dva-passazhira-v-bolnice"><img alt="" src="https://content.onliner.by/news/thumbnail/8bd43eb5e6c0b2a6c1925bf7f37a6576.jpg" /></a></p><p>Утром возле перекрестка улиц Притыцкого и Тимошенко столкнулись маршрутное такси Mercedes и легковой BYD. По версии ГАИ Минска, причиной ДТП стало несоблюдение безопасной дистанции 51-летним водителем маршрутки.</p><p><a href="https://auto.onliner.by/2026/12/24/dva-passazhira-v-bolnice">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Старейший архив классических игр атаковали хакеры. Теперь это склад вирусов</title>
+      <link>https://4pda.to/2026/12/24/464875/starejshij_arkhiv_klassicheskikh_igr_atakovali_khakery_teper_eto_sklad_virusov/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464875/starejshij_arkhiv_klassicheskikh_igr_atakovali_khakery_teper_eto_sklad_virusov/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:40:00 +0000</pubDate>
+      <description><![CDATA[В интернете не так уж и много безопасных мест, откуда можно с полной уверенностью что-нибудь скачать. И теперь их стало ещё меньше.
+Речь идёт о Vimm's Lair — старейшем сайте с множеством ROM-образов [...]]]></description>
+    </item>
+    <item>
+      <title>Hisense выпустила телевизоры E8T и E8T Pro с матрицей RGB Mini LED и яркостью до 10 000 нит</title>
+      <link>https://4pda.to/2026/12/24/464851/hisense_vypustila_televizory_e8t_i_e8t_pro_s_matritsej_rgb_mini_led_i_yarkostyu_do_10_000_nit/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464851/hisense_vypustila_televizory_e8t_i_e8t_pro_s_matritsej_rgb_mini_led_i_yarkostyu_do_10_000_nit/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:30:00 +0000</pubDate>
+      <description><![CDATA[Hisense представила два
+новых телевизора серии E8T, ориентированных на любителей кино и видеоигр.
+Модели получили подсветку RGB Mini LED второго поколения, набор геймерских функций и аудиосистему, разработанную [...]]]></description>
+    </item>
+    <item>
+      <title>Трагедия в Минске: сын нашел отца мертвым в гараже с отопительной пушкой</title>
+      <link>https://people.onliner.by/go/1354085</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/24/tragediya-v-minske-syn-nashel-otca-mertvym-v-garazhe-s-otopitelnoj-pushkoj</guid>
+      <pubDate>Thu, 24 Dec 2026 10:20:15 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/24/tragediya-v-minske-syn-nashel-otca-mertvym-v-garazhe-s-otopitelnoj-pushkoj"><img alt="" src="https://content.onliner.by/news/thumbnail/774f806a89e62a4f3bc053e2915741f7.jpg" /></a></p><p>Житель столицы обнаружил своего отца без признаков жизни в гараже. Эксперты установили, что мужчина умер от отравления угарным газом, <a href="https://sudexpert.gov.by/ru/list_news_occurrence_n.html?news_id=15936" target="_blank">сообщили</a> в Госкомитете судебных экспертиз (ГКСЭ).
+</p><p><a href="https://people.onliner.by/2026/12/24/tragediya-v-minske-syn-nashel-otca-mertvym-v-garazhe-s-otopitelnoj-pushkoj">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>5G появилась еще на трех станциях минского метро</title>
+      <link>https://tech.onliner.by/go/807000</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/24/5g-v-metro-minska</guid>
+      <pubDate>Thu, 24 Dec 2026 10:19:14 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/24/5g-v-metro-minska"><img alt="" src="https://content.onliner.by/news/thumbnail/fa1935b9105d7c9d5548a21c22cf1668.jpg" /></a></p><p><p dir="ltr">Белорусский инфраструктурный оператор beCloud <a href="https://becloud.by/media-center/news/top-5g-na-karte-belarusi-i-eshche-tri-stantsii-minskogo-metro-becloud-rasskazyvaet-novosti/" target="_blank">сообщил</a>, что сеть 5G теперь доступна на трех новых станциях метрополитена Минска: «Пушкинская», «Молодежная», а также по периметру одного из самых популярных транспортных хабов столичной подземки — «Площадь Ленина».<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/24/5g-v-metro-minska">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Без бонусов и с лимитом на ставки. В Беларуси меняют правила азартных игр</title>
+      <link>https://money.onliner.by/go/362037</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/24/bez-bonusov-i-s-limitom</guid>
+      <pubDate>Thu, 24 Dec 2026 10:06:21 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/24/bez-bonusov-i-s-limitom"><img alt="" src="https://content.onliner.by/news/thumbnail/7feebdf0b0167f828de2434ce8f0fc0b.jpg" /></a></p><p>В Беларуси вводят новые ограничения для игорного бизнеса. Казино больше не смогут заманивать игроков бонусами, а у посетителей виртуальных игорных заведений появится возможность самостоятельно ограничивать свои расходы и время игры. Соответствующее <a href="https://government.by/news/igornyy-biznes-sovershenstvuyutsya-pravila-igry" target="_blank">постановление</a> подписал премьер-министр Александр Турчин.</p><p><a href="https://money.onliner.by/2026/12/24/bez-bonusov-i-s-limitom">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Стало известно, что могут построить на месте частного сектора в Бресте, за который бьются люди</title>
+      <link>https://realt.onliner.by/go/1150255</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/24/na-meste-chastnogo-sektora-v-breste</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:36 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/24/na-meste-chastnogo-sektora-v-breste"><img alt="" src="https://content.onliner.by/news/thumbnail/a6c9dcdff4e6178795d7bc6b85726a09.png" /></a></p><p>История масштабной реновации территории вдоль улицы Московской в Бресте постепенно переходит в практическую плоскость. После громких заявлений о <a href="https://realt.onliner.by/2026/12/21/v-breste-xotyat-snesti-usadby" target="_blank">сносе частного сектора</a> и привлечении крупного инвестора появились первые подробности архитектурно-планировочной концепции будущей застройки. Масштабы впечатляют: здесь планируют создать жилой квартал почти на 7 тысяч жителей. Подробности <a href="https://wikidom.by/blog/v-breste-predstavili-proekt-novogo-zhilogo-kvartala-za-ledovym-dvortsom-116140-p" target="_blank">сообщает</a> wikidom.by.
+</p><p><a href="https://realt.onliner.by/2026/12/24/na-meste-chastnogo-sektora-v-breste">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>HUAWEI анонсировала широкий смартфон nova 17 View</title>
+      <link>https://4pda.to/2026/12/24/464850/huawei_anonsirovala_shirokij_smartfon_nova_17_view/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464850/huawei_anonsirovala_shirokij_smartfon_nova_17_view/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+      <description><![CDATA[HUAWEI подтвердила внешний вид
+nova 17 View — первой широкой модели смартфона серии nova. Компания показала гаджет с обеих сторон на официальном изображении, а также назвала дату его премьеры.
+Смартфон [...]]]></description>
+    </item>
+    <item>
+      <title>Хакер voices38 взломал Ace Combat 8: Wings of Theve — хитовый авиасимулятор 2026 года</title>
+      <link>https://4pda.to/2026/12/24/464872/khaker_voices38_vzlomal_ace_combat_8_wings_of_theve_khitovyj_aviasimulyator_2026_goda/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464872/khaker_voices38_vzlomal_ace_combat_8_wings_of_theve_khitovyj_aviasimulyator_2026_goda/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:45:00 +0000</pubDate>
+      <description><![CDATA[Хакер voices38 продолжает снимать защиту Denuvo с различных новинок — на сей раз его жертвой стал аркадный симулятор догфайтов Ace Combat 8: Wings of Theve.
+[youtube=F54vGYxj0ts:640:360:::0]
+Антипиратская [...]]]></description>
+    </item>
+    <item>
+      <title>52 000 вместо 176 000: в грузовике из Великобритании приехал мотоцикл с заниженной стоимостью</title>
+      <link>https://auto.onliner.by/go/1281036</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/motocikl-s-zanizhennoj-stoimostyu</guid>
+      <pubDate>Thu, 24 Dec 2026 09:38:24 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/motocikl-s-zanizhennoj-stoimostyu"><img alt="" src="https://content.onliner.by/news/thumbnail/3ec80fad505a5fa664e4881efcca6471.jpg" /></a></p><p>Витебские таможенники при досмотре грузовика DAF, который приехал на территорию ЕАЭС из Великобритании, обнаружили, что заявленная стоимость мотоцикла, который шел в составе сборного груза, не соответствует действительности.</p><p><a href="https://auto.onliner.by/2026/12/24/motocikl-s-zanizhennoj-stoimostyu">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Трёхрежимный игровой монитор Philips Evnia с частотой до 710 Гц оценили в $238</title>
+      <link>https://4pda.to/2026/12/24/464849/tryokhrezhimnyj_igrovoj_monitor_philips_evnia_s_chastotoj_do_710_gts_otsenili_v_238/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464849/tryokhrezhimnyj_igrovoj_monitor_philips_evnia_s_chastotoj_do_710_gts_otsenili_v_238/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:30:00 +0000</pubDate>
+      <description><![CDATA[Philips пополнила линейку
+игровых мониторов Evnia 5000 моделью 27M4N5500VT. Особенностью новинки стала
+поддержка сразу трёх режимов работы, что позволяет пользователю выбирать между
+разрешением вплоть [...]]]></description>
+    </item>
+    <item>
+      <title>На сервисе отслеживания полетов теперь можно увидеть рейс Санта-Клауса</title>
+      <link>https://tech.onliner.by/go/806980</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/24/santa-claus-flightradar24</guid>
+      <pubDate>Thu, 24 Dec 2026 09:25:59 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/24/santa-claus-flightradar24"><img alt="" src="https://content.onliner.by/news/thumbnail/27d1b1ab465dc0be75cd79ebd7c2b691.jpg" /></a></p><p><p dir="ltr">На сервисе Flightradar24, который позволяет отслеживать движение самолетов в реальном времени, <a href="https://www.flightradar24.com/R3DN053/431974da" target="_blank">появился</a> необычный объект — сани Санта-Клауса. По <a href="https://www.flightradar24.com/blog/santa-tracker/" target="_blank">данным</a> ресурса, ежегодный полет начинается утром 23 декабря — в это время Санта отправляется в кругосветное путешествие, чтобы успеть доставить подарки детям к Рождеству. Отслеживать его можно на сайте Flightradar24 и в мобильном приложении сервиса.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/24/santa-claus-flightradar24">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>В новостройке возле Комаровки выставили на аукцион сразу много квартир. Цены от 241 000 рублей</title>
+      <link>https://realt.onliner.by/go/1150218</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/24/v-novostrojke-vozle-komarovki-3</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:51 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/24/v-novostrojke-vozle-komarovki-3"><img alt="" src="https://content.onliner.by/news/thumbnail/f617d0042c5abb69b9a10d1cfa8ea703.jpg" /></a></p><p>В жилом комплексе «Вера», который <a href="https://realt.onliner.by/2026/08/10/dom-vera" target="_blank">построили</a> недалеко от Комаровки на улице Веры Хоружей, 32, продолжают медленно, но верно реализовывать квартиры. Напомним, застройщик «Стройтрест №35» решил находить покупателей через аукцион. Очередной состоялся вчера. Ну а следующий <a href="https://mgcn.by/auction/квартиры-и-машино-места-на-ул-веры-хор-4/" target="_blank">запланирован</a> на 27 января следующего года — потенциальные новоселы как раз успеют отойти от новогодних праздников.
+</p><p><a href="https://realt.onliner.by/2026/12/24/v-novostrojke-vozle-komarovki-3">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Дизайн Galaxy S27 Pro и S27 Ultra раскрыт производителем аксессуаров</title>
+      <link>https://4pda.to/2026/12/24/464848/dizajn_galaxy_s27_pro_i_s27_ultra_raskryt_proizvoditelem_aksessuarov/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464848/dizajn_galaxy_s27_pro_i_s27_ultra_raskryt_proizvoditelem_aksessuarov/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description><![CDATA[Производитель защитных
+аксессуаров Armor-X добавил в свой каталог чехлы для всей будущей линейки
+Samsung Galaxy S27. Изображения старших моделей указывают на заметные изменения
+в оформлении блока камер, [...]]]></description>
+    </item>
+    <item>
+      <title>This Open Source Android Auto Alternative Ditches Google, Except for One Certificate</title>
+      <link>https://feed.itsfoss.com/link/24361/17576377/aare-android-auto-alternative</link>
+      <guid isPermaLink="false">6b2b4eb8f97c85000198a6d3</guid>
+      <pubDate>Thu, 24 Dec 2026 08:52:00 +0000</pubDate>
+      <description><![CDATA[a smartphone is shown connected to a car head unit via a usb-c wire, aare is shown running on the display]]></description>
+      <category>First Look</category>
+    </item>
+    <item>
+      <title>Школьник может исправить ошибку в контрольной и получить 10. Министр объяснил новые правила</title>
+      <link>https://people.onliner.by/go/1354032</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/24/shkolniki-mogut-ispravit-oshibku-v-kontrolnoj-i-poluchit-10-obyasnenie-ministra-obrazovaniya</guid>
+      <pubDate>Thu, 24 Dec 2026 08:46:27 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/24/shkolniki-mogut-ispravit-oshibku-v-kontrolnoj-i-poluchit-10-obyasnenie-ministra-obrazovaniya"><img alt="" src="https://content.onliner.by/news/thumbnail/2895c3ad42f09b57c08d70f27fb5bf6f.jpg" /></a></p><p>Белорусские школьники могут получить высший балл за контрольную работу, даже если сначала допустили ошибку, а затем сами ее исправили. Министр образования Андрей Иванец рассказал, почему правила оценки пересмотрели.
+</p><p><a href="https://people.onliner.by/2026/12/24/shkolniki-mogut-ispravit-oshibku-v-kontrolnoj-i-poluchit-10-obyasnenie-ministra-obrazovaniya">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>В Минске — больше 4000 рублей. Белстат рассказал, сколько зарабатывают белорусы</title>
+      <link>https://money.onliner.by/go/362028</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/24/v-minske-bolshe-4000-ruble</guid>
+      <pubDate>Thu, 24 Dec 2026 08:29:04 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/24/v-minske-bolshe-4000-ruble"><img alt="" src="https://content.onliner.by/news/thumbnail/2540fa209d2e846edca45cb4d1950640.jpg" /></a></p><p>Средняя зарплата белорусов в ноябре составила 3083,5 рубля, сообщает Белстат. В Минске этот показатель превысил 4000 рублей, а вот в некоторых областях недотянул и до 2700 рублей. Посмотрели, где и сколько зарабатывали белорусы в последний месяц осени.</p><p><a href="https://money.onliner.by/2026/12/24/v-minske-bolshe-4000-ruble">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>«Стали систематически нарушать ПДД». Что не устраивает водителей на этом перекрестке? (видео)</title>
+      <link>https://auto.onliner.by/go/1281024</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/stali-sistematicheski-narushat</guid>
+      <pubDate>Thu, 24 Dec 2026 08:27:09 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/stali-sistematicheski-narushat"><img alt="" src="https://content.onliner.by/news/thumbnail/20448ea37eff21f4f55ca0ee8966c5c9.jpg" /></a></p><p>Наш читатель рассказал о проблеме, с которой столкнулся на перекрестке улиц Аранской и Оранжерейной в Минске. Левый поворот из отдельной полосы по сигналу допсекции с основным зеленым — казалось бы, что может пойти не так? И все же водитель утверждает, что это место, где стали массово нарушать правила.</p><p><a href="https://auto.onliner.by/2026/12/24/stali-sistematicheski-narushat">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Рост на 3000%. В декабре фиксируется резкое увеличение количества кибератак</title>
+      <link>https://tech.onliner.by/go/806975</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/24/rost-na-3000-v-dekabre-fiksiruetsya-rezkoe-uvelichenie-kolichestva-kiberatak</guid>
+      <pubDate>Thu, 24 Dec 2026 08:23:33 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/24/rost-na-3000-v-dekabre-fiksiruetsya-rezkoe-uvelichenie-kolichestva-kiberatak"><img alt="" src="https://content.onliner.by/news/thumbnail/160ee7761f5bf3d63047b1b5f8faea72.jpg" /></a></p><p><p dir="ltr">Компания Cloudflare, один из крупнейших поставщиков интернет-инфраструктуры, сообщила, что количество обращений в ее группу реагирования на кибератаки <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" target="_blank">увеличилось</a> на 3000% с 1 декабря. По словам компании, хакеры все активнее используют ИИ-инструменты, причем среди атакующих есть и связанные с государствами организации.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/24/rost-na-3000-v-dekabre-fiksiruetsya-rezkoe-uvelichenie-kolichestva-kiberatak">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Поставить Google-сервисы на HUAWEI стало ещё проще — справится даже ваша бабушка</title>
+      <link>https://4pda.to/2026/12/24/464776/postavit_google_servisy_na_huawei_stalo_eschyo_prosche_spravitsya_dazhe_vasha_babushka/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464776/postavit_google_servisy_na_huawei_stalo_eschyo_prosche_spravitsya_dazhe_vasha_babushka/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+      <description><![CDATA[Чтобы получить сервисы Google на смартфоне HUAWEI, достаточно буквально пары нажатий: справится даже не особо сведущий в технике человек. Однако с недавних пор процесс стал ещё проще — в AppGallery появилось [...]]]></description>
+    </item>
+    <item>
+      <title>Представлен TCL C12M: телевизор с яркостью до 6500 нит и частотой до 300 Гц</title>
+      <link>https://4pda.to/2026/12/24/464845/predstavlen_tcl_c12m_televizor_s_yarkostyu_do_6500_nit_i_chastotoj_do_300_gts/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464845/predstavlen_tcl_c12m_televizor_s_yarkostyu_do_6500_nit_i_chastotoj_do_300_gts/</guid>
+      <pubDate>Thu, 24 Dec 2026 07:45:00 +0000</pubDate>
+      <description><![CDATA[В новую серию флагманских телевизоров TCL C12M вошли четыре модели с диагональю от 65 до 98 дюймов. Их главными особенностями стали подсветка SQD-Mini LED с яркостью до 6500 нит, широкий диапазон отображаемых [...]]]></description>
+    </item>
+    <item>
+      <title>«Великий камень» прирастает жильем. На днях здесь сдали второй арендный дом</title>
+      <link>https://realt.onliner.by/go/1150185</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/24/sdali-vtoroj-arendnyj-dom</guid>
+      <pubDate>Thu, 24 Dec 2026 07:43:48 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/24/sdali-vtoroj-arendnyj-dom"><img alt="" src="https://content.onliner.by/news/thumbnail/bc904d6542a745f4fefd0f00522f6a23.jpg" /></a></p><p>В последнее время только и разговоров, что об индустриальном парке «Великий камень», который находится в 25 км от Минска. Главным инфоповодом стал <a href="https://realt.onliner.by/2026/12/21/xotela-kupit-kvartiru-v-zhk-stone" target="_blank">старт продаж</a> квартир в коммерческом жилом комплексе, метр в котором стоит значительно ниже столичного. Цена, конечно, решает, но привлекла людей не только она. Как-никак, перспективы у этой локации заманчивые. Да, сейчас жилья там не много, но с каждым годом будет становиться все больше. Вот на днях сдали второй арендный дом. Смотрим, каким он получился.
+</p><p><a href="https://realt.onliner.by/2026/12/24/sdali-vtoroj-arendnyj-dom">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>FiiO выпустила игровой ЦАП KG13 с 50 звуковыми профилями и аппаратным эквалайзером</title>
+      <link>https://4pda.to/2026/12/24/464846/fiio_vypustila_igrovoj_tsap_kg13_s_50_zvukovymi_profilyami_i_apparatnym_ekvalajzerom/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464846/fiio_vypustila_igrovoj_tsap_kg13_s_50_zvukovymi_profilyami_i_apparatnym_ekvalajzerom/</guid>
+      <pubDate>Thu, 24 Dec 2026 07:30:00 +0000</pubDate>
+      <description><![CDATA[Очередной новинкой FiiO стал
+игровой
+ЦАП KG13 с дизайном в стиле ретро и оригинальным набором аппаратных элементов управления. Модель сочетает возможности
+игрового аудиоустройства с функциями усилителя [...]]]></description>
+    </item>
+    <item>
+      <title>Доллар снова дешевеет. Что происходит с курсами валют (обновлено)</title>
+      <link>https://money.onliner.by/go/362019</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/24/dollar-snova-desheveet-5</guid>
+      <pubDate>Thu, 24 Dec 2026 07:29:56 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/24/dollar-snova-desheveet-5"><img alt="" src="https://content.onliner.by/news/thumbnail/299de62a8beedc8828d69236d1231123.jpg" /></a></p><p>Доллар продолжает терять позиции и снова приближается к отметке в 3 рубля. Китайский юань тоже решил немного сдать назад, а российский рубль пока замер на месте. Смотрим, с какими курсами валют встречаем четверг, 24 декабря. Биткоин за последние сутки подорожал, сейчас находится вблизи отметки $47 745.
+</p><p><a href="https://money.onliner.by/2026/12/24/dollar-snova-desheveet-5">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>На проспекте Дзержинского водитель Volkswagen врезался в светофор и Ford</title>
+      <link>https://auto.onliner.by/go/1281017</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/24/vrezalsya-v-svetofor-i-ford</guid>
+      <pubDate>Thu, 24 Dec 2026 07:17:29 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/24/vrezalsya-v-svetofor-i-ford"><img alt="" src="https://content.onliner.by/news/thumbnail/0fbbe3def0e3a94c52e1137da58c6c99.jpg" /></a></p><p>23 декабря на проспекте Дзержинского возле дома №9 случилось ДТП. Там 56-летний водитель Volkswagen отвлекся от управления и врезался в светофор и автомобиль Ford.
+</p><p><a href="https://auto.onliner.by/2026/12/24/vrezalsya-v-svetofor-i-ford">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Гид по новогодним подаркам: умная периферия, ридер и телевизор будущего</title>
+      <link>https://4pda.to/2026/12/24/464708/gid_po_novogodnim_podarkam_umnaya_periferiya_rider_i_televizor_buduschego/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464708/gid_po_novogodnim_podarkam_umnaya_periferiya_rider_i_televizor_buduschego/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 +0000</pubDate>
+      <description><![CDATA[Выбирать подарки близким всегда непросто, ведь хочется не только угадать с функциональностью, но и передать свои эмоции. Умная техника — это способ сделать жизнь комфортнее, ярче и интереснее. Собрали [...]]]></description>
+    </item>
+    <item>
+      <title>Hisense показала холодильник PureSmart Duo со встроенным телевизором</title>
+      <link>https://4pda.to/2026/12/24/464840/hisense_pokazala_kholodilnik_puresmart_duo_so_vstroennym_televizorom/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464840/hisense_pokazala_kholodilnik_puresmart_duo_so_vstroennym_televizorom/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+      <description><![CDATA[Hisense анонсировала четырёхдверный холодильник PureSmart Duo объёмом 611 литров. Отличительной чертой модели стал встроенный в дверцу 21-дюймовый экран, на котором можно смотреть телеканалы в прямом эфире, [...]]]></description>
+    </item>
+    <item>
+      <title>Телевизоры Toshiba ZXSP получили 180-герцевые экраны RGB MiniLED</title>
+      <link>https://4pda.to/2026/12/24/464838/televizory_toshiba_zxsp_poluchili_180_gertsevye_ekrany_rgb_miniled/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464838/televizory_toshiba_zxsp_poluchili_180_gertsevye_ekrany_rgb_miniled/</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:00 +0000</pubDate>
+      <description><![CDATA[Toshiba презентовала серию телевизоров ZXSP, в которую вошли 75- и 85-дюймовые модели. Помимо разрешения 4K и частоты обновления 180 Гц, обе получили подсветку на основе RGB-светодиодов, антибликовое покрытие [...]]]></description>
+    </item>
+    <item>
+      <title>Бюджетный Nothing Phone (4c) лишится главной особенности смартфонов бренда</title>
+      <link>https://4pda.to/2026/12/24/464839/byudzhetnyj_nothing_phone_4c_lishitsya_glavnoj_osobennosti_smartfonov_brenda/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464839/byudzhetnyj_nothing_phone_4c_lishitsya_glavnoj_osobennosti_smartfonov_brenda/</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
+      <description><![CDATA[В сети появилось первое изображение Nothing Phone (4c), который должен стать одним из самых доступных устройств бренда. Согласно инсайду, ради снижения цены компания готова пожертвовать даже своими фирменными [...]]]></description>
+    </item>
+    <item>
+      <title>Acer представила двухрежимный 5K/2K-монитор для игр и работы</title>
+      <link>https://4pda.to/2026/12/24/464841/acer_predstavila_dvukhrezhimnyj_5k_2k_monitor_dlya_igr_i_raboty/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464841/acer_predstavila_dvukhrezhimnyj_5k_2k_monitor_dlya_igr_i_raboty/</guid>
+      <pubDate>Thu, 24 Dec 2026 04:45:00 +0000</pubDate>
+      <description><![CDATA[Семейство мониторов Acer пополнила 27-дюймовая модель ProDesigner PE270X, который сочетает широкий цветовой охват с возможностью переключения между разрешением 5K и 1440p. Кроме того, новинка позволяет [...]]]></description>
+    </item>
+    <item>
+      <title>Samsung Galaxy S27 с чипом Exynos 2700 протестировали в Geekbench</title>
+      <link>https://4pda.to/2026/12/24/464837/samsung_galaxy_s27_s_chipom_exynos_2700_protestirovali_v_geekbench/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/24/464837/samsung_galaxy_s27_s_chipom_exynos_2700_protestirovali_v_geekbench/</guid>
+      <pubDate>Thu, 24 Dec 2026 04:30:00 +0000</pubDate>
+      <description><![CDATA[В базе данных Geekbench 7 появились результаты испытаний ещё не анонсированного Samsung Galaxy S27 на базе нового процессора Exynos 2700. По количеству набранных баллов смартфон в среднем приблизился к [...]]]></description>
     </item>
     <item>
       <title>Thunderobot показала более доступную альтернативу мыши Logitech MX Master</title>
@@ -186,373 +558,12 @@ Honor разрабатывает свою [...]]]></description>
 VOIDJOY [...]]]></description>
     </item>
     <item>
-      <title>Samsung отходит от дешёвых смартфонов. Что искать взамен?</title>
-      <link>https://4pda.to/2026/12/23/464827/samsung_otkhodit_ot_deshyovykh_smartfonov_chto_iskat_vzamen/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464827/samsung_otkhodit_ot_deshyovykh_smartfonov_chto_iskat_vzamen/</guid>
-      <pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
-      <description><![CDATA[Samsung готовится сократить производство бюджетных смартфонов Galaxy A — если верить источникам корейских СМИ. Из-за кризиса на рынке комплектующих выпускать недорогие устройства становится всё менее выгодно. [...]]]></description>
-    </item>
-    <item>
-      <title>Портативный усилитель FiiO JadeAudio GIGAS 2 получил сменную батарею INR 21700 на 5000 мАч</title>
-      <link>https://4pda.to/2026/12/23/464805/portativnyj_usilitel_fiio_jadeaudio_gigas_2_poluchil_smennuyu_batareyu_inr_21700_na_5000_mach/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464805/portativnyj_usilitel_fiio_jadeaudio_gigas_2_poluchil_smennuyu_batareyu_inr_21700_na_5000_mach/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:50:00 +0000</pubDate>
-      <description><![CDATA[FiiO представила новый
-портативный усилитель JadeAudio GIGAS 2, рассчитанный на работу с
-требовательными наушниками. Устройство оснащено сменным аккумулятором, поддержкой
-регулировки коэффициента усиления [...]]]></description>
-    </item>
-    <item>
-      <title>Minix выпустила мини-ПК с графикой Arc B390 и собственным экраном</title>
-      <link>https://4pda.to/2026/12/23/464821/minix_vypustila_mini_pk_s_grafikoj_arc_b390_i_sobstvennym_ekranom/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464821/minix_vypustila_mini_pk_s_grafikoj_arc_b390_i_sobstvennym_ekranom/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:40:00 +0000</pubDate>
-      <description><![CDATA[Компания Minix представила компактную рабочую станцию EU738-AI Ultra, рассчитанную на ресурсоёмкие задачи и локальную работу с ИИ. Компьютер построен на производительном процессоре Intel с 64 ГБ оперативной [...]]]></description>
-    </item>
-    <item>
-      <title>А так можно было? Hollow Knight: Silksong получит ещё один большой бесплатный DLC</title>
-      <link>https://4pda.to/2026/12/23/464820/a_tak_mozhno_bylo_hollow_knight_silksong_poluchit_eschyo_odin_bolshoj_besplatnyj_dlc/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464820/a_tak_mozhno_bylo_hollow_knight_silksong_poluchit_eschyo_odin_bolshoj_besplatnyj_dlc/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:30:00 +0000</pubDate>
-      <description><![CDATA[Поклонники Hollow Knight: Silksong ещё не успели как следует освоиться в морских глубинах Sea of Sorrow, а Team Cherry уже готовит для них очередное приключение. В преддверии рождественских праздников [...]]]></description>
-    </item>
-    <item>
-      <title>В Минске вечерние пробки 10 баллов</title>
-      <link>https://auto.onliner.by/go/1280984</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/23/probki-10-ballov</guid>
-      <pubDate>Wed, 23 Dec 2026 15:40:54 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/23/probki-10-ballov"><img alt="" src="https://content.onliner.by/news/thumbnail/89536875b89a49512fd5b27e39c358c3.png" /></a></p><p>Вечерний час пик в самом разгаре — город стоит в 10-балльных пробках. Дорога домой будет долгой, а драматичности этому добавляет дождь. Надеемся, это не портит вам настроение перед праздниками.</p><p><a href="https://auto.onliner.by/2026/12/23/probki-10-ballov">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Обзор Infinix SMART 20e: бюджетный смартфон с NFC и экраном на 120 Гц</title>
-      <link>https://4pda.to/2026/12/23/464609/obzor_infinix_smart_20e_byudzhetnyj_smartfon_s_nfc_i_ekranom_na_120_gts/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464609/obzor_infinix_smart_20e_byudzhetnyj_smartfon_s_nfc_i_ekranom_na_120_gts/</guid>
-      <pubDate>Wed, 23 Dec 2026 15:30:00 +0000</pubDate>
-      <description><![CDATA[Кажется, в сегменте самых доступных смартфонов началась здоровая гонка. Ещё недавно за 12 тысяч рублей приходилось довольствоваться экраном с частотой 60 Гц и отсутствием бесконтактной оплаты, а сегодня [...]]]></description>
-    </item>
-    <item>
-      <title>ATK Gear выпустила компактную игровую клавиатуру с магнитными переключателями</title>
-      <link>https://4pda.to/2026/12/23/464811/atk_gear_vypustila_kompaktnuyu_igrovuyu_klaviaturu_s_magnitnymi_pereklyuchatelyami/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464811/atk_gear_vypustila_kompaktnuyu_igrovuyu_klaviaturu_s_magnitnymi_pereklyuchatelyami/</guid>
-      <pubDate>Wed, 23 Dec 2026 15:20:00 +0000</pubDate>
-      <description><![CDATA[ATK Gear представила новую механическую клавиатуру RS6 Cube с компактной раскладкой на 68 клавиш и&nbsp;датчиками Холла. Модель выполнена в минималистичном стиле с прозрачными клавишами и алюминиевым корпусом [...]]]></description>
-    </item>
-    <item>
-      <title>Началось! На границе уже растут очереди перед новогодними праздниками</title>
-      <link>https://auto.onliner.by/go/1280944</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/23/rastut-ocheredi</guid>
-      <pubDate>Wed, 23 Dec 2026 15:11:42 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/23/rastut-ocheredi"><img alt="" src="https://content.onliner.by/news/thumbnail/7ec94154372f8ebf430deaf1370eba45.jpg" /></a></p><p>Перед праздниками поток машин через границу резко вырос. По легковому направлению количество оформленных автомобилей возросло на 25%. В самых загруженных пунктах пропуска — «Брест», «Берестовица», «Брузги» и «Каменный Лог» — за последние дни оформлено вдвое больше легковушек, сообщают таможенные органы.</p><p><a href="https://auto.onliner.by/2026/12/23/rastut-ocheredi">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Новый баг в NVIDIA App нагружает процессор и SSD. Как это исправить?</title>
-      <link>https://4pda.to/2026/12/23/464803/novyj_bag_v_nvidia_app_nagruzhaet_protsessor_i_ssd_kak_eto_ispravit/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464803/novyj_bag_v_nvidia_app_nagruzhaet_protsessor_i_ssd_kak_eto_ispravit/</guid>
-      <pubDate>Wed, 23 Dec 2026 15:10:00 +0000</pubDate>
-      <description><![CDATA[Владельцы видеокарт GeForce обнаружили сбой в работе NVIDIA App, приводящий к&nbsp;повышенной нагрузке на процессор и сокращению ресурса SSD-накопителей. Официального решения пока нет — но уже найден «костыль» [...]]]></description>
-    </item>
-    <item>
-      <title>Sony предложила вспомнить, какие диски геймерам дарили в детстве. Что могло пойти не так?</title>
-      <link>https://4pda.to/2026/12/23/464817/sony_predlozhila_vspomnit_kakie_diski_gejmeram_darili_v_detstve_chto_moglo_pojti_ne_tak/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464817/sony_predlozhila_vspomnit_kakie_diski_gejmeram_darili_v_detstve_chto_moglo_pojti_ne_tak/</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[Следующий год станет концом&nbsp;эпохи — когда он завершится, Sony окончательно откажется от выпуска игр для PlayStation на дисках. На этом фоне сообщение официального немецкого аккаунта бренда произвело [...]]]></description>
-    </item>
-    <item>
-      <title>Завод «Белджи» отмечает 15-летие. За это время выпущено почти полмиллиона машин</title>
-      <link>https://auto.onliner.by/go/1280930</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/23/zavod-beldzhi-otmechaet-15-letie-za-eto-vremya-vypushheno-pochti-polmilliona-mashin</guid>
-      <pubDate>Wed, 23 Dec 2026 14:29:48 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/23/zavod-beldzhi-otmechaet-15-letie-za-eto-vremya-vypushheno-pochti-polmilliona-mashin"><img alt="" src="https://content.onliner.by/news/thumbnail/b85e94e11ce249c0f2fa45aff2e884ba.jpg" /></a></p><p>Завод «Белджи», что под Борисовом, отмечает свое 15-летие. Там подсчитали: с момента основания предприятие выпустило более 475 000 автомобилей.
-</p><p><a href="https://auto.onliner.by/2026/12/23/zavod-beldzhi-otmechaet-15-letie-za-eto-vremya-vypushheno-pochti-polmilliona-mashin">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Хотели углубить русло, а нашли древние монеты. Теперь к реке паломничество</title>
-      <link>https://money.onliner.by/go/361937</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/23/xoteli-uglubit-ruslo-a-nashli-drevnie-monety-teper-k-reke-palomnichestvo</guid>
-      <pubDate>Wed, 23 Dec 2026 14:23:55 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/23/xoteli-uglubit-ruslo-a-nashli-drevnie-monety-teper-k-reke-palomnichestvo"><img alt="" src="https://content.onliner.by/news/thumbnail/49ce7af8776b31aedddcbfb640066d2b.jpg" /></a></p><p>В Китае задумали углубить реку, чтобы снизить риск наводнений. Работы привели к осушению больших участков русла, и на появившемся из-под воды речном дне оказалось множество медных монет. Окрестные жители десятками собирались под каменным мостом начала XIX века и на корточках искали в грязи деньги династии Тан (618—907 гг).
-</p><p><a href="https://money.onliner.by/2026/12/23/xoteli-uglubit-ruslo-a-nashli-drevnie-monety-teper-k-reke-palomnichestvo">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Оцените трейлер «Кто угодно, кроме призраков» — хоррора от режиссера «Обсессии»</title>
-      <link>https://tech.onliner.by/go/806884</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/23/ocenite-trejler-kto-ugodno-krome-prizrakov-xorrora-ot-rezhissera-obsessii</guid>
-      <pubDate>Wed, 23 Dec 2026 14:15:11 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/23/ocenite-trejler-kto-ugodno-krome-prizrakov-xorrora-ot-rezhissera-obsessii"><img alt="" src="https://content.onliner.by/news/thumbnail/35be06f583f818dde92073e1ff88e75c.jpg" /></a></p><p>Focus Features опубликовала трейлер фильма под названием «Кто угодно, кроме призраков». Картину ставит Карри Баркер — он же поставил хоррор «Обсессия», который оказался хитовым.
-</p><p><a href="https://tech.onliner.by/2026/12/23/ocenite-trejler-kto-ugodno-krome-prizrakov-xorrora-ot-rezhissera-obsessii">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>Браконьеры застрелили медведя и благородного оленя. Им помогли работники лесхоза</title>
-      <link>https://people.onliner.by/go/1353912</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/23/brakonery-zastrelili-medvedya-i-blagorodnogo-olenya-im-pomogli-rabotniki-lesxoza</guid>
-      <pubDate>Wed, 23 Dec 2026 14:12:34 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/23/brakonery-zastrelili-medvedya-i-blagorodnogo-olenya-im-pomogli-rabotniki-lesxoza"><img alt="" src="https://content.onliner.by/news/thumbnail/80600b5285c2e5bcbb45762801df7062.jpg" /></a></p><p>В Витебской области будут судить четверых мужчин: они занимались незаконной охотой. Инициаторами были два иностранца, которым помогли работники лесхоза. Общий вред, нанесенный окружающей среде, оценили в сумму выше 148 тысяч рублей. Подробностями дела <a href="https://prokuratura.gov.by/ru/media/novosti/nadzor-za-resheniyami-po-ugolovnym-i-grazhdanskim-delam/krasnoknizhnyy-trofe23122026/" target="_blank">поделились</a> в Генеральной прокуратуре.
-</p><p><a href="https://people.onliner.by/2026/12/23/brakonery-zastrelili-medvedya-i-blagorodnogo-olenya-im-pomogli-rabotniki-lesxoza">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Microsoft исправила высокую нагрузку на процессор и утечку памяти в «Терминале»</title>
-      <link>https://4pda.to/2026/12/23/464818/microsoft_ispravila_vysokuyu_nagruzku_na_protsessor_i_utechku_pamyati_v_terminale/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464818/microsoft_ispravila_vysokuyu_nagruzku_na_protsessor_i_utechku_pamyati_v_terminale/</guid>
-      <pubDate>Wed, 23 Dec 2026 14:05:00 +0000</pubDate>
-      <description><![CDATA[Microsoft выпустила обновления Windows Terminal, устраняющие несколько проблем с производительностью и безопасностью. Новая стабильная версия 1.25.3521.0 и предварительная 1.26.3522.0 исправляют ошибки, [...]]]></description>
-    </item>
-    <item>
-      <title>OPPO Reno17 получил глобальную версию. Цена шокирует</title>
-      <link>https://4pda.to/2026/12/23/464816/oppo_reno17_poluchil_globalnuyu_versiyu_tsena_shokiruet/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464816/oppo_reno17_poluchil_globalnuyu_versiyu_tsena_shokiruet/</guid>
-      <pubDate>Wed, 23 Dec 2026 13:55:00 +0000</pubDate>
-      <description><![CDATA[Спустя примерно месяц после премьеры в Китае смартфоны серии OPPO Reno17 добрались до международного рынка. Пока за пределами Поднебесной появилось только две модели — Reno17 5G и Reno17 F 5G, которые [...]]]></description>
-    </item>
-    <item>
-      <title>Xiaomi показала компактный пауэрбанк на 10 000 мАч с выдвижным USB-кабелем</title>
-      <link>https://4pda.to/2026/12/23/464806/xiaomi_pokazala_kompaktnyj_pauerbank_na_10_000_mach_s_vydvizhnym_usb_kabelem/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464806/xiaomi_pokazala_kompaktnyj_pauerbank_na_10_000_mach_s_vydvizhnym_usb_kabelem/</guid>
-      <pubDate>Wed, 23 Dec 2026 13:50:00 +0000</pubDate>
-      <description><![CDATA[Xiaomi выпустила на мировой
-рынок портативный АКБ Power Bank 10000 55W. Модель оснащена аккумулятором ёмкостью 10 000 мАч и выдвижным кабелем USB Type-C длиной 70 см. Благодаря этому не нужно носить с [...]]]></description>
-    </item>
-    <item>
       <title>13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027</title>
       <link>https://feed.itsfoss.com/link/24361/17575557/best-foss-android-apps-2026-27</link>
       <guid isPermaLink="false">6b2901e2ded51a00019a7ff3</guid>
       <pubDate>Wed, 23 Dec 2026 13:48:36 +0000</pubDate>
       <description><![CDATA[a smartphone is shown with many apps installed, and the mascot for android is seen peeking out beside it]]></description>
       <category>List 📋</category>
-    </item>
-    <item>
-      <title>Samsung Display создала 83-дюймовую панель QD-OLED с яркостью 5200 нит</title>
-      <link>https://4pda.to/2026/12/23/464802/samsung_display_sozdala_83_dyujmovuyu_panel_qd_oled_s_yarkostyu_5200_nit/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464802/samsung_display_sozdala_83_dyujmovuyu_panel_qd_oled_s_yarkostyu_5200_nit/</guid>
-      <pubDate>Wed, 23 Dec 2026 13:40:00 +0000</pubDate>
-      <description><![CDATA[Samsung Display расширяет линейку
-QD-OLED-панелей для телевизоров и готовит к выпуску модель с рекордной для
-компании диагональю. Новинка также получила усовершенствованную конструкцию, которая должна [...]]]></description>
-    </item>
-    <item>
-      <title>Использовали «вешалок». В Беларуси выявили банду черных риелторов</title>
-      <link>https://realt.onliner.by/go/1150030</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/23/ispolzovali-veshalok</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:04 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/23/ispolzovali-veshalok"><img alt="" src="https://content.onliner.by/news/thumbnail/767cc1d8cd84667b05e10e4a5b5916f8.jpg" /></a></p><p>Черные риелторы, увы, никуда не делись. Новостей о подобных «коллективах», конечно, стало значительно меньше, чем еще пять, а уже тем более десять лет назад. Но тем не менее преступный бизнес жив. О криминальном квартете, который действовал на территории Бреста, <a href="https://sk.gov.by/ru/news-usk-brest-ru/view/oxotniki-za-nedvizhimostjju-uchastnikam-prestupnoj-gruppy-predjjavleno-obvinenie-16656/" target="_blank">рассказали</a> в Следственном комитете.
-</p><p><a href="https://realt.onliner.by/2026/12/23/ispolzovali-veshalok">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Take-Two опять зачистила PC-порты GTA VI. Игроки советуют компании создать собственный</title>
-      <link>https://4pda.to/2026/12/23/464815/take_two_opyat_zachistila_pc_porty_gta_vi_igroki_sovetuyut_kompanii_sozdat_sobstvennyj/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464815/take_two_opyat_zachistila_pc_porty_gta_vi_igroki_sovetuyut_kompanii_sozdat_sobstvennyj/</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:00 +0000</pubDate>
-      <description><![CDATA[Пока владельцы PC ждут официального анонса Grand Theft Auto VI для любимой платформы, юристы Take-Two продолжают бороться с результатами труда энтузиастов. На этот раз по требованию издателя на GitHub [...]]]></description>
-    </item>
-    <item>
-      <title>Стоит внимательно смотреть под ноги. В Минске ищут сережку, за помощь обещают $500</title>
-      <link>https://money.onliner.by/go/361939</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/23/stoit-vnimatelno-smotret-pod-nogi-v-minske-ishhut-serezhku-za-pomoshh-obeshhayut-500</guid>
-      <pubDate>Wed, 23 Dec 2026 13:20:46 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/23/stoit-vnimatelno-smotret-pod-nogi-v-minske-ishhut-serezhku-za-pomoshh-obeshhayut-500"><img alt="" src="https://content.onliner.by/news/thumbnail/76d99de635efd587831a3a0e277c21b8.jpg" /></a></p><p>Нельзя разлучать пары, созданные друг для друга. Сережек это касается тем более. Белоруска, потерявшая одно из украшений, обещает нашедшему благодарность в размере около 1,5 тыс. рублей.
-</p><p><a href="https://money.onliner.by/2026/12/23/stoit-vnimatelno-smotret-pod-nogi-v-minske-ishhut-serezhku-za-pomoshh-obeshhayut-500">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>В Life рассказали, сколько гигабайт трафика абоненты использовали с запуска 5G</title>
-      <link>https://tech.onliner.by/go/806865</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/23/v-life-rasskazali-skolko-gigabajt-trafika-abonenty-ispolzovali-s-zapuska-5g</guid>
-      <pubDate>Wed, 23 Dec 2026 13:19:14 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/23/v-life-rasskazali-skolko-gigabajt-trafika-abonenty-ispolzovali-s-zapuska-5g"><img alt="" src="https://content.onliner.by/news/thumbnail/cc1e1dde3d4d5bc3877b6940d8b9b94f.jpg" /></a></p><p>Оператор Life <a href="https://life.by/notice/news/life-has-summed-up-the-results-of-2026" target="_blank">подвел</a> итоги 2026 года, где среди прочего указал, какой объем мобильного интернет-трафика использовали абоненты с момента запуска сети 5G.
-</p><p><a href="https://tech.onliner.by/2026/12/23/v-life-rasskazali-skolko-gigabajt-trafika-abonenty-ispolzovali-s-zapuska-5g">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>В Минске сфотографировали редкий Bentley. Говорят, у него непростое прошлое</title>
-      <link>https://auto.onliner.by/go/1280910</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/23/v-minske-sfotografirovali-redkij-bentley-govoryat-u-nego-neprostoe-proshloe</guid>
-      <pubDate>Wed, 23 Dec 2026 13:15:40 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/23/v-minske-sfotografirovali-redkij-bentley-govoryat-u-nego-neprostoe-proshloe"><img alt="" src="https://content.onliner.by/news/thumbnail/df33435b6926d3366f243dbb49321964.jpg" /></a></p><p>Пользователь Threads <a href="https://www.threads.com/@sanchezzphoto/post/DhQILMlkUnl?xmt=AQG0YmDNTRrkOrRU7X1_PF2AS_bfUoBwFqpT-3C0hHolqIkR00fuyXdKft_kppCd6dKN5IU&amp;slof=1" target="_blank">сфотографировал</a> в Минске редкий Bentley Brooklands. Всего в мире было выпущено 550 экземпляров модели. И, к слову, похоже, именно этот авто мы <a href="https://auto.onliner.by/2015/06/08/bentley-brooklands" target="_blank">тестировали</a> в 2015 году.
-</p><p><a href="https://auto.onliner.by/2026/12/23/v-minske-sfotografirovali-redkij-bentley-govoryat-u-nego-neprostoe-proshloe">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>В Бобруйске деревья превратили в «обрубки». Возбуждено уголовное дело</title>
-      <link>https://realt.onliner.by/go/1149908</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/23/derevya-prevratili-v-obrubki</guid>
-      <pubDate>Wed, 23 Dec 2026 12:30:26 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/23/derevya-prevratili-v-obrubki"><img alt="" src="https://content.onliner.by/news/thumbnail/85a25620673daf14a913e81c552276fa.jpg" /></a></p><p>На то, что порой происходит с городскими деревьями, невозможно смотреть без слез. Сильные и здоровые растения превращают в «обрубки», которые, собравшись с силами, весной должны дать новые веточки. Уверены, вы видели такие «столбы» на улицах не раз. Замечают проблемы и те, кто «выше». На качество обрезки деревьев в одном из районов Бобруйска <a href="https://t.me/bobr_insp/1274" target="_blank">обратила внимание</a> городская и районная инспекция природных ресурсов и охраны окружающей среды.
-</p><p><a href="https://realt.onliner.by/2026/12/23/derevya-prevratili-v-obrubki">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Обзор Anker Soundcore Sleep Earbuds 4: наушники для дня и ночи</title>
-      <link>https://4pda.to/2026/12/23/464714/obzor_anker_soundcore_sleep_earbuds_4_naushniki_dlya_dnya_i_nochi/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464714/obzor_anker_soundcore_sleep_earbuds_4_naushniki_dlya_dnya_i_nochi/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:30:00 +0000</pubDate>
-      <description><![CDATA[Anker выпустила уже четвёртую модель TWS-наушников для сна — Soundcore Sleep Earbuds 4. Они на 20% компактнее предыдущих, шумоподавление в них мощнее на 3-5 дБ, а в кейсе есть беспроводная зарядка. Но [...]]]></description>
-    </item>
-    <item>
-      <title>Типичная ситуация: двое перестраиваются в одну полосу. Кто будет виноват в случае ДТП?  (видео)</title>
-      <link>https://auto.onliner.by/go/1280890</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/23/tipichnaya-situaciya-dvoe-perestraivayutsya-v-odnu-polosu-kto-budet-vinovat-v-sluchae-dtp</guid>
-      <pubDate>Wed, 23 Dec 2026 12:29:04 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/23/tipichnaya-situaciya-dvoe-perestraivayutsya-v-odnu-polosu-kto-budet-vinovat-v-sluchae-dtp"><img alt="" src="https://content.onliner.by/news/thumbnail/17179c9a66630ce127cea3e1b091ea06.jpg" /></a></p><p>Пользователь нашего форума запечатлел типичную дорожную ситуацию: он и водитель другой легковушки почти одновременно пытаются перестроиться в одну и ту же полосу. Происходит все на проспекте Жукова в Минске, в районе ТЦ Outleto. Кто был бы виноват, если бы произошла авария?
-</p><p><a href="https://auto.onliner.by/2026/12/23/tipichnaya-situaciya-dvoe-perestraivayutsya-v-odnu-polosu-kto-budet-vinovat-v-sluchae-dtp">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Милиция изъяла у хозяина собаку, которую он жестоко избивал на улице</title>
-      <link>https://people.onliner.by/go/1353891</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/23/miliciya-izyala-u-xozyaina-sobaku-kotoruyu-on-zhestoko-izbival-na-ulice</guid>
-      <pubDate>Wed, 23 Dec 2026 12:28:54 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/23/miliciya-izyala-u-xozyaina-sobaku-kotoruyu-on-zhestoko-izbival-na-ulice"><img alt="" src="https://content.onliner.by/news/thumbnail/16b7cc461a1855068e69f9424a660ac4.jpg" /></a></p><p>В Витебске у хозяина забрали собаку, к которой он применял насилие на улице. В чат-бот МВД написали очевидцы, которые видели, как мужчина бил животное поводком, дергал его и бросал на землю. Об этом <a href="https://vitbichi.by/news/obshchestvo/v_vitebske_militsiya_izyala_sobaku_kotoruyu_khozyain_zhestoko_izbival_na_progulke/" target="_blank">рассказало</a> издание «Витьбичи».
-</p><p><a href="https://people.onliner.by/2026/12/23/miliciya-izyala-u-xozyaina-sobaku-kotoruyu-on-zhestoko-izbival-na-ulice">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Ночью Польша открыла погранпереход «Брузги» для автобусов и грузовиков (обновлено)</title>
-      <link>https://auto.onliner.by/go/1280547</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/23/polsha-otkryvaet-pogranperexod-bruzgi-dlya-avtobusov-i-gruzovikov</guid>
-      <pubDate>Wed, 23 Dec 2026 12:20:43 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/23/polsha-otkryvaet-pogranperexod-bruzgi-dlya-avtobusov-i-gruzovikov"><img alt="" src="https://content.onliner.by/news/thumbnail/06129764f8d560f82cf376595b4a07ee.jpg" /></a></p><p>23 декабря в 02:00 польская сторона возобновила автобусное и грузовое сообщение через польский пункт пропуска «Кузница-Белостоцкая» (сопредельный белорусский — «Брузги»).
-</p><p><a href="https://auto.onliner.by/2026/12/23/polsha-otkryvaet-pogranperexod-bruzgi-dlya-avtobusov-i-gruzovikov">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Минцифры: к 2030 году 5G будет доступен лишь 10% населения России</title>
-      <link>https://4pda.to/2026/12/23/464814/mintsifry_k_2030_godu_5g_budet_dostupen_lish_10_naseleniya_rossii/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464814/mintsifry_k_2030_godu_5g_budet_dostupen_lish_10_naseleniya_rossii/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:20:00 +0000</pubDate>
-      <description><![CDATA[Согласно проекту обновлённой стратегии развития отрасли связи, распространение сетей пятого поколения в России в ближайшие годы останется ограниченным. По информации издания «Коммерсантъ», ознакомившегося [...]]]></description>
-    </item>
-    <item>
-      <title>Деньги мимо кассы, зарплата «в конвертах». Организация задолжала почти 50 тысяч рублей налогов</title>
-      <link>https://money.onliner.by/go/361926</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/23/v-obshhepite-prinyali-147-tysyach-rublej-mimo-kassy-skolko-nalogov-prishlos-doplatit-organizacii</guid>
-      <pubDate>Wed, 23 Dec 2026 12:17:48 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/23/v-obshhepite-prinyali-147-tysyach-rublej-mimo-kassy-skolko-nalogov-prishlos-doplatit-organizacii"><img alt="" src="https://content.onliner.by/news/thumbnail/bbd252af930b375e8fa4098b000d526c.jpg" /></a></p><p>Крестьянско-фермерское хозяйство принимало у себя гостей, развлекало и кормило, а оплату принимало наличкой. Мимо кассы прошло больше 147 тыс. рублей. Еще от клиентов приняли больше 305 тыс., но эти деньги не были зачислены на счета, а остались у должностных лиц организации. И это не все нарушения КФХ.
-</p><p><a href="https://money.onliner.by/2026/12/23/v-obshhepite-prinyali-147-tysyach-rublej-mimo-kassy-skolko-nalogov-prishlos-doplatit-organizacii">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Представлены телевизоры REDMI TV A Pro 2027 с диагональю от 43&amp;quot; и частотой до 300 Гц</title>
-      <link>https://4pda.to/2026/12/23/464808/predstavleny_televizory_redmi_tv_a_pro_2027_s_diagonalyu_ot_43_quot_i_chastotoj_do_300_gts/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464808/predstavleny_televizory_redmi_tv_a_pro_2027_s_diagonalyu_ot_43_quot_i_chastotoj_do_300_gts/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:10:00 +0000</pubDate>
-      <description><![CDATA[Xiaomi выпустила в Китае серию телевизоров REDMI TV A Pro 2027 с разрешением 4K и диагоналями от 43 до 75 дюймов. Старшие версии получили повышенную частоту обновления, поддержку VRR и технологии повышения [...]]]></description>
-    </item>
-    <item>
-      <title>После столкновения Belgee и Changan выехали за пределы проезжей части (видео)</title>
-      <link>https://auto.onliner.by/go/1280881</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/23/sexali-s-dorogi</guid>
-      <pubDate>Wed, 23 Dec 2026 12:08:27 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/23/sexali-s-dorogi"><img alt="" src="https://content.onliner.by/news/thumbnail/9a6f1a6a302912255d28489045a62fa6.jpg" /></a></p><p>ГАИ Минска рассказала о ДТП, которое случилось сегодня днем рядом с домом №21 по проспекту Дзержинского. Столкнулись два автомобиля: Belgee и Changan. После удара обе машины выехали за пределы проезжей части. </p><p><a href="https://auto.onliner.by/2026/12/23/sexali-s-dorogi">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Эксперты назвали десять игр с лучшей графикой в 2026 году [ВИДЕО]</title>
-      <link>https://4pda.to/2026/12/23/464813/eksperty_nazvali_desyat_igr_s_luchshej_grafikoj_v_2026_godu_video/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464813/eksperty_nazvali_desyat_igr_s_luchshej_grafikoj_v_2026_godu_video/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-      <description><![CDATA[Пока пресса спорит о достоинствах сюжета и геймплея, технические эксперты Digital Foundry оценивают работу художников и программистов. В этом году их главным фаворитом стала GTA VI.
-В десятке нашлось [...]]]></description>
-    </item>
-    <item>
-      <title>Самая низкая оценка в трилогии. Заключительная часть «Джуманджи» не нравится критикам</title>
-      <link>https://tech.onliner.by/go/806857</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/23/snova-proval-dzhumandzhi-velikij-pobeg-poluchil-lish-50-odobreniya</guid>
-      <pubDate>Wed, 23 Dec 2026 11:49:29 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/23/snova-proval-dzhumandzhi-velikij-pobeg-poluchil-lish-50-odobreniya"><img alt="" src="https://content.onliner.by/news/thumbnail/3d9a55241a629b5443ba63dd0b5df36d.jpg" /></a></p><p>В зарубежный прокат фильм «Джуманджи: Великий побег» выходит уже 25 декабря — критики успели оценить заключительную часть трилогии немного заранее. Кажется, хвалебных отзывов ожидать не стоит: обозреватели, наоборот, называют проект едва ли не самым неоднозначным в серии.
-</p><p><a href="https://tech.onliner.by/2026/12/23/snova-proval-dzhumandzhi-velikij-pobeg-poluchil-lish-50-odobreniya">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>Пенсионерка попала под колеса Land Rover на переходе. Видео (видео)</title>
-      <link>https://auto.onliner.by/go/1280877</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/23/popala-pod-kolesa</guid>
-      <pubDate>Wed, 23 Dec 2026 11:26:41 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/23/popala-pod-kolesa"><img alt="" src="https://content.onliner.by/news/thumbnail/02fed45c6fbebdb3ecb8e23df7bb87ac.jpg" /></a></p><p>Сегодня днем в Минске 37-летняя водитель автомобиля Land Rover при повороте налево на проспект Рокоссовского сбила 88-летнюю женщину.</p><p><a href="https://auto.onliner.by/2026/12/23/popala-pod-kolesa">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Остановили за неправильный поворот — а она уехала с $100. Операция «Тайный Санта» от полиции</title>
-      <link>https://money.onliner.by/go/361901</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/23/vmesto-shtrafa-100-policejskie-provodyat-operaciyu-tajnyj-santa</guid>
-      <pubDate>Wed, 23 Dec 2026 11:05:49 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/23/vmesto-shtrafa-100-policejskie-provodyat-operaciyu-tajnyj-santa"><img alt="" src="https://content.onliner.by/news/thumbnail/1a39202f9a027eb16efc9728c8c3cf46.jpg" /></a></p><p>Во Флориде за неправильный поворот остановили женщину. Полицейские заметили, что водитель явно расстроена. Американка оказалась матерью-одиночкой, которая ехала на одну из двух работ. Мысль о получении штрафа за нарушение правил дорожного движения только усиливала и без того сильный стресс. Однако вместо штрафа полицейский вручил женщине 100-долларовую купюру (около 300 рублей).
-</p><p><a href="https://money.onliner.by/2026/12/23/vmesto-shtrafa-100-policejskie-provodyat-operaciyu-tajnyj-santa">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>«Была 220-я, зашла в 16:25». Девушка — об очереди на квартиры в ЖК Stone</title>
-      <link>https://realt.onliner.by/go/1149954</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/23/ob-ocheredi-na-kvartiry-v-zhk-stone</guid>
-      <pubDate>Wed, 23 Dec 2026 11:00:48 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/23/ob-ocheredi-na-kvartiry-v-zhk-stone"><img alt="" src="https://content.onliner.by/news/thumbnail/21c20f7dd59cdd490482e1242f643c96.jpg" /></a></p><p>Попытка купить относительно недорогие метры в столице и пригороде давно превратилась в квест. Выбрать подъезд, квартиру и этаж — уже недостаточно. Надо заранее записаться в очередь из желающих, приходить на переклички и дежурить, согласно графику, под офисом. Те, кто появляются день в день, обречены на провал, если, конечно, не претендуют на самые просторные варианты.
-</p><p><a href="https://realt.onliner.by/2026/12/23/ob-ocheredi-na-kvartiry-v-zhk-stone">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Обзор Honor Choice Headphones Max: повод для гордости</title>
-      <link>https://4pda.to/2026/12/23/464760/obzor_honor_choice_headphones_max_povod_dlya_gordosti/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464760/obzor_honor_choice_headphones_max_povod_dlya_gordosti/</guid>
-      <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-      <description><![CDATA[Техники Honor Choice у нас побывало немало, но полноразмерные беспроводные наушники попали к нам впервые. Получаются ли такие устройства у производителя так же хорошо, как TWS-модели, и стоит ли рассматривать [...]]]></description>
-    </item>
-    <item>
-      <title>В Израиле нашли подземные мастерские, которым 4700 лет. Что в них делали?</title>
-      <link>https://tech.onliner.by/go/806847</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/23/v-izraile-nashli-podzemnye-masterskie-kotorym-4700-let-chto-v-nix-delali</guid>
-      <pubDate>Wed, 23 Dec 2026 10:59:26 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/23/v-izraile-nashli-podzemnye-masterskie-kotorym-4700-let-chto-v-nix-delali"><img alt="" src="https://content.onliner.by/news/thumbnail/b0538337cd5927215d3224856359a034.jpg" /></a></p><p>Под жилыми домами поселения Гиват-Зикит на юге Израиля нашли скрытые мастерские, где 4700 лет назад перерабатывали оливки и, скорее всего, виноград. Вероятно, подземные помещения такого типа помогали населению местности того периода хранить запасы. Подробнее <a href="https://arkeonews.net/secret-olive-oil-workshops-revealed-in-rock-cut-caves-beneath-bronze-age-village-homes/" target="_blank">пишет</a> arkeonews.
-</p><p><a href="https://tech.onliner.by/2026/12/23/v-izraile-nashli-podzemnye-masterskie-kotorym-4700-let-chto-v-nix-delali">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
-      <title>В Солигорском районе мужчина трагически погиб прямо за столом</title>
-      <link>https://people.onliner.by/go/1353838</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/23/v-soligorskom-rajone-muzhchina-tragicheski-pogib-pryamo-za-stolom</guid>
-      <pubDate>Wed, 23 Dec 2026 10:47:46 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/23/v-soligorskom-rajone-muzhchina-tragicheski-pogib-pryamo-za-stolom"><img alt="" src="https://content.onliner.by/news/thumbnail/456278c1e76b776b5f50f6c20faabc7f.jpg" /></a></p><p>Трагический случай произошел в сентябре в Солигорском районе: пожилому мужчине стало плохо во время приема пищи, он потерял сознание. Прибывшая скорая помощь зафиксировала смерть, <a href="https://sudexpert.gov.by/ru/list_news_occurrence_n.html?news_id=15929" target="_blank">сообщает</a> Госкомитет судебных экспертиз.
-</p><p><a href="https://people.onliner.by/2026/12/23/v-soligorskom-rajone-muzhchina-tragicheski-pogib-pryamo-za-stolom">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>SteamOS научится работать с видеокартами GeForce без «танцев с бубном»</title>
-      <link>https://4pda.to/2026/12/23/464804/steamos_nauchitsya_rabotat_s_videokartami_geforce_bez_tantsev_s_bubnom/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464804/steamos_nauchitsya_rabotat_s_videokartami_geforce_bez_tantsev_s_bubnom/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:45:00 +0000</pubDate>
-      <description><![CDATA[Valve продолжает расширять
-поддержку видеокарт NVIDIA в своей игровой операционной системе. В тестовой сборке SteamOS 3.10 появился встроенный драйвер, позволяющий запускать игры без установки стороннего [...]]]></description>
-    </item>
-    <item>
-      <title>Игровой ноутбук MSI Cyborg 15 C3M без дискретной видеокарты оценён в €1606</title>
-      <link>https://4pda.to/2026/12/23/464800/igrovoj_noutbuk_msi_cyborg_15_c3m_bez_diskretnoj_videokarty_otsenyon_v_1606/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464800/igrovoj_noutbuk_msi_cyborg_15_c3m_bez_diskretnoj_videokarty_otsenyon_v_1606/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
-      <description><![CDATA[Компания MSI выпустила
-ноутбук Cyborg 15 C3M с процессором Intel
-Panther Lake. Устройство со встроенным видеоядром Intel Arc B390 позиционируется как универсальное решение для игр,
-творчества и работы [...]]]></description>
-    </item>
-    <item>
-      <title>AOC анонсировала киберспортивный монитор AGON с частотой 620 Гц</title>
-      <link>https://4pda.to/2026/12/23/464797/aoc_anonsirovala_kibersportivnyj_monitor_agon_s_chastotoj_620_gts/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464797/aoc_anonsirovala_kibersportivnyj_monitor_agon_s_chastotoj_620_gts/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
-      <description><![CDATA[Ассортимент игровых мониторов AOC пополнила модель AGON AGP257FK6, которая уже успела побывать на киберспортивных турнирах. Новинка получила матрицу Fast IPS с частотой обновления 620 Гц и специальным [...]]]></description>
-    </item>
-    <item>
-      <title>Resident Evil Requiem взломали — авторы удалили из игры Denuvo</title>
-      <link>https://4pda.to/2026/12/23/464809/resident_evil_requiem_vzlomali_avtory_udalili_iz_igry_denuvo/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/23/464809/resident_evil_requiem_vzlomali_avtory_udalili_iz_igry_denuvo/</guid>
-      <pubDate>Wed, 23 Dec 2026 09:45:00 +0000</pubDate>
-      <description><![CDATA[Издатели частенько удаляют защиту Denuvo после первых месяцев взрывных продаж — так поступила и Capcom с Resident Evil: Requiem. Игра сразу же оказалась на трекерах.
-[youtube=9lrThxCoznw:640:360:::0]
-Спустя [...]]]></description>
     </item>
     <item>
       <title>KDE Joins the "Own Your Phone" Movement in the EU</title>
@@ -568,14 +579,6 @@ Panther Lake. Устройство со встроенным видеоядро�
       <guid isPermaLink="false">6b28b62a24dde30001c72d47</guid>
       <pubDate>Tue, 22 Dec 2026 06:10:30 +0000</pubDate>
       <description><![CDATA[a libreoffice and document foundation-themed banner with a clipped piece of paper and a pencil visible]]></description>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Could This be the Future of KDE Plasma Desktop?</title>
-      <link>https://feed.itsfoss.com/link/24361/17574372/kde-oxygen-labs-experiments</link>
-      <guid isPermaLink="false">6b28d529ded51a00019a7ef2</guid>
-      <pubDate>Mon, 21 Dec 2026 12:57:57 +0000</pubDate>
-      <description><![CDATA[kde-themed banner that showcases an experimental glassy look for the interface]]></description>
       <category>News</category>
     </item>
   </channel>
