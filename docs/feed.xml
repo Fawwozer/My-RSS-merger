@@ -5,7 +5,7 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Sun, 27 Dec 2026 12:43:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:54:34 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
     <item>
@@ -17,19 +17,91 @@
       <category>Gaming 🎮</category>
     </item>
     <item>
-      <title>Главное за неделю: судьба Anna’s Archive, презентация REDMI Note 18 Pro Max и обзор Honor Watch X5 Play</title>
-      <link>https://4pda.to/2026/12/26/464928/glavnoe_za_nedelyu_sudba_anna_s_archive_prezentatsiya_redmi_note_18_pro_max_i_obzor_honor_watch_x5_play/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464928/glavnoe_za_nedelyu_sudba_anna_s_archive_prezentatsiya_redmi_note_18_pro_max_i_obzor_honor_watch_x5_play/</guid>
-      <pubDate>Sat, 26 Dec 2026 06:30:00 +0000</pubDate>
-      <description><![CDATA[На этой неделе удалось выяснить, что произошло с пиратской онлайн-библиотекой Anna’s Archive и куда делись миллионы книг, которые в ней хранились. Также сотрудники REDMI представили в Китае смартфон Note [...]]]></description>
-    </item>
-    <item>
       <title>From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026</title>
       <link>https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026</link>
       <guid isPermaLink="false">6b2ba1aff97c85000198a951</guid>
       <pubDate>Fri, 25 Dec 2026 09:12:00 +0000</pubDate>
       <description><![CDATA[2026 christmas-themed banner that shows a penguin and a bunch of illustrations]]></description>
       <category>List 📋</category>
+    </item>
+    <item>
+      <title>Велосипедный фонарь Cyclami AM9 может накачивать шины</title>
+      <link>https://4pda.to/2026/12/27/464717/velosipednyj_fonar_cyclami_am9_mozhet_nakachivat_shiny/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/27/464717/velosipednyj_fonar_cyclami_am9_mozhet_nakachivat_shiny/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:55:00 +0000</pubDate>
+      <description><![CDATA[Компания Cyclami представила уникальный аксессуар для велосипедов. AM9 представляет собой&nbsp;задний фонарь со встроенным электрическим насосом, который крепится под седлом и снимается одним движением. [...]]]></description>
+    </item>
+    <item>
+      <title>Seiko выпустила прикроватные часы с радио и ручной подзарядкой</title>
+      <link>https://4pda.to/2026/12/27/464718/seiko_vypustila_prikrovatnye_chasy_s_radio_i_ruchnoj_podzaryadkoj/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/27/464718/seiko_vypustila_prikrovatnye_chasy_s_radio_i_ruchnoj_podzaryadkoj/</guid>
+      <pubDate>Sun, 27 Dec 2026 18:15:00 +0000</pubDate>
+      <description><![CDATA[Японская компания Seiko представила новые многофункциональные прикроватные часы KR526W. Аксессуар&nbsp;показывает время, работает как будильник и радиоприёмник, а при отключении электричества может помочь [...]]]></description>
+    </item>
+    <item>
+      <title>Универсал NIO ET5 Touring на 646 л. с. поддерживает быструю замену АКБ</title>
+      <link>https://4pda.to/2026/12/27/464720/universal_nio_et5_touring_na_646_l_s_podderzhivaet_bystruyu_zamenu_akb/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/27/464720/universal_nio_et5_touring_na_646_l_s_podderzhivaet_bystruyu_zamenu_akb/</guid>
+      <pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[Китайская компания NIO представила новое поколение электрического универсала ET5 Touring. Модель выделяется мощностью до 646 л. с., крупным экраном на передней панели и запасом хода до&nbsp;805 км. 
+Автомобиль [...]]]></description>
+    </item>
+    <item>
+      <title>YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server</title>
+      <link>https://feed.itsfoss.com/link/24361/17577468/yourflix</link>
+      <guid isPermaLink="false">6b312530f97c850001997dce</guid>
+      <pubDate>Sun, 27 Dec 2026 17:01:12 +0000</pubDate>
+      <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/yourflix-home.jpg" /></figure>
+<p>If you have a folder full of movies and TV shows, you've probably looked at Jellyfin or Plex at some point. They turn a messy collection into a proper library, with posters, summaries and a "continue watching" row.</p><p>But they're servers. You install them, keep them running, create users, set up libraries, and then open a browser or a client app to watch. That's worth it if you stream to your TV and phone from a homelab.</p><p>It's a lot of work if you just want to enjoy the movies sitting on your own disk. That's why I created YourFlix. </p><h2 id="yourflix-a-media-server-interface-minus-the-server">YourFlix: a media server interface, minus the server</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="YourFlix home screen with a featured movie and rows of posters" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-home.jpg" width="1440" /><figcaption><span style="white-space: pre-wrap;">The YourFlix home screen</span></figcaption></figure><p>YourFlix is a regular desktop app for Linux. You point it at the folders where you keep your movies and TV shows, and it builds a library out of them, with posters, backdrops, cast and ratings. The videos play right inside the app.</p><p>There's no server, no account, and nothing running in the background once you close it. Your video files are never renamed, moved or modified.</p><p>Underneath, it runs MPV, one of the <a href="https://itsfoss.com/video-players-linux/" rel="noreferrer">best video players</a> out there. For the user interface, YourFlix uses Flutter.</p><h2 id="your-local-movies-displayed-like-netflix">Your local movies, displayed like Netflix</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="YourFlix library rows for Continue Watching, Recently Added, Movies and TV Shows" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-library.jpg" width="1440" /><figcaption><span style="white-space: pre-wrap;">Library rows, with Continue Watching at the top</span></figcaption></figure><p>When you add a folder, YourFlix scans it and works out what each file is from its name. A file called <code>Sintel (2010).mkv</code> becomes the movie Sintel. A file named <code>Show/Season 1/Show.S01E02.mkv</code> becomes the second episode of that show. </p><p>It then fetches the details from <a href="https://www.themoviedb.org/" rel="noreferrer">TMDB</a>. The home screen shows a large featured title at the top, followed by rows for Continue Watching, Recently Added, Movies, TV Shows and genres.</p><p>Posters, backdrops and episode thumbnails are downloaded as soon as a title is matched. So your library keeps working when you're offline, which is handy on a laptop.</p><h2 id="get-movie-details-cast-and-more">Get movie details, cast and more</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="YourFlix movie details page with summary, cast and Fix Match button" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-movie.jpg" width="1440" /><figcaption><span style="white-space: pre-wrap;">The details page for a movie</span></figcaption></figure><p>Opening a title shows its summary, genres, director, cast, rating and runtime, along with a trailer button (plays on YouTube) and links to TMDB and IMDb. Play picks up from where you stopped earlier.</p><p>TV shows list their episodes season by season, with thumbnails and summaries, and mark the ones you've already watched. When an episode ends, the next one starts on its own.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="YourFlix episode list for a TV show with thumbnails and watched markers" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-episodes.jpg" width="1440" /><figcaption><span style="white-space: pre-wrap;">Episodes, with what you've already watched</span></figcaption></figure><p>The player is libmpv, so it handles almost any video format and uses hardware decoding. It picks up embedded subtitles and <code>.srt</code>, <code>.ass</code> or <code>.vtt</code> files sitting next to the video, and you can load one from a file too. ASS styling is kept, and you can switch audio tracks.</p><p>It supports the usual shortcuts that you find in most video players. Space plays or pauses, the arrow keys seek and change the volume, F goes fullscreen and N jumps to the next episode.</p><h2 id="you-can-fix-the-wrong-movie-match">You can fix the wrong movie match</h2><p>Matching by file name is not perfect. A file called <code>Spring.mkv</code> could match any of several films with that name, and a remake can get mixed up with the original.</p><p>That's what Fix Match is for. You open the title, click Fix Match.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Fix match feature in YourFlix" class="kg-image" height="676" src="https://itsfoss.com/content/images/2026/12/fix-match-1-1.webp" width="1200" /><figcaption><span style="white-space: pre-wrap;">You can fix wrong titles</span></figcaption></figure><p>Clicking on that opens a pop-up that shows matching titles. You can also type your own titles. after all, who knows about the video file better than you? Pick the right result. Your choice stays even when you refresh the details later.</p><figure class="kg-card kg-image-card"><img alt="Fix match in Yourflix" class="kg-image" height="542" src="https://itsfoss.com/content/images/2026/12/fix-match-2.webp" width="1200" /></figure><p>Quick tip: Adding the year to your file names avoids most of these mix-ups in the first place.</p><h2 id="tmdb-by-default-but-you-can-add-imdb-on-your-own">TMDB by default but you can add IMDB on your own</h2><p>YourFlix ships with a built-in key TMDB API, so it works as soon as you install it. You can still add your own TMDB key in Settings if you prefer.</p><p>If you'd rather see IMDb ratings and plots, you can switch the source to IMDb. IMDb doesn't give API keys to individuals, so YourFlix gets that data through OMDb, which hands out free keys good for 1,000 requests a day.</p><figure class="kg-card kg-image-card"><img alt="Add IMDB key in YourFlix" class="kg-image" height="858" src="https://itsfoss.com/content/images/2026/12/add-key-yourflix.webp" width="1200" /></figure><p>There's a trade-off, though. IMDb data has no backdrops, cast photos or episode thumbnails, which is why TMDB stays the default.</p><p>Settings also shows how much disk space YourFlix's image cache and data take. </p><div class="kg-card kg-callout-card kg-callout-card-green"><div class="kg-callout-emoji">&#128161;</div><div class="kg-callout-text">YourFlix only needs internet when you scan the library (local video folders). Once it's done, changes will be visible even without the internet. YourFlix will keep on working without internet.</div></div><h2 id="rough-edges">Rough edges</h2><p>YourFlix is young software, and I'd rather you hear about the limits from us. It runs on Linux only, and the ready-made packages are for 64-bit Intel and AMD machines. There's no Flatpak yet.</p><p>The <code>.deb</code> package needs Ubuntu 24.04 or newer, Debian 13 or newer, or a distribution based on them, like Linux Mint 22. Everyone else gets a tarball with an install script, plus a dependency on mpv from your distribution.</p><p>YourFlix was also developed with the help of AI coding tools. Expect some rough edges, and please report bugs when you hit them.</p><p>A few things are on the ideas list, without any promises: a way to browse movies by category, automatic subtitle downloads through OpenSubtitles, import and export of your library and watch progress, and a cleanup tool for unused thumbnails.</p><h2 id="installing-yourflix">Installing YourFlix</h2><div class="kg-card kg-callout-card kg-callout-card-blue"><div class="kg-callout-emoji">&#128203;</div><div class="kg-callout-text">I developed this with the assistance of AI, assuming the role of a project manager and tester.</div></div><p>Download the latest version from the <a href="https://github.com/itsfoss/yourflix/releases">releases page on GitHub</a>. It's a download of about 8 MB.</p><p>On Ubuntu, Debian and their derivatives, grab the <code>.deb</code> file and install it from the terminal:</p><pre><code class="language-bash">sudo apt install ./yourflix_*_amd64.deb</code></pre><p>On other distributions, <strong>install mpv from your package manager first</strong>. Then download the <code>.tar.xz</code> file, extract it and run the installer. It installs YourFlix in your home directory, with an app menu entry. No root or sudo needed.</p><pre><code class="language-bash">tar -xJf yourflix-*-linux-x64.tar.xz
+cd yourflix-*-linux-x64
+./install.sh</code></pre><p>The source code, along with docs for naming your files and setting up IMDb, is in the <a href="https://github.com/itsfoss/yourflix">YourFlix GitHub repository</a>. You can report bugs and request features there, or through our <a href="https://itsfoss.com/contact-us/">contact form</a>.</p><div class="kg-card kg-callout-card kg-callout-card-blue"><div class="kg-callout-emoji">&#128203;</div><div class="kg-callout-text">You'll be notified about new versions in the app itself. I also plan to provide an apt repository that should make it easier to get updates for Debian and Ubuntu users at least.</div></div><h2 id="share-your-feedback">Share your feedback </h2><p>I created this software after a brief discussion with my colleague Sreenath. I was suggesting he try Jellyfin and he said that he primarily uses his computer and sees no need to setup a server.</p><p>And that gave me the idea for YourFlix. A simple video player that points to existing movie folders, fetches the details, and displays them beautifully.</p><p>It is in early stages of display and I do have plans to add a few more features like a way to browse movies by category, automatic subtitle downloads through OpenSubtitles, import and export of your library and watch progress, and a cleanup tool for unused thumbnails.</p><p>Do give it a try and let me know what you dislike about it ;)</p>
+<img height="1" src="https://feed.itsfoss.com/link/24361/17577468.gif" width="1" />]]></description>
+      <category>First Look</category>
+    </item>
+    <item>
+      <title>Камера Await автоматически заказывает печать сделанных фото</title>
+      <link>https://4pda.to/2026/12/27/464719/kamera_await_avtomaticheski_zakazyvaet_pechat_sdelannykh_foto/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/27/464719/kamera_await_avtomaticheski_zakazyvaet_pechat_sdelannykh_foto/</guid>
+      <pubDate>Sun, 27 Dec 2026 16:30:00 +0000</pubDate>
+      <description><![CDATA[Швейцарская компания Rolling Square выпустила необычную цифровую камеру Await. У неё нет привычного экрана для просмотра кадров. Вместо этого камера отправляет снимки в приложение, а затем может автоматически [...]]]></description>
+    </item>
+    <item>
+      <title>Белорус нашел $100 возле магазина и три года хранил купюру. А потом начались проблемы</title>
+      <link>https://money.onliner.by/go/362220</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/27/belorus-nashel-100-vozle</guid>
+      <pubDate>Sun, 27 Dec 2026 15:52:04 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/27/belorus-nashel-100-vozle"><img alt="" src="https://content.onliner.by/news/thumbnail/045136bbdaded2c18ae40203bdf4766e.jpg" /></a></p><p>Более трех лет 50-летний житель Березы хранил среди своих сбережений стодолларовую купюру, которую когда-то нашел на улице. О том, что деньги ненастоящие, мужчина узнал только во время визита в банк.</p><p><a href="https://money.onliner.by/2026/12/27/belorus-nashel-100-vozle">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>В Ольшанах открыли Дом молитвы на 3000 человек</title>
+      <link>https://realt.onliner.by/go/1150528</link>
+      <guid isPermaLink="false">https://realt.onliner.by/2026/12/27/v-olshanax-otkryli-dom-molitvy</guid>
+      <pubDate>Sun, 27 Dec 2026 15:44:34 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/27/v-olshanax-otkryli-dom-molitvy"><img alt="" src="https://content.onliner.by/news/thumbnail/e4e4bb274a5236caaab8fada65d0ec45.jpg" /></a></p><p>В Ольшанах Столинского района завершилось строительство нового Дома молитвы христиан веры евангельской. Четырехэтажное здание площадью около 7500 квадратных метров рассчитано на 3000 посетителей, <a href="https://virtualbrest.ru/m/news/200970" target="_blank">пишет</a> «Виртуальный Брест».</p><p><a href="https://realt.onliner.by/2026/12/27/v-olshanax-otkryli-dom-molitvy">Читать далее…</a></p>]]></description>
+      <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Электромобиль INTI получает до 56 км пробега в день от солнечного света</title>
+      <link>https://4pda.to/2026/12/27/464726/elektromobil_inti_poluchaet_do_56_km_probega_v_den_ot_solnechnogo_sveta/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/27/464726/elektromobil_inti_poluchaet_do_56_km_probega_v_den_ot_solnechnogo_sveta/</guid>
+      <pubDate>Sun, 27 Dec 2026 15:15:00 +0000</pubDate>
+      <description><![CDATA[Американская компания Solar Transport Systems представила компактный электромобиль INTI, который подзаряжается от солнечной панели на крыше. Машину разработали для коротких поездок по городу и пригородам.
+Автомобиль [...]]]></description>
+    </item>
+    <item>
+      <title>Гарвардский исследователь усомнился в научной ценности 270 гипотез Claude</title>
+      <link>https://4pda.to/2026/12/27/464724/garvardskij_issledovatel_usomnilsya_v_nauchnoj_tsennosti_270_gipotez_claude/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/27/464724/garvardskij_issledovatel_usomnilsya_v_nauchnoj_tsennosti_270_gipotez_claude/</guid>
+      <pubDate>Sun, 27 Dec 2026 13:45:00 +0000</pubDate>
+      <description><![CDATA[Недавно Anthropic представила 270 биологических гипотез, которые Claude сформировал после анализа генетических данных. По задумке, проект должен помочь учёным находить новые закономерности в живых организмах. [...]]]></description>
+    </item>
+    <item>
+      <title>Робот заставил чемпиона мира по бадминтону бороться за победу</title>
+      <link>https://4pda.to/2026/12/27/464722/robot_zastavil_chempiona_mira_po_badmintonu_borotsya_za_pobedu/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/27/464722/robot_zastavil_chempiona_mira_po_badmintonu_borotsya_za_pobedu/</guid>
+      <pubDate>Sun, 27 Dec 2026 13:30:00 +0000</pubDate>
+      <description><![CDATA[Китайский робот для бадминтона удивил чемпиона мира Ши Юйци на показательном матче в Нанкине. Спортсмен проиграл машине первый сет со счётом 4:21, но затем приспособился к српернику&nbsp;и выиграл встречу [...]]]></description>
     </item>
     <item>
       <title>В Минске загорелось административное здание на улице Мясникова</title>
@@ -172,7 +244,7 @@
       <link>https://realt.onliner.by/go/1150433</link>
       <guid isPermaLink="false">https://realt.onliner.by/2026/12/27/novogodnyuyu-installyaciyu</guid>
       <pubDate>Sun, 27 Dec 2026 05:00:36 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/27/novogodnyuyu-installyaciyu"><img alt="" src="https://content.onliner.by/news/thumbnail/bfb49ed418fa84e988da2789673d05cc.jpg" /></a></p><p>Минские торговые центры всеми силами борются за благосклонность покупателей. К традиционным маркетинговым приемчикам с относительно недавних пор добавилось настоящее волшебство: перед Рождеством и Новым годом ведущие ТЦ дарят уставшим горожанам невероятную сказку в виде масштабных праздничных инсталляций. С каждым годом в «декораторскую гонку» включается все больше участников. «Исполняют» — кто во что горазд. Настало время выяснить, какая из инсталляций 2026/2027 понравилась вам больше всего. Голосуйте за любимицу, ставьте дизлайки тем, от кого ждали большего, — вместе составим рейтинг новогодних локаций, на которые обязательно надо посмотреть, пока их не разобрали.</p><p><a href="https://realt.onliner.by/2026/12/27/novogodnyuyu-installyaciyu">Читать далее…</a></p>]]></description>
+      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/27/novogodnyuyu-installyaciyu"><img alt="" src="https://content.onliner.by/news/thumbnail/bfb49ed418fa84e988da2789673d05cc.jpg" /></a></p><p>Минские торговые центры всеми силами борются за благосклонность покупателей. К традиционным маркетинговым приемчикам с относительно недавних пор <a href="https://realt.onliner.by/2026/12/23/rozhdestvenskaya-derevnya-v-green-city" target="_blank">добавилось</a> настоящее волшебство: перед Рождеством и Новым годом ведущие ТЦ дарят уставшим горожанам невероятную сказку в виде масштабных праздничных инсталляций. С каждым годом в «декораторскую гонку» включается все больше участников. «Исполняют» — кто во что горазд. Настало время выяснить, какая из инсталляций 2026/2027 понравилась вам больше всего. Голосуйте за любимицу, ставьте дизлайки тем, от кого ждали большего, — вместе составим рейтинг новогодних локаций, на которые обязательно надо посмотреть, пока их не разобрали.</p><p><a href="https://realt.onliner.by/2026/12/27/novogodnyuyu-installyaciyu">Читать далее…</a></p>]]></description>
       <category>Недвижимость</category>
     </item>
     <item>
@@ -325,14 +397,6 @@
       <category>Авто</category>
     </item>
     <item>
-      <title>Retroid показала новую приставку Pocket Flip 3 на реальных фото</title>
-      <link>https://4pda.to/2026/12/26/464859/retroid_pokazala_novuyu_pristavku_pocket_flip_3_na_realnykh_foto/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464859/retroid_pokazala_novuyu_pristavku_pocket_flip_3_na_realnykh_foto/</guid>
-      <pubDate>Sat, 26 Dec 2026 12:15:00 +0000</pubDate>
-      <description><![CDATA[Компания Retroid опубликовала реальные снимки Pocket Flip 3 — своей новой портативной игровой консоли на Android. Модель будет доступна по меньшей мере в четырёх вариантах расцветки.
-Ранее производитель [...]]]></description>
-    </item>
-    <item>
       <title>В Пинском районе погибли двое рыбаков</title>
       <link>https://people.onliner.by/go/1354606</link>
       <guid isPermaLink="false">https://people.onliner.by/2026/12/26/v-pinskom-rajone-pogibl</guid>
@@ -365,69 +429,12 @@
       <category>Люди</category>
     </item>
     <item>
-      <title>Музыку с винила можно считать с помощью камеры смартфона</title>
-      <link>https://4pda.to/2026/12/26/464919/muzyku_s_vinila_mozhno_schitat_s_pomoschyu_kamery_smartfona/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464919/muzyku_s_vinila_mozhno_schitat_s_pomoschyu_kamery_smartfona/</guid>
-      <pubDate>Sat, 26 Dec 2026 10:45:00 +0000</pubDate>
-      <description><![CDATA[Разработчик Мэтт Бетон показал необычный способ воспроизведения виниловых записей. Вместо иглы и проигрывателя он использовал камеру iPhone 17 Pro Max. Смартфон снимал дорожки пластинки крупным планом, [...]]]></description>
-    </item>
-    <item>
       <title>Минчанин установил фотоловушку, чтобы поймать вора. Украли и ее</title>
       <link>https://money.onliner.by/go/362178</link>
       <guid isPermaLink="false">https://money.onliner.by/2026/12/26/minchanin-ustanovil-fotolovus</guid>
       <pubDate>Sat, 26 Dec 2026 10:33:45 +0000</pubDate>
       <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/26/minchanin-ustanovil-fotolovus"><img alt="" src="https://content.onliner.by/news/thumbnail/c58d1d4c291e89863a9734c0c542576e.jpg" /></a></p><p>У минчанина начали пропадать вещи из морского контейнера, который он использовал для хранения личного имущества. Чтобы вычислить вора, мужчина потратился на фотоловушку стоимостью 900 рублей и установил ее на крыше контейнера. Но вскоре пришлось искать и саму камеру.</p><p><a href="https://money.onliner.by/2026/12/26/minchanin-ustanovil-fotolovus">Читать далее…</a></p>]]></description>
       <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Планшет Nubia Pad SE с клавиатурой и поддержкой 4G вышел всего за $168</title>
-      <link>https://4pda.to/2026/12/26/464948/planshet_nubia_pad_se_s_klaviaturoj_i_podderzhkoj_4g_vyshel_vsego_za_168/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464948/planshet_nubia_pad_se_s_klaviaturoj_i_podderzhkoj_4g_vyshel_vsego_za_168/</guid>
-      <pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
-      <description><![CDATA[Nubia выпустила новый недорогой планшет Pad SE 10.1, рассчитанный на просмотр видео, интернет-сёрфинг и простые рабочие задачи. Одной из особенностей модели стала поддержка мобильных сетей 4G LTE и Bluetooth-клавиатура [...]]]></description>
-    </item>
-    <item>
-      <title>Петь и танцевать до утра не получится? В ЖКХ рассказали о правилах тишины в Новый год</title>
-      <link>https://realt.onliner.by/go/1150493</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/26/pet-i-tancevat-do-utra-ne</guid>
-      <pubDate>Sat, 26 Dec 2026 09:22:05 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/26/pet-i-tancevat-do-utra-ne"><img alt="" src="https://content.onliner.by/news/thumbnail/af9a07dfe447566e610da7f8edc631fb.jpg" /></a></p><p>Громкая музыка, танцы и песни до утра — для кого-то идеальный сценарий встречи Нового года, а для кого-то повод вызвать милицию. Как выяснилось, даже в ночь с 31 декабря на 1 января никаких исключений из правил тишины нет. Об этом БЕЛТА рассказал заместитель генерального директора ЖКХ Могилевской области Дмитрий Мисюров.</p><p><a href="https://realt.onliner.by/2026/12/26/pet-i-tancevat-do-utra-ne">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Новый мод добавил в GTA V детальную деформацию авто [ВИДЕО]</title>
-      <link>https://4pda.to/2026/12/26/464939/novyj_mod_dobavil_v_gta_v_detalnuyu_deformatsiyu_avto_video/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464939/novyj_mod_dobavil_v_gta_v_detalnuyu_deformatsiyu_avto_video/</guid>
-      <pubDate>Sat, 26 Dec 2026 09:15:00 +0000</pubDate>
-      <description><![CDATA[Выход GTA VI не означает, что предыдущую часть серии пора списывать со счетов. Энтузиасты продолжают осовременивать игру 2013 года, в том числе с оглядкой на достижения её наследницы. Например, моддер [...]]]></description>
-    </item>
-    <item>
-      <title>Экран тоньше человеческого волоса можно носить прямо на коже</title>
-      <link>https://4pda.to/2026/12/26/464896/ekran_tonshe_chelovecheskogo_volosa_mozhno_nosit_pryamo_na_kozhe/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464896/ekran_tonshe_chelovecheskogo_volosa_mozhno_nosit_pryamo_na_kozhe/</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[Исследователи Токийского университета разработали ультратонкий экран, который можно носить прямо на коже. Плёнка повторяет её складки и растягивается при движении. В будущем она сможет показывать пульс [...]]]></description>
-    </item>
-    <item>
-      <title>Google усложняет установку APK с 2027 года. Как теперь ставить российские приложения?</title>
-      <link>https://4pda.to/2026/12/26/464942/google_uslozhnyaet_ustanovku_apk_s_2027_goda_kak_teper_stavit_rossijskie_prilozheniya/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464942/google_uslozhnyaet_ustanovku_apk_s_2027_goda_kak_teper_stavit_rossijskie_prilozheniya/</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[С января Google внедрит обязательную верификацию разработчиков Android. Если автор приложения не подтвердит личность, установить его программу стандартным образом не получится даже через APK-файл или сторонний [...]]]></description>
-    </item>
-    <item>
-      <title>Один мозг на пятерых: Axibo показала серию гуманоидных роботов</title>
-      <link>https://4pda.to/2026/12/26/464895/odin_mozg_na_pyaterykh_axibo_pokazala_seriyu_gumanoidnykh_robotov/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464895/odin_mozg_na_pyaterykh_axibo_pokazala_seriyu_gumanoidnykh_robotov/</guid>
-      <pubDate>Sat, 26 Dec 2026 07:30:00 +0000</pubDate>
-      <description><![CDATA[Канадская компания Axibo представила сразу пять гуманоидных роботов, созданных на общей технологической платформе. Стартап из города Уотерлу разрабатывал их последние полтора года, планируя под разные [...]]]></description>
-    </item>
-    <item>
-      <title>NASA отправит три «прыгучих» дрона изучать Луну</title>
-      <link>https://4pda.to/2026/12/26/464892/nasa_otpravit_tri_pryguchikh_drona_izuchat_lunu/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/26/464892/nasa_otpravit_tri_pryguchikh_drona_izuchat_lunu/</guid>
-      <pubDate>Sat, 26 Dec 2026 06:25:00 +0000</pubDate>
-      <description><![CDATA[Космическое агентство готовит три небольших автономных аппарата для исследования южного полюса Луны. Они помогут изучить участки, куда будет сложно добраться астронавтам и луноходам, а также собрать данные [...]]]></description>
     </item>
   </channel>
 </rss>
