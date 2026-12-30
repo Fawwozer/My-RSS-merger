@@ -5,7 +5,7 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Wed, 30 Dec 2026 13:44:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:17:57 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
     <item>
@@ -15,13 +15,6 @@
       <pubDate>Wed, 30 Dec 2026 09:14:00 +0000</pubDate>
       <description><![CDATA[2026 linux distro banner that shows a lot of linux distro logos]]></description>
       <category>List 📋</category>
-    </item>
-    <item>
-      <title>В Linux нашли опасную уязвимость 26-летней давности для взлома root</title>
-      <link>https://4pda.to/2026/12/30/465066/v_linux_nashli_opasnuyu_uyazvimost_26_letnej_davnosti_dlya_vzloma_root/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465066/v_linux_nashli_opasnuyu_uyazvimost_26_letnej_davnosti_dlya_vzloma_root/</guid>
-      <pubDate>Wed, 30 Dec 2026 07:55:00 +0000</pubDate>
-      <description><![CDATA[В сети появились данные о критической «дыре» в безопасности популярной библиотеки Linux, которая используется большинством дистрибутивов. Она существовала уже более 26 лет — но обнаружили её лишь в прошлом [...]]]></description>
     </item>
     <item>
       <title>13 Best FOSS Linux Apps I Came Across in 2026</title>
@@ -38,6 +31,156 @@
       <pubDate>Tue, 29 Dec 2026 09:40:23 +0000</pubDate>
       <description><![CDATA[Linux man pages crisis]]></description>
       <category>News</category>
+    </item>
+    <item>
+      <title>Обзор TCL 25P2A Pro: геймерский экран на все случаи жизни</title>
+      <link>https://4pda.to/2026/12/30/464082/obzor_tcl_25p2a_pro_gejmerskij_ekran_na_vse_sluchai_zhizni/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/464082/obzor_tcl_25p2a_pro_gejmerskij_ekran_na_vse_sluchai_zhizni/</guid>
+      <pubDate>Wed, 30 Dec 2026 20:00:00 +0000</pubDate>
+      <description><![CDATA[Компактный QHD-экран, частота обновления 360 Гц и подсветка Mini LED — проверяем, насколько удачно игровой TCL 25P2A Pro сочетает качества киберспортивного монитора и дисплея для зрелищных игр.
+TCL многим [...]]]></description>
+    </item>
+    <item>
+      <title>Инсайды #4009: юбилейный iPhone 20 Pro, HUAWEI Pura 100 и дата релиза iPhone 18</title>
+      <link>https://4pda.to/2026/12/30/465068/insajdy_4009_yubilejnyj_iphone_20_pro_huawei_pura_100_i_data_reliza_iphone_18/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465068/insajdy_4009_yubilejnyj_iphone_20_pro_huawei_pura_100_i_data_reliza_iphone_18/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[В последнем в этом году выпуске Инсайдов: Apple готовит новые дисплеи для юбилейных iPhone; HUAWEI выпустит сразу два широкоформатных флагмана; названа предполагаемая дата релиза iPhone 18.
+Apple готовит [...]]]></description>
+    </item>
+    <item>
+      <title>От базовых моделей до трендовых решений: лучшие новинки Infinix 2026 года</title>
+      <link>https://4pda.to/2026/12/30/465078/ot_bazovykh_modelej_do_trendovykh_reshenij_luchshie_novinki_infinix_2026_goda/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465078/ot_bazovykh_modelej_do_trendovykh_reshenij_luchshie_novinki_infinix_2026_goda/</guid>
+      <pubDate>Wed, 30 Dec 2026 18:30:00 +0000</pubDate>
+      <description><![CDATA[В уходящем году компания Infinix представила немало интересных новинок. В актуальной линейке нашлось место практичным бюджетным смартфонам, трендовым моделям с оригинальным дизайном и необычным набором [...]]]></description>
+    </item>
+    <item>
+      <title>Warhammer 40,000: Dark Heresy перенесли — RPG получила новую дату релиза</title>
+      <link>https://4pda.to/2026/12/30/465083/warhammer_40_000_dark_heresy_perenesli_rpg_poluchila_novuyu_datu_reliza/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465083/warhammer_40_000_dark_heresy_perenesli_rpg_poluchila_novuyu_datu_reliza/</guid>
+      <pubDate>Wed, 30 Dec 2026 18:15:00 +0000</pubDate>
+      <description><![CDATA[Поклонникам ролевых игр по вселенной Warhammer 40,000 придётся запастись терпением. Студия Owlcat Games решила не торопиться с выпуском Dark Heresy: вместо намеченного на 28 января релиза новинка увидит [...]]]></description>
+    </item>
+    <item>
+      <title>Энтузиаст собрал мини-ноутбук с экраном E Ink и механической клавиатурой</title>
+      <link>https://4pda.to/2026/12/30/465063/entuziast_sobral_mini_noutbuk_s_ekranom_e_ink_i_mekhanicheskoj_klaviaturoj/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465063/entuziast_sobral_mini_noutbuk_s_ekranom_e_ink_i_mekhanicheskoj_klaviaturoj/</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[Инженер-энтузиаст Хай Вектор разработал компактное устройство для тех, кому нужен инструмент для письма без
+отвлекающих уведомлений и приложений. Его проект под названием E-Ink Typewriter
+напоминает миниатюрный [...]]]></description>
+    </item>
+    <item>
+      <title>Belkin выпустила пауэрбанк с полутвердотельной батареей</title>
+      <link>https://4pda.to/2026/12/30/465074/belkin_vypustila_pauerbank_s_polutverdotelnoj_batareej/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465074/belkin_vypustila_pauerbank_s_polutverdotelnoj_batareej/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:50:00 +0000</pubDate>
+      <description><![CDATA[Belkin объявила о выпуске нового пауэрбанка UltraCharge Pro Power Bank 10K с технологией BoostSolid Cell. В отличие от обычных литий-ионных аккумуляторов с жидким или гелеобразным электролитом, в этой [...]]]></description>
+    </item>
+    <item>
+      <title>Разработчик включил Resizable BAR в RTX 20 и GTX 16 без перепрошивки BIOS</title>
+      <link>https://4pda.to/2026/12/30/465076/razrabotchik_vklyuchil_resizable_bar_v_rtx_20_i_gtx_16_bez_pereproshivki_bios/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465076/razrabotchik_vklyuchil_resizable_bar_v_rtx_20_i_gtx_16_bez_pereproshivki_bios/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:40:00 +0000</pubDate>
+      <description><![CDATA[Энтузиаст под ником Wallsy выпустил бесплатную утилиту с открытым исходным кодом Scorpion's Rebar, которая активирует Resizable BAR на видеокартах GeForce RTX 20 и GTX 16. Указанные модели официально не [...]]]></description>
+    </item>
+    <item>
+      <title>Платиновая коллекция. Valve представила списки лучших игр Steam за 2026 год</title>
+      <link>https://4pda.to/2026/12/30/465085/platinovaya_kollektsiya_valve_predstavila_spiski_luchshikh_igr_steam_za_2026_god/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465085/platinovaya_kollektsiya_valve_predstavila_spiski_luchshikh_igr_steam_za_2026_god/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:30:00 +0000</pubDate>
+      <description><![CDATA[Под конец декабря настало традиционное время подводить итоги года — и для Valve в том числе. Компания опубликовала списки самых успешных игр в Steam, причём далеко не во всех категориях бал&nbsp;правят [...]]]></description>
+    </item>
+    <item>
+      <title>Лучшие смартфоны 2026 года по версии 4PDA</title>
+      <link>https://4pda.to/2026/12/30/465089/luchshie_smartfony_2026_goda_po_versii_4pda/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465089/luchshie_smartfony_2026_goda_po_versii_4pda/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:30:00 +0000</pubDate>
+      <description><![CDATA[Сегодня мы подводим итоги рынка мобильных гаджетов за 2026 год. За это время мы успели привыкнуть к смартфонам, которые и при активном использовании держат заряд пару дней. А вот найти аппарат с экраном [...]]]></description>
+    </item>
+    <item>
+      <title>Xiaomi выпустила недорогой петличный микрофон с радиусом действия до 400 м</title>
+      <link>https://4pda.to/2026/12/30/465077/xiaomi_vypustila_nedorogoj_petlichnyj_mikrofon_s_radiusom_dejstviya_do_400_m/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465077/xiaomi_vypustila_nedorogoj_petlichnyj_mikrofon_s_radiusom_dejstviya_do_400_m/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:25:00 +0000</pubDate>
+      <description><![CDATA[Xiaomi представила беспроводной петличный микрофон, рассчитанный на запись голоса для видео, подкастов&nbsp;и других материалов. Производитель выделяет малый вес и поддержку продвинутого шумоподавления [...]]]></description>
+    </item>
+    <item>
+      <title>Масштабное обновление. Google защитит от квантовых угроз даже старые версии Android</title>
+      <link>https://4pda.to/2026/12/30/465080/masshtabnoe_obnovlenie_google_zaschitit_ot_kvantovykh_ugroz_dazhe_starye_versii_android/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465080/masshtabnoe_obnovlenie_google_zaschitit_ot_kvantovykh_ugroz_dazhe_starye_versii_android/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:20:00 +0000</pubDate>
+      <description><![CDATA[Под конец года Google анонсировала масштабное обновление безопасности Android. Защита от потенциальных атак с использованием квантовых компьютеров появится не только на новых гаджетах, но и на устройствах [...]]]></description>
+    </item>
+    <item>
+      <title>Раскрыта стоимость широкого складного смартфона Motorola Razr Flex 27</title>
+      <link>https://4pda.to/2026/12/30/465064/raskryta_stoimost_shirokogo_skladnogo_smartfona_motorola_razr_flex_27/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465064/raskryta_stoimost_shirokogo_skladnogo_smartfona_motorola_razr_flex_27/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:10:00 +0000</pubDate>
+      <description><![CDATA[Первый широкоформатный
+складной смартфон Motorola ещё не был представлен официально, но уже появился в
+продаже на одной из торговых площадок. Лот на итальянском eBay раскрыл
+конфигурацию памяти, цвет корпуса [...]]]></description>
+    </item>
+    <item>
+      <title>Новогоднее расписание рейсов: когда и куда поедут первые автобусы в 2027-м?</title>
+      <link>https://auto.onliner.by/go/1281712</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/30/novogodnee-raspisanie-rejsov</guid>
+      <pubDate>Wed, 30 Dec 2026 15:03:05 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/30/novogodnee-raspisanie-rejsov"><img alt="" src="https://content.onliner.by/news/thumbnail/e8f168275e3ee76847086a37ce6fa0ff.jpg" /></a></p><p>Самый первый автобус в 2027-м за границу отправится 1 января уже в 04:00. Это рейс Минск — Вильнюс — Каунас. Также в 06:00 из Могилева выедет автобус на Вроцлав, сообщает сервис «Атласбас».</p><p><a href="https://auto.onliner.by/2026/12/30/novogodnee-raspisanie-rejsov">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Новые детали The Witcher IV: две большие карты и славянский фольклор</title>
+      <link>https://4pda.to/2026/12/30/465084/novye_detali_the_witcher_iv_dve_bolshie_karty_i_slavyanskij_folklor/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465084/novye_detali_the_witcher_iv_dve_bolshie_karty_i_slavyanskij_folklor/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[В интервью польской радиостанции RMF FM геймдиректор The Witcher IV Себастьян Калемба приоткрыл новые детали игры: рассказал&nbsp;о роли старого ведьмака в грядущей RPG, а заодно поделился подробностями [...]]]></description>
+    </item>
+    <item>
+      <title>На США надвигаются «непрекращающиеся» штормы. И все из-за Эль-Ниньо</title>
+      <link>https://tech.onliner.by/go/807582</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/30/na-ssha-nadvigayutsya-neprekrashhayushhiesya-shtormy-i-vse-iz-za-el-nino</guid>
+      <pubDate>Wed, 30 Dec 2026 14:45:28 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/30/na-ssha-nadvigayutsya-neprekrashhayushhiesya-shtormy-i-vse-iz-za-el-nino"><img alt="" src="https://content.onliner.by/news/thumbnail/3ab3f4148002d8217b039f9939b6424c.jpg" /></a></p><p>Калифорнию накрывает серия мощных штормов, вызванных атмосферными реками на фоне Эль-Ниньо. Синоптики <a href="https://phys.org/news/2026-12-unrelenting-storms-slam-california.html" target="_blank">предупреждают</a> об экстремальных ливнях, ураганном ветре и сильных снегопадах в горах. На отдельных участках может выпасть до 3,4 метра снега, и продлится такая непогода до конца года.</p><p><a href="https://tech.onliner.by/2026/12/30/na-ssha-nadvigayutsya-neprekrashhayushhiesya-shtormy-i-vse-iz-za-el-nino">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>В колледже под Минском появился рыжий Барон. Теперь он помогает учить будущих ветеринаров</title>
+      <link>https://people.onliner.by/go/1355386</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/30/v-kolledzhe-pod-minskom-poyavilsya-ryzhij-baron-teper-on-pomogaet-uchit-budushhix-veterinarov</guid>
+      <pubDate>Wed, 30 Dec 2026 14:25:11 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/30/v-kolledzhe-pod-minskom-poyavilsya-ryzhij-baron-teper-on-pomogaet-uchit-budushhix-veterinarov"><img alt="" src="https://content.onliner.by/news/thumbnail/7aca1e1efc99a7edb7dd06f896290bdf.jpg" /></a></p><p>В Смиловичском государственном аграрном колледже появился необычный питомец — альпийский козел по кличке Барон. Животное однажды утром обнаружили у главного входа в учебное заведение. Об этом <a href="https://nastgaz.by/obosnovalsya-pod-maketom-korovy-v-smilovichskom-agrarnom-kolledzhe-poselilsya-baron-u-istorii-est-horoshee-prodolzhenie/">пишет</a> «Настаўніцкая газета».
+</p><p><a href="https://people.onliner.by/2026/12/30/v-kolledzhe-pod-minskom-poyavilsya-ryzhij-baron-teper-on-pomogaet-uchit-budushhix-veterinarov">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Водитель грузовика врезался в светофор, чтобы не сбить двух девочек (видео)</title>
+      <link>https://auto.onliner.by/go/1281724</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/30/vrezalsya-v-svetofor-3</guid>
+      <pubDate>Wed, 30 Dec 2026 14:13:27 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/30/vrezalsya-v-svetofor-3"><img alt="" src="https://content.onliner.by/news/thumbnail/50df9d9d301405a6e1e135071c89d10a.jpg" /></a></p><p>Вчера в Витебске 35-летний водитель грузовика сбил светофор, а сделал он это для того, чтобы не сбить девочек пяти и восьми лет. После этого высыпался щебень, которым были повреждены два Belgee.</p><p><a href="https://auto.onliner.by/2026/12/30/vrezalsya-v-svetofor-3">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Льготный кредит под 4% продлили на 2027 год, но будут изменения</title>
+      <link>https://money.onliner.by/go/362740</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/30/lgotnyj-kredit-pod-4-prodlili-na-2027-god-no-budut-izmeneniya</guid>
+      <pubDate>Wed, 30 Dec 2026 13:53:21 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/30/lgotnyj-kredit-pod-4-prodlili-na-2027-god-no-budut-izmeneniya"><img alt="" src="https://content.onliner.by/news/thumbnail/2c294a5ef7e8a80699e6114093e4c6f0.jpg" /></a></p><p>Кредитная программа «На родныя тавары» продолжит действовать в 2027 году. По ней можно покупать белорусские товары под 4% годовых. Правительство обновило условия кредитования: разрешило повторно брать кредит, увеличило срок выплат за домокомплекты и добавило новые товары в список.
+</p><p><a href="https://money.onliner.by/2026/12/30/lgotnyj-kredit-pod-4-prodlili-na-2027-god-no-budut-izmeneniya">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Представлен Colorful Yuan Air 14 Pro 2026 — лёгкий ноутбук с 2,8K-экраном и Core Ultra 7</title>
+      <link>https://4pda.to/2026/12/30/465065/predstavlen_colorful_yuan_air_14_pro_2026_lyogkij_noutbuk_s_2_8k_ekranom_i_core_ultra_7/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/30/465065/predstavlen_colorful_yuan_air_14_pro_2026_lyogkij_noutbuk_s_2_8k_ekranom_i_core_ultra_7/</guid>
+      <pubDate>Wed, 30 Dec 2026 13:50:00 +0000</pubDate>
+      <description><![CDATA[Компания Colorful начала
+продажи компактного ноутбука Yuan Air 14 Pro 2026. Модель сочетает небольшой
+вес, производительный чип Intel Lunar Lake и дисплей с высоким разрешением. При
+этом производитель [...]]]></description>
     </item>
     <item>
       <title>Витеблянин брал кредиты на других людей, а потом женился на одной из пострадавших</title>
@@ -80,11 +223,11 @@
       <description><![CDATA[У поклонников «Героев» появился ещё один повод ждать окончания новогодних каникул. Ubisoft открыла регистрацию на очередное тестирование ремейка Heroes of Might and Magic III, а заодно рассказала, какое [...]]]></description>
     </item>
     <item>
-      <title>Жесткая авария под Минском (видео)</title>
+      <title>Жесткая авария под Минском (видео, обновлено)</title>
       <link>https://auto.onliner.by/go/1281704</link>
       <guid isPermaLink="false">https://auto.onliner.by/2026/12/30/zhestkaya-avariya-pod-minskom</guid>
       <pubDate>Wed, 30 Dec 2026 13:17:20 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/30/zhestkaya-avariya-pod-minskom"><img alt="" src="https://content.onliner.by/news/thumbnail/e94a82f3a37f96c05bf16b6d4a193df7.jpg" /></a></p><p>Очевидцы сообщают о серьезной аварии на трассе Р1, которая произошла сегодня днем в районе Птичи (в направлении Дзержинска). Судя по кадрам, присланным в чат-бот редакции, в ДТП участвовало несколько автомобилей.
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/30/zhestkaya-avariya-pod-minskom"><img alt="" src="https://content.onliner.by/news/thumbnail/e2fba0567e71cecc25ebd299c48c86be.jpg" /></a></p><p>Очевидцы сообщают о серьезной аварии на трассе Р1, которая произошла сегодня днем в районе Птичи (в направлении Дзержинска). Судя по кадрам, присланным в чат-бот редакции, в ДТП участвовало несколько автомобилей.
 </p><p><a href="https://auto.onliner.by/2026/12/30/zhestkaya-avariya-pod-minskom">Читать далее…</a></p>]]></description>
       <category>Авто</category>
     </item>
@@ -284,14 +427,6 @@
       <category>Авто</category>
     </item>
     <item>
-      <title>Почему зрение ухудшается с возрастом? Неожиданная причина может быть в крови</title>
-      <link>https://tech.onliner.by/go/807477</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/30/pochemu-zrenie-uxudshaetsya-s-vozrastom-neozhidannaya-prichina-mozhet-byt-v-krovi</guid>
-      <pubDate>Wed, 30 Dec 2026 09:30:11 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/30/pochemu-zrenie-uxudshaetsya-s-vozrastom-neozhidannaya-prichina-mozhet-byt-v-krovi"><img alt="" src="https://content.onliner.by/news/thumbnail/75c4e178d82009fe3f0becd5eda6d52b.jpg" /></a></p><p>Ученые из Тринити-колледжа в Дублине обнаружили связь между нарушением биологических часов иммунных клеток и сухой возрастной макулярной дегенерацией. Это заболевание, которое постепенно ухудшает центральное зрение. Оно поражает около 200 миллионов человек по всему миру.</p><p><a href="https://tech.onliner.by/2026/12/30/pochemu-zrenie-uxudshaetsya-s-vozrastom-neozhidannaya-prichina-mozhet-byt-v-krovi">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
       <title>Четыре ноутбука, которые скажут о вас больше, чем костюм и автомобиль</title>
       <link>https://4pda.to/2026/12/30/464876/chetyre_noutbuka_kotorye_skazhut_o_vas_bolshe_chem_kostyum_i_avtomobil/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/30/464876/chetyre_noutbuka_kotorye_skazhut_o_vas_bolshe_chem_kostyum_i_avtomobil/</guid>
@@ -315,144 +450,6 @@
 аудиосистему TV Soundbar Cinema Edition&nbsp;для домашних кинотеатров. Комплект
 состоит из звуковой панели и отдельного беспроводного сабвуфера, а поддержка
 технологий Dolby Audio [...]]]></description>
-    </item>
-    <item>
-      <title>В Беларуси запретили три марки незамерзайки из России</title>
-      <link>https://auto.onliner.by/go/1281627</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/30/v-belarusi-zapretili-tri-marki</guid>
-      <pubDate>Wed, 30 Dec 2026 09:17:35 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/30/v-belarusi-zapretili-tri-marki"><img alt="" src="https://content.onliner.by/news/thumbnail/faa4cdb19ce2418b0d10d8b1561e745a.jpg" /></a></p><p>С начала декабря 2026 года на территории Беларуси введены временные санитарные меры в отношении трех наименований стеклоомывающих жидкостей российского производства. Запрет распространяется не только на продажу, но и на ввоз, хранение, транспортировку и использование этой продукции.
-</p><p><a href="https://auto.onliner.by/2026/12/30/v-belarusi-zapretili-tri-marki">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>В Минске назвали работников, на которых будет высокий спрос в 2027 году</title>
-      <link>https://money.onliner.by/go/362684</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/30/professii-na-kotorye-budet-vysokij-spros-v-2027-godu</guid>
-      <pubDate>Wed, 30 Dec 2026 09:14:06 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/30/professii-na-kotorye-budet-vysokij-spros-v-2027-godu"><img alt="" src="https://content.onliner.by/news/thumbnail/3073e6838cf0123b6504f2a6ffe392f1.jpg" /></a></p><p>Комитет по труду, занятости и социальной защите Мингорисполкома представил барометр профессий на 2027 год. В нем разделили специальности на три категории в зависимости от спроса на работников: высокий, сбалансированный и низкий.
-</p><p><a href="https://money.onliner.by/2026/12/30/professii-na-kotorye-budet-vysokij-spros-v-2027-godu">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Cuktech анонсировала недорогой 55-ваттный пауэрбанк на 20 000 мАч</title>
-      <link>https://4pda.to/2026/12/30/465058/cuktech_anonsirovala_nedorogoj_55_vattnyj_pauerbank_na_20_000_mach/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465058/cuktech_anonsirovala_nedorogoj_55_vattnyj_pauerbank_na_20_000_mach/</guid>
-      <pubDate>Wed, 30 Dec 2026 09:10:00 +0000</pubDate>
-      <description><![CDATA[Компания Cuktech&nbsp;показала обновлённую версию портативного аккумулятора CP25 ёмкостью 20 000 мАч. Пауэрбанк стал компактнее и легче своего предшественника, сохранив возможность зарядки смартфонов и [...]]]></description>
-    </item>
-    <item>
-      <title>В Кревском замке нашли загадочную комнату. Говорят, там мог сидеть в заточении князь Кейстут</title>
-      <link>https://realt.onliner.by/go/1151300</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/30/sokrovishhnica-ili-temnica-knyazya-kejstuta</guid>
-      <pubDate>Wed, 30 Dec 2026 09:00:16 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/30/sokrovishhnica-ili-temnica-knyazya-kejstuta"><img alt="" src="https://content.onliner.by/news/thumbnail/f01ecbc9a4f79a722fc1291f21c11a8b.jpg" /></a></p><p>Институт истории НАН Беларуси продолжает раскопки в Кревском замке, который располагается в Гродненской области. Периодически здесь находят удивительные артефакты прошлого. Недавно археологи расчистили арку, ведущую на цокольный этаж. А теперь <a href="https://t.me/iinanb/5364" target="_blank">освободилось</a> от завалов и само подвальное помещение. Как оказалось, оно таит в себе много интересного. </p><p><a href="https://realt.onliner.by/2026/12/30/sokrovishhnica-ili-temnica-knyazya-kejstuta">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Lenovo представила игровую клавиатуру Legion со съёмным экраном и автономностью более 1000 ч</title>
-      <link>https://4pda.to/2026/12/30/465059/lenovo_predstavila_igrovuyu_klaviaturu_legion_so_syomnym_ekranom_i_avtonomnostyu_bolee_1000_ch/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465059/lenovo_predstavila_igrovuyu_klaviaturu_legion_so_syomnym_ekranom_i_avtonomnostyu_bolee_1000_ch/</guid>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[Lenovo расширила серию фирменных игровых аксессуаров новой механической клавиатурой Legion K7P 87 MKB. Её главной
-особенностью стал съёмный блок с цветным дисплеем и колёсиком управления. Новинка также [...]]]></description>
-    </item>
-    <item>
-      <title>Умерла народная артистка Татьяна Мархель, сыгравшая в «Анастасии Слуцкой» и «Людях на болоте»</title>
-      <link>https://people.onliner.by/go/1355271</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/30/umerla-narodnaya-artistka-tatyana-marxel-sygravshaya-v-anastasii-sluckoj-i-lyudyax-na-bolote</guid>
-      <pubDate>Wed, 30 Dec 2026 08:27:14 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/30/umerla-narodnaya-artistka-tatyana-marxel-sygravshaya-v-anastasii-sluckoj-i-lyudyax-na-bolote"><img alt="" src="https://content.onliner.by/news/thumbnail/4e60f5771bb37f77605283351b4499e9.jpg" /></a></p><p><p dir="ltr">В ночь с 28 на 29 декабря умерла народная артистка Беларуси Татьяна Мархель. Ей было 87 лет,<a href="https://belta.by/society/view/umerla-narodnaja-artistka-belarusi-tatjjana-marhel-817682-2026/"> пишет</a> БЕЛТА. О смерти актрисы сообщила ее дочь Вера Шипило, уточнив, что причиной стала естественная смерть<br /></p>
-</p><p><a href="https://people.onliner.by/2026/12/30/umerla-narodnaya-artistka-tatyana-marxel-sygravshaya-v-anastasii-sluckoj-i-lyudyax-na-bolote">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Новогодние перекрытия в Минске: где и когда ограничат движение 31 декабря</title>
-      <link>https://auto.onliner.by/go/1281634</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/30/novogodnie-perekrytiya</guid>
-      <pubDate>Wed, 30 Dec 2026 08:25:13 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/30/novogodnie-perekrytiya"><img alt="" src="https://content.onliner.by/news/thumbnail/6b7280fbd23c59b9cc442ca10b273f7d.png" /></a></p><p>31 декабря на проспекте Победителей — на участке от улицы Мельникайте до пересечения площади Свободы с Интернациональной — введут ограничения, сообщает ГАИ Минска. </p><p><a href="https://auto.onliner.by/2026/12/30/novogodnie-perekrytiya">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Стиральная машина TCL S3 WF1012S35DW: практичный помощник для большой семьи</title>
-      <link>https://4pda.to/2026/12/30/464174/stiralnaya_mashina_tcl_s3_wf1012s35dw_praktichnyj_pomoschnik_dlya_bolshoj_semi/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/464174/stiralnaya_mashina_tcl_s3_wf1012s35dw_praktichnyj_pomoschnik_dlya_bolshoj_semi/</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[Стиральная машина приобретается надолго, и к её выбору стоит подойти ответственно. Оптимальный вариант — модель с хорошей вместимостью, продуманным набором режимов и удобным управлением, требующая минимального [...]]]></description>
-    </item>
-    <item>
-      <title>Бюджетный Honor X6f получил два дисплея и аккумулятор на 7000 мАч</title>
-      <link>https://4pda.to/2026/12/30/465057/byudzhetnyj_honor_x6f_poluchil_dva_displeya_i_akkumulyator_na_7000_mach/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465057/byudzhetnyj_honor_x6f_poluchil_dva_displeya_i_akkumulyator_na_7000_mach/</guid>
-      <pubDate>Wed, 30 Dec 2026 07:50:00 +0000</pubDate>
-      <description><![CDATA[Линейку доступных смартфонов Honor пополнила модель X6f с дополнительным сенсорным экраном, встроенным в блок основной камеры. При этом производитель оснастил смартфон ёмкой АКБ с поддержкой быстрой зарядки, [...]]]></description>
-    </item>
-    <item>
-      <title>Xiaomi выпустила универсальную электрощётку Mijia с шестью сменными насадками</title>
-      <link>https://4pda.to/2026/12/30/465056/xiaomi_vypustila_universalnuyu_elektroschyotku_mijia_s_shestyu_smennymi_nasadkami/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465056/xiaomi_vypustila_universalnuyu_elektroschyotku_mijia_s_shestyu_smennymi_nasadkami/</guid>
-      <pubDate>Wed, 30 Dec 2026 07:40:00 +0000</pubDate>
-      <description><![CDATA[Xiaomi расширила ассортимент
-бытовых устройств необычным аксессуаром для уборки. Электрическая
-щётка Mijia Electric Cleaning Brush предназначена для ухода за разными
-поверхностями и бытовыми предметами, [...]]]></description>
-    </item>
-    <item>
-      <title>Обзор Dreame H16 Pro Heat: горячая вода и уборка под мебелью</title>
-      <link>https://4pda.to/2026/12/30/465032/obzor_dreame_h16_pro_heat_goryachaya_voda_i_uborka_pod_mebelyu/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465032/obzor_dreame_h16_pro_heat_goryachaya_voda_i_uborka_pod_mebelyu/</guid>
-      <pubDate>Wed, 30 Dec 2026 06:30:00 +0000</pubDate>
-      <description><![CDATA[Моющие пылесосы становятся всё совершеннее, но принципиально друг от друга не отличаются. Вода попадает на вращающийся валик, тот трёт пол, скребок собирает грязную жидкость, а мощный поток воздуха затягивает [...]]]></description>
-    </item>
-    <item>
-      <title>Раскрыты процессоры и ёмкость аккумуляторов всех трёх HUAWEI nova 17</title>
-      <link>https://4pda.to/2026/12/30/465054/raskryty_protsessory_i_yomkost_akkumulyatorov_vsekh_tryokh_huawei_nova_17/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465054/raskryty_protsessory_i_yomkost_akkumulyatorov_vsekh_tryokh_huawei_nova_17/</guid>
-      <pubDate>Wed, 30 Dec 2026 06:20:00 +0000</pubDate>
-      <description><![CDATA[В преддверии презентации серии HUAWEI nova 17 инсайдер Fixed Focus Digital поделился свежими подробностями о смартфонах. По его сведениям, все три модели получат разные процессоры Kirin, а младшая версия [...]]]></description>
-    </item>
-    <item>
-      <title>Китайская Moore Threads анонсировала свою альтернативу NVIDIA DLSS</title>
-      <link>https://4pda.to/2026/12/30/465053/kitajskaya_moore_threads_anonsirovala_svoyu_alternativu_nvidia_dlss/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465053/kitajskaya_moore_threads_anonsirovala_svoyu_alternativu_nvidia_dlss/</guid>
-      <pubDate>Wed, 30 Dec 2026 06:10:00 +0000</pubDate>
-      <description><![CDATA[Вслед за видеокартой MTT S180 компания Moore Threads показала&nbsp;технологию MTAGR собственной разработки. Она умеет повышать разрешение изображения и генерировать дополнительные кадры с помощью ИИ, а [...]]]></description>
-    </item>
-    <item>
-      <title>HarmonyOS 7 теперь можно запустить поверх Android без перепрошивки и root-прав</title>
-      <link>https://4pda.to/2026/12/30/465052/harmonyos_7_teper_mozhno_zapustit_poverkh_android_bez_pereproshivki_i_root_prav/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465052/harmonyos_7_teper_mozhno_zapustit_poverkh_android_bez_pereproshivki_i_root_prav/</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
-      <description><![CDATA[Ознакомиться с операционной системой HarmonyOS 7 теперь можно и без покупки смартфона HUAWEI. Энтузиаст под ником NarYuki выпустил утилиту Droidmony, которое позволяет запускать мобильную и десктопную [...]]]></description>
-    </item>
-    <item>
-      <title>Обзор Jimmy R9: для тех, кому нужна качественно очищенная вода</title>
-      <link>https://4pda.to/2026/12/30/464763/obzor_jimmy_r9_dlya_tekh_komu_nuzhna_kachestvenno_ochischennaya_voda/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/464763/obzor_jimmy_r9_dlya_tekh_komu_nuzhna_kachestvenno_ochischennaya_voda/</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
-      <description><![CDATA[Если не хотите пить воду из-под крана, её можно прокипятить, пропустить через фильтр, заказать в бутылях или купить в специальном автомате. Теперь добавилась новая опция, возможно, самая удобная — прогнать [...]]]></description>
-    </item>
-    <item>
-      <title>Монитор AOC с четырёхслойным OLED-экраном на 280 Гц оценили в $478</title>
-      <link>https://4pda.to/2026/12/30/465050/monitor_aoc_s_chetyryokhslojnym_oled_ekranom_na_280_gts_otsenili_v_478/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465050/monitor_aoc_s_chetyryokhslojnym_oled_ekranom_na_280_gts_otsenili_v_478/</guid>
-      <pubDate>Wed, 30 Dec 2026 04:40:00 +0000</pubDate>
-      <description><![CDATA[Компания AOC объявила о старте продаж игрового монитора AG277QZDP. Одной из главных особенностей модели стала четырёхслойная OLED-панель производства LG Display с разрешением QHD, частотой обновления до [...]]]></description>
-    </item>
-    <item>
-      <title>Утилиту Intel для сбора телеметрии уличили в избыточной нагрузке на SSD</title>
-      <link>https://4pda.to/2026/12/30/465049/utilitu_intel_dlya_sbora_telemetrii_ulichili_v_izbytochnoj_nagruzke_na_ssd/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465049/utilitu_intel_dlya_sbora_telemetrii_ulichili_v_izbytochnoj_nagruzke_na_ssd/</guid>
-      <pubDate>Wed, 30 Dec 2026 04:30:00 +0000</pubDate>
-      <description><![CDATA[Вслед за владельцами видеокарт AMD и NVIDIA с проблемой избыточной записи данных на SSD столкнулись пользователи железа Intel. Как выяснил разработчик утилиты WearWarden, фирменное ПО компании для сбора [...]]]></description>
-    </item>
-    <item>
-      <title>От Mate X до Pura X Max: как HUAWEI совершенствует складные технологии</title>
-      <link>https://4pda.to/2026/12/30/465033/ot_mate_x_do_pura_x_max_kak_huawei_sovershenstvuet_skladnye_tekhnologii/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465033/ot_mate_x_do_pura_x_max_kak_huawei_sovershenstvuet_skladnye_tekhnologii/</guid>
-      <pubDate>Wed, 30 Dec 2026 03:30:00 +0000</pubDate>
-      <description><![CDATA[Гибкий экран — лишь одна из составляющих складного смартфона. Не менее важно создать механизм, который позволит дисплею многократно сгибаться, обеспечит прочность конструкции и при этом не сделает аппарат [...]]]></description>
     </item>
     <item>
       <title>I Made Kitty Terminal Behave Like Guake and Quake</title>
@@ -479,18 +476,6 @@
       <pubDate>Mon, 28 Dec 2026 09:23:40 +0000</pubDate>
       <description><![CDATA[Ubuntu highlighted events in 2026]]></description>
       <category>News</category>
-    </item>
-    <item>
-      <title>YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server</title>
-      <link>https://feed.itsfoss.com/link/24361/17577468/yourflix</link>
-      <guid isPermaLink="false">6b312530f97c850001997dce</guid>
-      <pubDate>Sun, 27 Dec 2026 17:01:12 +0000</pubDate>
-      <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/yourflix-home.jpg" /></figure>
-<p>If you have a folder full of movies and TV shows, you've probably looked at Jellyfin or Plex at some point. They turn a messy collection into a proper library, with posters, summaries and a "continue watching" row.</p><p>But they're servers. You install them, keep them running, create users, set up libraries, and then open a browser or a client app to watch. That's worth it if you stream to your TV and phone from a homelab.</p><p>It's a lot of work if you just want to enjoy the movies sitting on your own disk. That's why I created YourFlix. </p><h2 id="yourflix-a-media-server-interface-minus-the-server">YourFlix: a media server interface, minus the server</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="YourFlix home screen with a featured movie and rows of posters" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-home.jpg" width="1440" /><figcaption><span style="white-space: pre-wrap;">The YourFlix home screen</span></figcaption></figure><p>YourFlix is a regular desktop app for Linux. You point it at the folders where you keep your movies and TV shows, and it builds a library out of them, with posters, backdrops, cast and ratings. The videos play right inside the app.</p><p>There's no server, no account, and nothing running in the background once you close it. Your video files are never renamed, moved or modified.</p><p>Underneath, it runs MPV, one of the <a href="https://itsfoss.com/video-players-linux/" rel="noreferrer">best video players</a> out there. For the user interface, YourFlix uses Flutter.</p><h2 id="your-local-movies-displayed-like-netflix">Your local movies, displayed like Netflix</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="YourFlix library rows for Continue Watching, Recently Added, Movies and TV Shows" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-library.jpg" width="1440" /><figcaption><span style="white-space: pre-wrap;">Library rows, with Continue Watching at the top</span></figcaption></figure><p>When you add a folder, YourFlix scans it and works out what each file is from its name. A file called <code>Sintel (2010).mkv</code> becomes the movie Sintel. A file named <code>Show/Season 1/Show.S01E02.mkv</code> becomes the second episode of that show. </p><p>It then fetches the details from <a href="https://www.themoviedb.org/" rel="noreferrer">TMDB</a>. The home screen shows a large featured title at the top, followed by rows for Continue Watching, Recently Added, Movies, TV Shows and genres.</p><p>Posters, backdrops and episode thumbnails are downloaded as soon as a title is matched. So your library keeps working when you're offline, which is handy on a laptop.</p><h2 id="get-movie-details-cast-and-more">Get movie details, cast and more</h2><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="YourFlix movie details page with summary, cast and Fix Match button" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-movie.jpg" width="1440" /><figcaption><span style="white-space: pre-wrap;">The details page for a movie</span></figcaption></figure><p>Opening a title shows its summary, genres, director, cast, rating and runtime, along with a trailer button (plays on YouTube) and links to TMDB and IMDb. Play picks up from where you stopped earlier.</p><p>TV shows list their episodes season by season, with thumbnails and summaries, and mark the ones you've already watched. When an episode ends, the next one starts on its own.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="YourFlix episode list for a TV show with thumbnails and watched markers" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-episodes.jpg" width="1440" /><figcaption><span style="white-space: pre-wrap;">Episodes, with what you've already watched</span></figcaption></figure><p>The player is libmpv, so it handles almost any video format and uses hardware decoding. It picks up embedded subtitles and <code>.srt</code>, <code>.ass</code> or <code>.vtt</code> files sitting next to the video, and you can load one from a file too. ASS styling is kept, and you can switch audio tracks.</p><p>It supports the usual shortcuts that you find in most video players. Space plays or pauses, the arrow keys seek and change the volume, F goes fullscreen and N jumps to the next episode.</p><h2 id="you-can-fix-the-wrong-movie-match">You can fix the wrong movie match</h2><p>Matching by file name is not perfect. A file called <code>Spring.mkv</code> could match any of several films with that name, and a remake can get mixed up with the original.</p><p>That's what Fix Match is for. You open the title, click Fix Match.</p><figure class="kg-card kg-image-card kg-card-hascaption"><img alt="Fix match feature in YourFlix" class="kg-image" height="676" src="https://itsfoss.com/content/images/2026/12/fix-match-1-1.webp" width="1200" /><figcaption><span style="white-space: pre-wrap;">You can fix wrong titles</span></figcaption></figure><p>Clicking on that opens a pop-up that shows matching titles. You can also type your own titles. after all, who knows about the video file better than you? Pick the right result. Your choice stays even when you refresh the details later.</p><figure class="kg-card kg-image-card"><img alt="Fix match in Yourflix" class="kg-image" height="542" src="https://itsfoss.com/content/images/2026/12/fix-match-2.webp" width="1200" /></figure><p>Quick tip: Adding the year to your file names avoids most of these mix-ups in the first place.</p><h2 id="tmdb-by-default-but-you-can-add-imdb-on-your-own">TMDB by default but you can add IMDB on your own</h2><p>YourFlix ships with a built-in key TMDB API, so it works as soon as you install it. You can still add your own TMDB key in Settings if you prefer.</p><p>If you'd rather see IMDb ratings and plots, you can switch the source to IMDb. IMDb doesn't give API keys to individuals, so YourFlix gets that data through OMDb, which hands out free keys good for 1,000 requests a day.</p><figure class="kg-card kg-image-card"><img alt="Add IMDB key in YourFlix" class="kg-image" height="858" src="https://itsfoss.com/content/images/2026/12/add-key-yourflix.webp" width="1200" /></figure><p>There's a trade-off, though. IMDb data has no backdrops, cast photos or episode thumbnails, which is why TMDB stays the default.</p><p>Settings also shows how much disk space YourFlix's image cache and data take. </p><div class="kg-card kg-callout-card kg-callout-card-green"><div class="kg-callout-emoji">&#128161;</div><div class="kg-callout-text">YourFlix only needs internet when you scan the library (local video folders). Once it's done, changes will be visible even without the internet. YourFlix will keep on working without internet.</div></div><h2 id="rough-edges">Rough edges</h2><p>YourFlix is young software, and I'd rather you hear about the limits from us. It runs on Linux only, and the ready-made packages are for 64-bit Intel and AMD machines. There's no Flatpak yet.</p><p>The <code>.deb</code> package needs Ubuntu 24.04 or newer, Debian 13 or newer, or a distribution based on them, like Linux Mint 22. Everyone else gets a tarball with an install script, plus a dependency on mpv from your distribution.</p><p>YourFlix was also developed with the help of AI coding tools. Expect some rough edges, and please report bugs when you hit them.</p><p>A few things are on the ideas list, without any promises: a way to browse movies by category, automatic subtitle downloads through OpenSubtitles, import and export of your library and watch progress, and a cleanup tool for unused thumbnails.</p><h2 id="installing-yourflix">Installing YourFlix</h2><div class="kg-card kg-callout-card kg-callout-card-blue"><div class="kg-callout-emoji">&#128203;</div><div class="kg-callout-text">I developed this with the assistance of AI, assuming the role of a project manager and tester.</div></div><p>Download the latest version from the <a href="https://github.com/itsfoss/yourflix/releases">releases page on GitHub</a>. It's a download of about 8 MB.</p><p>On Ubuntu, Debian and their derivatives, grab the <code>.deb</code> file and install it from the terminal:</p><pre><code class="language-bash">sudo apt install ./yourflix_*_amd64.deb</code></pre><p>On other distributions, <strong>install mpv from your package manager first</strong>. Then download the <code>.tar.xz</code> file, extract it and run the installer. It installs YourFlix in your home directory, with an app menu entry. No root or sudo needed.</p><pre><code class="language-bash">tar -xJf yourflix-*-linux-x64.tar.xz
-cd yourflix-*-linux-x64
-./install.sh</code></pre><p>The source code, along with docs for naming your files and setting up IMDb, is in the <a href="https://github.com/itsfoss/yourflix">YourFlix GitHub repository</a>. You can report bugs and request features there, or through our <a href="https://itsfoss.com/contact-us/">contact form</a>.</p><div class="kg-card kg-callout-card kg-callout-card-blue"><div class="kg-callout-emoji">&#128203;</div><div class="kg-callout-text">You'll be notified about new versions in the app itself. I also plan to provide an apt repository that should make it easier to get updates for Debian and Ubuntu users at least.</div></div><h2 id="share-your-feedback">Share your feedback </h2><p>I created this software after a brief discussion with my colleague Sreenath. I was suggesting he try Jellyfin and he said that he primarily uses his computer and sees no need to setup a server.</p><p>And that gave me the idea for YourFlix. A simple video player that points to existing movie folders, fetches the details, and displays them beautifully.</p><p>It is in early stages of display and I do have plans to add a few more features like a way to browse movies by category, automatic subtitle downloads through OpenSubtitles, import and export of your library and watch progress, and a cleanup tool for unused thumbnails.</p><p>Do give it a try and let me know what you dislike about it ;)</p>
-<img height="1" src="https://feed.itsfoss.com/link/24361/17577468.gif" width="1" />]]></description>
-      <category>First Look</category>
     </item>
   </channel>
 </rss>
