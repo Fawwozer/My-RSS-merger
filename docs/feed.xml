@@ -5,15 +5,15 @@
     <title>Merged RSS Feed</title>
     <link>https://github.com</link>
     <description>Combined RSS feed</description>
-    <lastBuildDate>Thu, 31 Dec 2026 13:56:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:11:32 +0000</lastBuildDate>
     <atom:link href="https://github.com" rel="self" type="application/rss+xml"/>
     <generator>RSS Merger / GitHub Actions</generator>
     <item>
       <title>FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux Application</title>
       <link>https://feed.itsfoss.com/link/24361/17579313/foss-weekly-26-53</link>
-      <guid isPermaLink="false">6b34d37d9d31ba00018a747e</guid>
-      <pubDate>Thu, 31 Dec 2026 11:57:00 +0000</pubDate>
-      <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/foss-weeky-newsletter.webp" /></figure>
+      <guid isPermaLink="false">6b36678f9d31ba00018b131e</guid>
+      <pubDate>Thu, 31 Dec 2026 14:33:35 +0000</pubDate>
+      <description><![CDATA[<figure><img alt="" src="https://itsfoss.com/content/images/2026/12/foss-weeky-newsletter-1.webp" /></figure>
 <p>Wishing you and your loved ones a wonderful 2027, filled with happiness, good health, and plenty of open source adventures &#127881;</p><p>Last week I shared the <a href="https://tuxdle.com/tuxmaze/">Tuxmaze game</a>. I have another gift for you this week.</p><p>I utilized the holiday period to create a <a href="https://itsfoss.com/yourflix/">new open source application, YourFlix</a>. It's a video player built on top of mpv. </p><p>Point it to the folder where you keep your movies on the disk, and it displays them in a beautiful Netflix-like display with movie posters, star cast, summary and more. You can also resume from a previous playback.</p><figure class="kg-card kg-image-card"><img alt="Yourflix homescreen" class="kg-image" height="900" src="https://itsfoss.com/content/images/2026/12/yourflix-home-1.jpg" width="1440" /></figure><p>This way, you enjoy the media server like experience without taking up the trouble of setting up a media server.</p><p>It's already been downloaded more than 500 times in the past 2 days and people are loving this idea.</p><p>You can <a href="https://github.com/itsfoss/yourflix/releases">download it from the GitHub release page</a>. There is AppImage, deb files and tar archive. I have taken AI assistance in the development process.</p><p>There is a bug noticed on Xorg display server. I will fix that. On Wayland, it works fine. Still, if you notice other issues, please let me know. Here is <a href="https://github.com/itsfoss/yourflix">the repo link</a>.</p><p>I am also working on a few fun but educational games for my 5-year-old daughter. This will help her exercise her brain with logical, reasoning, and maths puzzles. I plan to release them for everyone so that parents and children all over the world benefit from it.</p><p>Enjoy the new year &#128512;</p>
 <!--kg-gated-block:begin nonMember:true memberSegment:"status:free" --><div class="kg-card kg-cta-card kg-cta-bg-green kg-cta-minimal    ">
             
@@ -100,6 +100,166 @@
       <category>News</category>
     </item>
     <item>
+      <title>Зонтики, поцелуи и немного шампанского. Атмосферный фоторепортаж из центра Минска</title>
+      <link>https://people.onliner.by/go/1355560</link>
+      <guid isPermaLink="false">https://people.onliner.by/2027/01/01/zontiki-pocelui-i-nemnogo</guid>
+      <pubDate>Thu, 31 Dec 2026 21:47:11 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2027/01/01/zontiki-pocelui-i-nemnogo"><img alt="" src="https://content.onliner.by/news/thumbnail/ffd783b8e61d17051c073a62361e613d.jpg" /></a></p><p>В эту новогоднюю ночь Деду Морозу впору было переобуваться в резиновые сапоги. Вместо снега с минского неба шел дождь, а главным аксессуаром праздника неожиданно стал зонтик. Впрочем, нашлись и те, кого такая погода не убедила остаться дома. Фотографы Onlíner отправились в центр города, чтобы запечатлеть первые минуты 2027 года.</p><p><a href="https://people.onliner.by/2027/01/01/zontiki-pocelui-i-nemnogo">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>В первую минуту 2027 года в Минске родилась девочка</title>
+      <link>https://people.onliner.by/go/1355555</link>
+      <guid isPermaLink="false">https://people.onliner.by/2027/01/01/v-pervuyu-minutu-2027-goda</guid>
+      <pubDate>Thu, 31 Dec 2026 21:28:51 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2027/01/01/v-pervuyu-minutu-2027-goda"><img alt="" src="https://content.onliner.by/news/thumbnail/dc20a45b8cb3d23a29a1a594b333ce76.jpg" /></a></p><p>Не успели минчане встретить Новый год, как в столице появился на свет первый ребенок 2027-го. Девочка родилась в 00:01 в городском клиническом родильном доме №2, сообщает комитет по здравоохранению Мингорисполкома.</p><p><a href="https://people.onliner.by/2027/01/01/v-pervuyu-minutu-2027-goda">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Александр Лукашенко поздравил белорусов с Новым годом</title>
+      <link>https://people.onliner.by/go/1355542</link>
+      <guid isPermaLink="false">https://people.onliner.by/2027/01/01/novogodnee-obrashhenie-2027</guid>
+      <pubDate>Thu, 31 Dec 2026 21:08:59 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2027/01/01/novogodnee-obrashhenie-2027"><img alt="" src="https://content.onliner.by/news/thumbnail/3f45aeb40e2a466e4e6a9150633f0e89.jpg" /></a></p><p>Александр Лукашенко в <a href="https://president.gov.by/ru/events/novogodnee-obrasenie-prezidenta-belarusi-aleksandra-lukasenko-k-belorusskomu-narodu-1798734524" target="_blank">новогоднем обращении</a> к белорусам подвел итоги 2026 года, поблагодарил жителей страны за труд и вклад в развитие разных сфер, а также объявил 2027-й Годом любви. В числе главных пожеланий на новый год — мир, счастье и согласие в каждой белорусской семье.
+</p><p><a href="https://people.onliner.by/2027/01/01/novogodnee-obrashhenie-2027">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
+      <title>Что белорусы нашли под елкой? Показывайте свои подарочки</title>
+      <link>https://money.onliner.by/go/362693</link>
+      <guid isPermaLink="false">https://money.onliner.by/2027/01/01/362693</guid>
+      <pubDate>Thu, 31 Dec 2026 21:00:42 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2027/01/01/362693"><img alt="" src="https://content.onliner.by/news/thumbnail/fb59fc96baa0c215b03375a935f352c2.jpg" /></a></p><p>2027-й уже с нами, а значит, самое время распаковывать праздничные свертки из-под елки. Предлагаем развязывать бантики на коробках, открывать новогодние пакеты и похвалиться, что припас для вас Дед Мороз.
+</p><p><a href="https://money.onliner.by/2027/01/01/362693">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>С Новым 2027 годом!</title>
+      <link>https://4pda.to/2026/12/31/465047/s_novym_2027_godom/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/465047/s_novym_2027_godom/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:40:00 +0000</pubDate>
+      <description><![CDATA[Друзья, вот и ещё один год подходит к концу. Не будем лукавить: лёгким его не назовёшь. Но сегодня самое время отложить все тревоги, забыть о проблемах и отвлечься от повседневной суеты. Ведь Новый год [...]]]></description>
+    </item>
+    <item>
+      <title>В 2027 году более 50 млн смартфонов получат б/у оперативку</title>
+      <link>https://4pda.to/2026/12/31/464510/v_2027_godu_bolee_50_mln_smartfonov_poluchat_b_u_operativku/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/464510/v_2027_godu_bolee_50_mln_smartfonov_poluchat_b_u_operativku/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:45:00 +0000</pubDate>
+      <description><![CDATA[По прогнозу аналитиков Counterpoint Research, в 2027 году более 50 млн смартфонов получат восстановленные чипы памяти. Доля таких устройств на рынке вырастет с 1,9% в 2026-м до 4,9%. Это один из способов [...]]]></description>
+    </item>
+    <item>
+      <title>Бутылки из «нанобумаги» смогут удерживать воду в течение месяца</title>
+      <link>https://4pda.to/2026/12/31/464752/butylki_iz_nanobumagi_smogut_uderzhivat_vodu_v_techenie_mesyatsa/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/464752/butylki_iz_nanobumagi_smogut_uderzhivat_vodu_v_techenie_mesyatsa/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:30:00 +0000</pubDate>
+      <description><![CDATA[Исследователи из Университетского
+колледжа Лондона (UCL) создали более экологичную альтернативу пищевому пластику. Экспериментальная технология позволяет
+изготавливать прочную бумажную упаковку, в которой [...]]]></description>
+    </item>
+    <item>
+      <title>Камера-детектор FluxCam следит за помещением, не нарушая приватности людей</title>
+      <link>https://4pda.to/2026/12/31/464459/kamera_detektor_fluxcam_sledit_za_pomescheniem_ne_narushaya_privatnosti_lyudej/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/464459/kamera_detektor_fluxcam_sledit_za_pomescheniem_ne_narushaya_privatnosti_lyudej/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+      <description><![CDATA[Сотрудники Колумбийского
+университета в Нью-Йорке разработали FluxCam: устройство для мониторинга обстановки в помещении без слежки за людьми. Оно способно работать без аккумулятора и уже продемонстрировало [...]]]></description>
+    </item>
+    <item>
+      <title>Пьяная 16-летняя девушка на каршеринге устроила ДТП в Минске</title>
+      <link>https://auto.onliner.by/go/1281930</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/31/pyanaya-16-letnyaya-devushka-na-karsheringe-ustroila-dtp-v-minske</guid>
+      <pubDate>Thu, 31 Dec 2026 17:41:14 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/31/pyanaya-16-letnyaya-devushka-na-karsheringe-ustroila-dtp-v-minske"><img alt="" src="https://content.onliner.by/news/thumbnail/831a09404c7478866c0df6505852ebb1.jpg" /></a></p><p>В Минске 16-летняя девушка села за руль каршерингового автомобиля в состоянии алкогольного опьянения и устроила ДТП. Инцидент произошел накануне в Московском районе столицы.</p><p><a href="https://auto.onliner.by/2026/12/31/pyanaya-16-letnyaya-devushka-na-karsheringe-ustroila-dtp-v-minske">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>Электрический BMW M3 обошёл гоночный M4 GT4 Evo на трассе</title>
+      <link>https://4pda.to/2026/12/31/464943/elektricheskij_bmw_m3_oboshyol_gonochnyj_m4_gt4_evo_na_trasse/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/464943/elektricheskij_bmw_m3_oboshyol_gonochnyj_m4_gt4_evo_na_trasse/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:45:00 +0000</pubDate>
+      <description><![CDATA[BMW испытала прототип электрического M3, сравнив его с настоящим гоночным автомобилем M4 GT4 Evo. Заезды прошли на французском автодроме Поль-Рикар. По итогам шести испытаний соперники набрали одинаковое [...]]]></description>
+    </item>
+    <item>
+      <title>Графен поможет солнечным панелям улавливать больше света</title>
+      <link>https://4pda.to/2026/12/31/464629/grafen_pomozhet_solnechnym_panelyam_ulavlivat_bolshe_sveta/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/464629/grafen_pomozhet_solnechnym_panelyam_ulavlivat_bolshe_sveta/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:30:00 +0000</pubDate>
+      <description><![CDATA[Графен может стать основой солнечных элементов нового типа, способных использовать для генерации даже инфракрасное излучение. Исследователи из Центра Гельмгольца в Дрездене предложили способ превращать [...]]]></description>
+    </item>
+    <item>
+      <title>Можно ли сделать так, чтобы 1 января не болела голова? Вот что советуют исследователи</title>
+      <link>https://tech.onliner.by/go/807740</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/31/mozhno-li-sdelat-tak-chtoby-1-yanvarya-ne-bolela-golova-vot-chto-sovetuyut-issledovateli</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:44 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/31/mozhno-li-sdelat-tak-chtoby-1-yanvarya-ne-bolela-golova-vot-chto-sovetuyut-issledovateli"><img alt="" src="https://content.onliner.by/news/thumbnail/a69f98d4668563904ec89c00366d1ac4.jpg" /></a></p><p><p>Исследователи считают, что избежать похмелья после новогодней ночи получится не у всех. Такой вывод они делают из исследования с участием 14 389 человек: его участники выпивали в среднем на 1,44 алкогольной единицы в день больше, чем обычно. А на следующий день чаще жаловались на плохое настроение, проблемы со сном и трудности с концентрацией.</p><p><a href="https://tech.onliner.by/2026/12/31/mozhno-li-sdelat-tak-chtoby-1-yanvarya-ne-bolela-golova-vot-chto-sovetuyut-issledovateli">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Холодный расчёт: чем интересен четырёхдверный холодильник TCL RCD-538ADGG?</title>
+      <link>https://4pda.to/2026/12/31/464408/kholodnyj_raschyot_chem_interesen_chetyryokhdvernyj_kholodilnik_tcl_rcd_538adgg/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/464408/kholodnyj_raschyot_chem_interesen_chetyryokhdvernyj_kholodilnik_tcl_rcd_538adgg/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:30:00 +0000</pubDate>
+      <description><![CDATA[Если в холодильнике не хватает свободного места, каждый поход в супермаркет рискует превратиться в экранизацию «Голодных игр». Четырёхдверный TCL RCD-538ADGG сочетает большой объём с продуманной системой [...]]]></description>
+    </item>
+    <item>
+      <title>Блогер сделал объектив с механизмом фокусировки человеческого глаза</title>
+      <link>https://4pda.to/2026/12/31/464996/bloger_sdelal_obektiv_s_mekhanizmom_fokusirovki_chelovecheskogo_glaza/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/464996/bloger_sdelal_obektiv_s_mekhanizmom_fokusirovki_chelovecheskogo_glaza/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[Обычные объективы наводят резкость за счёт перемещения стеклянных элементов внутри корпуса. Автор YouTube-канала&nbsp;snappiness&nbsp;решил отказаться от этой схемы и сделать линзу, которая меняет фокусное [...]]]></description>
+    </item>
+    <item>
+      <title>Беспроводной двигатель устраняет важный недостаток электромобилей</title>
+      <link>https://4pda.to/2026/12/31/464944/besprovodnoj_dvigatel_ustranyaet_vazhnyj_nedostatok_elektromobilej/</link>
+      <guid isPermaLink="false">https://4pda.to/2026/12/31/464944/besprovodnoj_dvigatel_ustranyaet_vazhnyj_nedostatok_elektromobilej/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[Инженеры из американской лаборатории Ок-Ридж (ORNL) вместе с компанией BorgWarner разработали электромотор, которому не нужны постоянные магниты и контактные щётки. Вместо них система передаёт электричество [...]]]></description>
+    </item>
+    <item>
+      <title>Нацбанк регистрирует первый в Беларуси криптобанк</title>
+      <link>https://money.onliner.by/go/362855</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/31/nacbank-zaregistriroval-pervyj-v-belarusi-kriptobank</guid>
+      <pubDate>Thu, 31 Dec 2026 14:58:07 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/31/nacbank-zaregistriroval-pervyj-v-belarusi-kriptobank"><img alt="" src="https://content.onliner.by/news/thumbnail/14bdfef94671661cd1f26c0522c76171.jpg" /></a></p><p>Национальный банк Беларуси с 4 января 2027 года включит ЗАО «Уайт Бэнк» в реестр криптобанков. Соответствующее решение принято постановлением Правления от 31 декабря 2026 года №289, сообщили в пресс-службе регулятора.
+</p><p><a href="https://money.onliner.by/2026/12/31/nacbank-zaregistriroval-pervyj-v-belarusi-kriptobank">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>Белорус по акции купил смарт-часы, воспользовавшись баллами, но с него сняли полную сумму</title>
+      <link>https://tech.onliner.by/go/807652</link>
+      <guid isPermaLink="false">https://tech.onliner.by/2026/12/31/belorus-po-akcii-kupil-smart-chasy-vospolzovavshis-ballami-no-s-nego-snyali-polnuyu-summu</guid>
+      <pubDate>Thu, 31 Dec 2026 14:50:00 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/31/belorus-po-akcii-kupil-smart-chasy-vospolzovavshis-ballami-no-s-nego-snyali-polnuyu-summu"><img alt="" src="https://content.onliner.by/news/thumbnail/27428e59e4228a2327e95cdf5f38cffb.jpg" /></a></p><p><p dir="ltr">Читатель Onlíner поделился историей, как он решил воспользоваться <a href="https://shop.a1.by/promotions/bolshe-podarkov-k-2027-godu-ot-a1" target="_blank">акцией</a>, которая позволяла оплатить до 30% стоимости товара в интернет-магазине оператора баллами. Белорус заказал таким образом смарт-часы с обещанной скидкой в 29 рублей, однако с его банковского счета списалась полная сумма за девайс.<br /></p>
+</p><p><a href="https://tech.onliner.by/2026/12/31/belorus-po-akcii-kupil-smart-chasy-vospolzovavshis-ballami-no-s-nego-snyali-polnuyu-summu">Читать далее…</a></p>]]></description>
+      <category>Технологии</category>
+    </item>
+    <item>
+      <title>Головченко рассказал, что будет с белорусским рублем в 2027 году</title>
+      <link>https://money.onliner.by/go/362849</link>
+      <guid isPermaLink="false">https://money.onliner.by/2026/12/31/golovchenko-chego-zhdat-ot-kursa-belorusskogo-rublya-v-2027-godu</guid>
+      <pubDate>Thu, 31 Dec 2026 14:17:50 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/31/golovchenko-chego-zhdat-ot-kursa-belorusskogo-rublya-v-2027-godu"><img alt="" src="https://content.onliner.by/news/thumbnail/e95d95982c66041d2d4252879664ab9c.jpg" /></a></p><p>Председатель правления Национального банка Роман Головченко в эфире телеканала «Первый информационный» рассказал, чего белорусам ждать от курса национальной валюты в будущем году, сообщает БЕЛТА.
+</p><p><a href="https://money.onliner.by/2026/12/31/golovchenko-chego-zhdat-ot-kursa-belorusskogo-rublya-v-2027-godu">Читать далее…</a></p>]]></description>
+      <category>Кошелек</category>
+    </item>
+    <item>
+      <title>На МКАД машина вылетела с дороги и снесла знак. Видео (видео)</title>
+      <link>https://auto.onliner.by/go/1281896</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/31/na-mkad-vyletel-s-dorogi</guid>
+      <pubDate>Thu, 31 Dec 2026 14:05:17 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/31/na-mkad-vyletel-s-dorogi"><img alt="" src="https://content.onliner.by/news/thumbnail/446f99d423770f491bf81fc6a381d565.jpg" /></a></p><p>Сегодня днем на 53-м км внешнего кольца МКАД, в районе съезда на Логойский тракт, в аварию попал автомобиль Peugeot: машина вылетела с дороги и снесла знак.</p><p><a href="https://auto.onliner.by/2026/12/31/na-mkad-vyletel-s-dorogi">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
+    </item>
+    <item>
+      <title>«Белавиа» рассказала, пассажиры каких рейсов встретят Новый год в небе. Может, вы среди них?</title>
+      <link>https://people.onliner.by/go/1355517</link>
+      <guid isPermaLink="false">https://people.onliner.by/2026/12/31/vstretyat-novyj-god-v-nebe</guid>
+      <pubDate>Thu, 31 Dec 2026 14:04:27 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/31/vstretyat-novyj-god-v-nebe"><img alt="" src="https://content.onliner.by/news/thumbnail/e9235738393d209c0c0a511401d5a6bc.jpg" /></a></p><p><p dir="ltr">Пять рейсов «Белавиа» окажутся в воздухе в момент наступления 2027 года. Новогоднюю полночь на борту проведут пассажиры самолетов, следующих из Минска в Кутаиси, Баку, Тбилиси и на Пхукет, а также рейса из Дубая в Минск.<br /></p>
+</p><p><a href="https://people.onliner.by/2026/12/31/vstretyat-novyj-god-v-nebe">Читать далее…</a></p>]]></description>
+      <category>Люди</category>
+    </item>
+    <item>
       <title>Общественный транспорт Минска мог за год 237 раз объехать планету. Но у него были дела поважнее</title>
       <link>https://auto.onliner.by/go/1281880</link>
       <guid isPermaLink="false">https://auto.onliner.by/2026/12/31/transport-minska</guid>
@@ -115,6 +275,14 @@
       <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/31/opros-planiruete-li-vy-pokupat-kvartiru-v-2027-m"><img alt="" src="https://content.onliner.by/news/thumbnail/2910dc02e3a0c01add588119343293b2.jpg" /></a></p><p>В новогоднюю ночь, под бой курантов, мы все загадываем желания. Устоять, как правило, не могут даже самые отъявленные скептики: а вдруг сработает. Озвучивать мечты мы вас, конечно, просить не станем (вдруг не сбудутся). А вот планами давайте делиться. Какие у вас «недвижимые» прикидки на 2027-й?
 </p><p><a href="https://realt.onliner.by/2026/12/31/opros-planiruete-li-vy-pokupat-kvartiru-v-2027-m">Читать далее…</a></p>]]></description>
       <category>Недвижимость</category>
+    </item>
+    <item>
+      <title>Проведете новогоднюю ночь за рулем? Расскажите, мы хотя бы посочувствуем (видео, обновлено)</title>
+      <link>https://auto.onliner.by/go/1281849</link>
+      <guid isPermaLink="false">https://auto.onliner.by/2026/12/31/noch-za-rulem</guid>
+      <pubDate>Thu, 31 Dec 2026 13:24:21 +0000</pubDate>
+      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/31/noch-za-rulem"><img alt="" src="https://content.onliner.by/news/thumbnail/77270247a85a80137abadc2d6995baab.jpg" /></a></p><p>Праздник, к которому все сейчас так активно готовятся, у каждого начнется в разное время. Кто-то любит собираться большой компанией за столом пораньше, кого-то обстоятельства задержат до той поры, когда уже нужно поспешать с проводами старого года и встречей нового, а кто-то и вовсе заветный час встретит на рабочем месте. Вы из таких? Расскажите нам об этом, мы по крайней мере дружески посочувствуем.</p><p><a href="https://auto.onliner.by/2026/12/31/noch-za-rulem">Читать далее…</a></p>]]></description>
+      <category>Авто</category>
     </item>
     <item>
       <title>«Я чувствую себя полным идиотом». Миллиардер утверждает, что его развели на $450 миллионов</title>
@@ -174,21 +342,13 @@
       <category>Недвижимость</category>
     </item>
     <item>
-      <title>Кладовщица и ее муж выносили инструменты с заводского склада. Что решил суд?</title>
+      <title>Кладовщица похищала со склада дорогостоящие инструменты из-за тяжелого материального положения</title>
       <link>https://money.onliner.by/go/362819</link>
       <guid isPermaLink="false">https://money.onliner.by/2026/12/31/kladovshhica-i-ee-muzh-vynosili-instrumenty-s-zavodskogo-sklada-chto-reshil-sud</guid>
       <pubDate>Thu, 31 Dec 2026 11:23:04 +0000</pubDate>
       <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/31/kladovshhica-i-ee-muzh-vynosili-instrumenty-s-zavodskogo-sklada-chto-reshil-sud"><img alt="" src="https://content.onliner.by/news/thumbnail/7eb41c8bb511e0ebf766c56422bfd3da.jpg" /></a></p><p>24-летняя минчанка устроилась кладовщиком на завод и вместе с 42-летним мужем стала похищать со склада дорогостоящие инструменты. С июня 2025 года по январь 2026-го они присвоили имущества на 13 142,75 рубля. Суд назначил обоим ограничение свободы и штрафы.
 </p><p><a href="https://money.onliner.by/2026/12/31/kladovshhica-i-ee-muzh-vynosili-instrumenty-s-zavodskogo-sklada-chto-reshil-sud">Читать далее…</a></p>]]></description>
       <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Проведете новогоднюю ночь за рулем? Расскажите, мы хотя бы посочувствуем (видео, обновлено)</title>
-      <link>https://auto.onliner.by/go/1281849</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/31/noch-za-rulem</guid>
-      <pubDate>Thu, 31 Dec 2026 10:54:21 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/31/noch-za-rulem"><img alt="" src="https://content.onliner.by/news/thumbnail/77270247a85a80137abadc2d6995baab.jpg" /></a></p><p>Праздник, к которому все сейчас так активно готовятся, у каждого начнется в разное время. Кто-то любит собираться большой компанией за столом пораньше, кого-то обстоятельства задержат до той поры, когда уже нужно поспешать с проводами старого года и встречей нового, а кто-то и вовсе заветный час встретит на рабочем месте. Вы из таких? Расскажите нам об этом, мы по крайней мере дружески посочувствуем.</p><p><a href="https://auto.onliner.by/2026/12/31/noch-za-rulem">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
     </item>
     <item>
       <title>Сколько белорусы говорили по мобильному телефону в 2026-м? В МТС подвели итоги года</title>
@@ -223,54 +383,11 @@
       <description><![CDATA[В российских магазинах появился AOC AGON PRO AG276QKD2 — игровой монитор, при разработке которого особое внимание уделили скорости и качеству изображения. Он оснащён 26,5-дюймовой QD-OLED-матрицей с разрешением [...]]]></description>
     </item>
     <item>
-      <title>С 1 января закрывается один из старейших торговых центров Минска</title>
-      <link>https://realt.onliner.by/go/1151534</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/31/s-1-yanvarya-zakryvaetsya-odin-iz-starejshix-torgovyx-centrov-minska</guid>
-      <pubDate>Thu, 31 Dec 2026 10:00:13 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/31/s-1-yanvarya-zakryvaetsya-odin-iz-starejshix-torgovyx-centrov-minska"><img alt="" src="https://content.onliner.by/news/thumbnail/4b66d59e2bbfe42a13a912c95270c491.jpg" /></a></p><p>С 1 января 2027 года в Минске перестанет работать один из старейших торговых центров. Информацией об этом <a href="https://www.threads.com/@yuyuyu_vse.mogu/post/Dhk1eOhiH0r?xmt=AQG0VVma3JKrXnQict_ti99g0BkUUfxfLd0L0a7yM5Xwz8TqmR8w1AZT_vQG15pvgBOvxcE&amp;slof=1" target="_blank">поделился</a> минчанин в Threads. Речь о подземных торговых рядах в переходе станции метро «Октябрьская». ТЦ «Купаловский» проработал более 30 лет.</p><p><a href="https://realt.onliner.by/2026/12/31/s-1-yanvarya-zakryvaetsya-odin-iz-starejshix-torgovyx-centrov-minska">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>В Беларуси состоялся очередной обмен пленными между Россией и Украиной (обновлено)</title>
-      <link>https://people.onliner.by/go/1355293</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/31/obmen-voennoplennymi-2</guid>
-      <pubDate>Thu, 31 Dec 2026 09:40:18 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/31/obmen-voennoplennymi-2"><img alt="" src="https://content.onliner.by/news/thumbnail/157be045e499a3fce7d47fb2fcc35aa9.jpg" /></a></p><p>Россия и Украина провели масштабный обмен военнопленными по формуле 700 на 700. Он проходил в два этапа на территории Беларуси: 30 декабря стороны обменялись 350 пленными с каждой стороны, еще столько же вернулись домой по итогам второго дня — 31 декабря.
-</p><p><a href="https://people.onliner.by/2026/12/31/obmen-voennoplennymi-2">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
-      <title>Топ-10 самых кассовых фильмов 2026 года</title>
-      <link>https://tech.onliner.by/go/807660</link>
-      <guid isPermaLink="false">https://tech.onliner.by/2026/12/31/top-10-samyx-kassovyx-filmov-2026-goda</guid>
-      <pubDate>Thu, 31 Dec 2026 09:31:11 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://tech.onliner.by/2026/12/31/top-10-samyx-kassovyx-filmov-2026-goda"><img alt="" src="https://content.onliner.by/news/thumbnail/5e3217f2c92c9d00037b0abc8436205e.jpg" /></a></p><p><p dir="ltr">В 2026 году кассовые сборы фильмов по всему миру превысили 10 миллиардов долларов — впервые с 2019 года, <a href="https://ew.com/biggest-movies-box-office-hits-flops-2026-12407395" target="_blank">отмечает</a> издание Entertainment. Супергеройские фильмы традиционно стали одними из самых прибыльных, также в десятке наиболее успешных картин оказались байопики, сиквелы известных франшиз и книжные адаптации.<br /></p>
-</p><p><a href="https://tech.onliner.by/2026/12/31/top-10-samyx-kassovyx-filmov-2026-goda">Читать далее…</a></p>]]></description>
-      <category>Технологии</category>
-    </item>
-    <item>
       <title>Стиральная пара TCL серии P682: премиальный тандем для тех, кто ценит время и комфорт</title>
       <link>https://4pda.to/2026/12/31/464173/stiralnaya_para_tcl_serii_p682_premialnyj_tandem_dlya_tekh_kto_tsenit_vremya_i_komfort/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/31/464173/stiralnaya_para_tcl_serii_p682_premialnyj_tandem_dlya_tekh_kto_tsenit_vremya_i_komfort/</guid>
       <pubDate>Thu, 31 Dec 2026 09:30:00 +0000</pubDate>
       <description><![CDATA[Когда в доме появляются стиральная и сушильная машина, ежедневная рутина становится не такой утомительной. Особенно если это не просто два соседствующих устройства, а продуманный тандем, где оба прибора [...]]]></description>
-    </item>
-    <item>
-      <title>Пока водитель такси открывал багажник, пассажир не скучал — украл деньги</title>
-      <link>https://auto.onliner.by/go/1281823</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/31/passazhir-ne-skuchal</guid>
-      <pubDate>Thu, 31 Dec 2026 09:24:16 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/31/passazhir-ne-skuchal"><img alt="" src="https://content.onliner.by/news/thumbnail/c902e44cf54783f217f326bbe3cb64ec.jpg" /></a></p><p>28-летний ранее судимый пассажир украл деньги у водителя такси. Мужчина забрал 1500 рублей из бардачка автомобиля, когда водитель вышел из салона, чтобы открыть багажник.</p><p><a href="https://auto.onliner.by/2026/12/31/passazhir-ne-skuchal">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Соцсети заполнены фотографиями очередей в магазинах: люди стоят с утра за продуктами</title>
-      <link>https://money.onliner.by/go/362795</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/31/socseti-zapolneny-fotografiyami-ocheredej-v-magazinax-lyudi-stoyat-s-utra-za-produktami</guid>
-      <pubDate>Thu, 31 Dec 2026 09:19:40 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/31/socseti-zapolneny-fotografiyami-ocheredej-v-magazinax-lyudi-stoyat-s-utra-za-produktami"><img alt="" src="https://content.onliner.by/news/thumbnail/4512613c4ec0f708ef41e19b1f8f9b94.jpg" /></a></p><p>Утром 31 декабря белорусы обсуждают в соцсетях очереди в столичных магазинах. Мнения комментаторов, как и всегда, разнятся: кто-то считает, что все нужно покупать заранее, а перед самыми праздниками позволить себе беззаботные дни под пледом. Кто-то же придерживается традиции приготовления семейного ужина накануне торжественного вечера из свежайших продуктов.
-</p><p><a href="https://money.onliner.by/2026/12/31/socseti-zapolneny-fotografiyami-ocheredej-v-magazinax-lyudi-stoyat-s-utra-za-produktami">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
     </item>
     <item>
       <title>Новая линза заменяет целый объектив и может сделать смартфоны тоньше</title>
@@ -280,55 +397,11 @@
       <description><![CDATA[Исследователи из японского Университета Досися разработали линзу, которая может менять фокусное расстояние&nbsp;без механических деталей. В перспективе технология позволит уменьшить размеры камер смартфонов [...]]]></description>
     </item>
     <item>
-      <title>В Минске открыли бесплатный центр женского здоровья</title>
-      <link>https://people.onliner.by/go/1355413</link>
-      <guid isPermaLink="false">https://people.onliner.by/2026/12/31/centr-zhenskogo-zdorovya</guid>
-      <pubDate>Thu, 31 Dec 2026 09:03:34 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://people.onliner.by/2026/12/31/centr-zhenskogo-zdorovya"><img alt="" src="https://content.onliner.by/news/thumbnail/3a1e4883859a07dacc7d4f86eb211832.jpg" /></a></p><p><p dir="ltr">В Минске на базе 3-й городской клинической больницы начал работу Городской центр женского здоровья. Здесь будут заниматься ранней диагностикой и лечением предопухолевых заболеваний репродуктивных органов, <a href="https://t.me/komzdrav/7291" target="_blank">сообщили</a> в Комитете по здравоохранению Мингорисполкома.<br /></p>
-</p><p><a href="https://people.onliner.by/2026/12/31/centr-zhenskogo-zdorovya">Читать далее…</a></p>]]></description>
-      <category>Люди</category>
-    </item>
-    <item>
       <title>Все китайские авто, протестированные в 2026 году, получили 5 звёзд за безопасность по Euro NCAP</title>
       <link>https://4pda.to/2026/12/31/465015/vse_kitajskie_avto_protestirovannye_v_2026_godu_poluchili_5_zvyozd_za_bezopasnost_po_euro_ncap/</link>
       <guid isPermaLink="false">https://4pda.to/2026/12/31/465015/vse_kitajskie_avto_protestirovannye_v_2026_godu_poluchili_5_zvyozd_za_bezopasnost_po_euro_ncap/</guid>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
       <description><![CDATA[В 2026 году европейская организация Euro NCAP значительно ужесточила требования к безопасности автомобилей. Теперь для получения высокой оценки недостаточно хорошо защитить пассажиров при столкновении [...]]]></description>
-    </item>
-    <item>
-      <title>77-летняя жительница Берестовицкого района отдала мошенникам более $10 тысяч и 42 тысячи рублей</title>
-      <link>https://money.onliner.by/go/362792</link>
-      <guid isPermaLink="false">https://money.onliner.by/2026/12/31/77-letnyaya-zhitelnica-berestovickogo-rajona-otdala-moshennikam-bolee-10-tysyach-i-42-tysyachi-rublej</guid>
-      <pubDate>Thu, 31 Dec 2026 08:48:17 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://money.onliner.by/2026/12/31/77-letnyaya-zhitelnica-berestovickogo-rajona-otdala-moshennikam-bolee-10-tysyach-i-42-tysyachi-rublej"><img alt="" src="https://content.onliner.by/news/thumbnail/e21b9faabdefd3a06207ea291f9b1d8b.jpg" /></a></p><p>77-летняя жительница Берестовицкого района стала жертвой мошенников. Ей звонили якобы из Комитета госконтроля, угрожали уголовным делом и запретили обращаться в милицию, объясняя это тем, что «обычные» сотрудники могут сорвать спецоперацию. В итоге пенсионерка передала курьеру более 10 тысяч долларов и еще свыше 42 тысяч рублей.
-</p><p><a href="https://money.onliner.by/2026/12/31/77-letnyaya-zhitelnica-berestovickogo-rajona-otdala-moshennikam-bolee-10-tysyach-i-42-tysyachi-rublej">Читать далее…</a></p>]]></description>
-      <category>Кошелек</category>
-    </item>
-    <item>
-      <title>Очереди на границе перед праздничными выходными: стоят больше 1100 грузовиков</title>
-      <link>https://auto.onliner.by/go/1281804</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/31/ocheredi-na-granice-13</guid>
-      <pubDate>Thu, 31 Dec 2026 08:28:34 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/31/ocheredi-na-granice-13"><img alt="" src="https://content.onliner.by/news/thumbnail/adb89c171c0476e5158a1d2e2754502f.jpg" /></a></p><p>Перед большими выходными на въезд в ЕС фиксируется более 1100 грузовиков. Как сообщает Пограничный комитет, самое загруженное направление — литовское, на пути в Евросоюз.</p><p><a href="https://auto.onliner.by/2026/12/31/ocheredi-na-granice-13">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
-    </item>
-    <item>
-      <title>Уже появилась вывеска. Недалеко от Минска достраивают крутой медцентр</title>
-      <link>https://realt.onliner.by/go/1151121</link>
-      <guid isPermaLink="false">https://realt.onliner.by/2026/12/31/v-zhodino-dostraivayut-krutoj-medcentr</guid>
-      <pubDate>Thu, 31 Dec 2026 08:21:50 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://realt.onliner.by/2026/12/31/v-zhodino-dostraivayut-krutoj-medcentr"><img alt="" src="https://content.onliner.by/news/thumbnail/32690b362735389858fe48b3f2891223.jpg" /></a></p><p><p dir="ltr">В Жодино реконструкция медицинского центра, который строит БЕЛАЗ, кажется, выходит на финишную прямую. Читатель прислал в редакцию свежие кадры со стройплощадки: объект по-прежнему обнесен забором, по территории ездит спецтехника, но сами корпуса снаружи выглядят практически готовыми.<br /></p>
-</p><p><a href="https://realt.onliner.by/2026/12/31/v-zhodino-dostraivayut-krutoj-medcentr">Читать далее…</a></p>]]></description>
-      <category>Недвижимость</category>
-    </item>
-    <item>
-      <title>Новый год на носу! Какой транспорт выберете на праздник?</title>
-      <link>https://auto.onliner.by/go/1281796</link>
-      <guid isPermaLink="false">https://auto.onliner.by/2026/12/31/novyj-god-na-nosu</guid>
-      <pubDate>Thu, 31 Dec 2026 08:15:05 +0000</pubDate>
-      <description><![CDATA[<p><a href="https://auto.onliner.by/2026/12/31/novyj-god-na-nosu"><img alt="" src="https://content.onliner.by/news/thumbnail/9085cbf964d80a21687e05a1f11c4db9.jpg" /></a></p><p>Ладно-ладно, еще не время. Рабочий четверг, много дел, не все подарки завернуты, не весь майонез еще докуплен. Но вечер придет, а вместе с ним — праздник. И тогда появится выбор: ехать в случае чего на своей машине, воспользоваться общественным транспортом, вызвать такси?
-</p><p><a href="https://auto.onliner.by/2026/12/31/novyj-god-na-nosu">Читать далее…</a></p>]]></description>
-      <category>Авто</category>
     </item>
     <item>
       <title>Топ-3 смартфона декабря по версии читателей 4PDA</title>
@@ -425,82 +498,6 @@ Apple готовит [...]]]></description>
       <guid isPermaLink="false">https://4pda.to/2026/12/30/465083/warhammer_40_000_dark_heresy_perenesli_rpg_poluchila_novuyu_datu_reliza/</guid>
       <pubDate>Wed, 30 Dec 2026 18:15:00 +0000</pubDate>
       <description><![CDATA[Поклонникам ролевых игр по вселенной Warhammer 40,000 придётся запастись терпением. Студия Owlcat Games решила не торопиться с выпуском Dark Heresy: вместо намеченного на 28 января релиза новинка увидит [...]]]></description>
-    </item>
-    <item>
-      <title>Энтузиаст собрал мини-ноутбук с экраном E Ink и механической клавиатурой</title>
-      <link>https://4pda.to/2026/12/30/465063/entuziast_sobral_mini_noutbuk_s_ekranom_e_ink_i_mekhanicheskoj_klaviaturoj/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465063/entuziast_sobral_mini_noutbuk_s_ekranom_e_ink_i_mekhanicheskoj_klaviaturoj/</guid>
-      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
-      <description><![CDATA[Инженер-энтузиаст Хай Вектор разработал компактное устройство для тех, кому нужен инструмент для письма без
-отвлекающих уведомлений и приложений. Его проект под названием E-Ink Typewriter
-напоминает миниатюрный [...]]]></description>
-    </item>
-    <item>
-      <title>Belkin выпустила пауэрбанк с полутвердотельной батареей</title>
-      <link>https://4pda.to/2026/12/30/465074/belkin_vypustila_pauerbank_s_polutverdotelnoj_batareej/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465074/belkin_vypustila_pauerbank_s_polutverdotelnoj_batareej/</guid>
-      <pubDate>Wed, 30 Dec 2026 16:50:00 +0000</pubDate>
-      <description><![CDATA[Belkin объявила о выпуске нового пауэрбанка UltraCharge Pro Power Bank 10K с технологией BoostSolid Cell. В отличие от обычных литий-ионных аккумуляторов с жидким или гелеобразным электролитом, в этой [...]]]></description>
-    </item>
-    <item>
-      <title>Разработчик включил Resizable BAR в RTX 20 и GTX 16 без перепрошивки BIOS</title>
-      <link>https://4pda.to/2026/12/30/465076/razrabotchik_vklyuchil_resizable_bar_v_rtx_20_i_gtx_16_bez_pereproshivki_bios/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465076/razrabotchik_vklyuchil_resizable_bar_v_rtx_20_i_gtx_16_bez_pereproshivki_bios/</guid>
-      <pubDate>Wed, 30 Dec 2026 16:40:00 +0000</pubDate>
-      <description><![CDATA[Энтузиаст под ником Wallsy выпустил бесплатную утилиту с открытым исходным кодом Scorpion's Rebar, которая активирует Resizable BAR на видеокартах GeForce RTX 20 и GTX 16. Указанные модели официально не [...]]]></description>
-    </item>
-    <item>
-      <title>Платиновая коллекция. Valve представила списки лучших игр Steam за 2026 год</title>
-      <link>https://4pda.to/2026/12/30/465085/platinovaya_kollektsiya_valve_predstavila_spiski_luchshikh_igr_steam_za_2026_god/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465085/platinovaya_kollektsiya_valve_predstavila_spiski_luchshikh_igr_steam_za_2026_god/</guid>
-      <pubDate>Wed, 30 Dec 2026 16:30:00 +0000</pubDate>
-      <description><![CDATA[Под конец декабря настало традиционное время подводить итоги года — и для Valve в том числе. Компания опубликовала списки самых успешных игр в Steam, причём далеко не во всех категориях бал&nbsp;правят [...]]]></description>
-    </item>
-    <item>
-      <title>Лучшие смартфоны 2026 года по версии 4PDA</title>
-      <link>https://4pda.to/2026/12/30/465089/luchshie_smartfony_2026_goda_po_versii_4pda/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465089/luchshie_smartfony_2026_goda_po_versii_4pda/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:30:00 +0000</pubDate>
-      <description><![CDATA[Сегодня мы подводим итоги рынка мобильных гаджетов за 2026 год. За это время мы успели привыкнуть к смартфонам, которые и при активном использовании держат заряд пару дней. А вот найти аппарат с экраном [...]]]></description>
-    </item>
-    <item>
-      <title>Xiaomi выпустила недорогой петличный микрофон с радиусом действия до 400 м</title>
-      <link>https://4pda.to/2026/12/30/465077/xiaomi_vypustila_nedorogoj_petlichnyj_mikrofon_s_radiusom_dejstviya_do_400_m/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465077/xiaomi_vypustila_nedorogoj_petlichnyj_mikrofon_s_radiusom_dejstviya_do_400_m/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:25:00 +0000</pubDate>
-      <description><![CDATA[Xiaomi представила беспроводной петличный микрофон, рассчитанный на запись голоса для видео, подкастов&nbsp;и других материалов. Производитель выделяет малый вес и поддержку продвинутого шумоподавления [...]]]></description>
-    </item>
-    <item>
-      <title>Масштабное обновление. Google защитит от квантовых угроз даже старые версии Android</title>
-      <link>https://4pda.to/2026/12/30/465080/masshtabnoe_obnovlenie_google_zaschitit_ot_kvantovykh_ugroz_dazhe_starye_versii_android/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465080/masshtabnoe_obnovlenie_google_zaschitit_ot_kvantovykh_ugroz_dazhe_starye_versii_android/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:20:00 +0000</pubDate>
-      <description><![CDATA[Под конец года Google анонсировала масштабное обновление безопасности Android. Защита от потенциальных атак с использованием квантовых компьютеров появится не только на новых гаджетах, но и на устройствах [...]]]></description>
-    </item>
-    <item>
-      <title>Раскрыта стоимость широкого складного смартфона Motorola Razr Flex 27</title>
-      <link>https://4pda.to/2026/12/30/465064/raskryta_stoimost_shirokogo_skladnogo_smartfona_motorola_razr_flex_27/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465064/raskryta_stoimost_shirokogo_skladnogo_smartfona_motorola_razr_flex_27/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:10:00 +0000</pubDate>
-      <description><![CDATA[Первый широкоформатный
-складной смартфон Motorola ещё не был представлен официально, но уже появился в
-продаже на одной из торговых площадок. Лот на итальянском eBay раскрыл
-конфигурацию памяти, цвет корпуса [...]]]></description>
-    </item>
-    <item>
-      <title>Новые детали The Witcher IV: две большие карты и славянский фольклор</title>
-      <link>https://4pda.to/2026/12/30/465084/novye_detali_the_witcher_iv_dve_bolshie_karty_i_slavyanskij_folklor/</link>
-      <guid isPermaLink="false">https://4pda.to/2026/12/30/465084/novye_detali_the_witcher_iv_dve_bolshie_karty_i_slavyanskij_folklor/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[В интервью польской радиостанции RMF FM геймдиректор The Witcher IV Себастьян Калемба приоткрыл новые детали игры: рассказал&nbsp;о роли старого ведьмака в грядущей RPG, а заодно поделился подробностями [...]]]></description>
-    </item>
-    <item>
-      <title>I Made Kitty Terminal Behave Like Guake and Quake</title>
-      <link>https://feed.itsfoss.com/link/24361/17577994/kitty-drop-down-terminal</link>
-      <guid isPermaLink="false">6b2c12b7f97c85000198b338</guid>
-      <pubDate>Mon, 28 Dec 2026 14:56:00 +0000</pubDate>
-      <description><![CDATA[Kitty Drop Down]]></description>
-      <category>Terminal</category>
     </item>
   </channel>
 </rss>
